@@ -39,11 +39,12 @@ All data stays on your PC — nothing is sent anywhere.
 
 ## Requirements
 
-- Windows 10 or 11.
-- **Python 3.10 or newer.** Download from [python.org](https://www.python.org/downloads/) and tick **"Add Python to PATH"** during install.
-  To confirm the install worked: press the **Windows key + R**, type `cmd`, press **Enter**, then in the black window type `py --version` and press Enter. You should see something like `Python 3.12.4`. If you see "command not found", reinstall Python with the "Add to PATH" box ticked.
-- *Big Ambitions* Early Access 0.10 (the save format may change in future game versions).
-- A modern web browser (Chrome, Edge, or Firefox).
+- Ubuntu or another Linux distribution.
+- **Python 3.10 or newer.** Most Linux distributions come with Python pre-installed.
+  To confirm Python is installed: open a terminal and run `python3 --version`. If it is not installed, install it using:
+  `sudo apt update && sudo apt install python3`
+- *Big Ambitions* Early Access 0.10 running via Steam Play / Proton.
+- A modern web browser (Chrome, Firefox, or any Chromium-based browser).
 
 No additional Python packages are required — the tool uses only the standard library.
 
@@ -51,21 +52,30 @@ No additional Python packages are required — the tool uses only the standard l
 
 ## Installation
 
-1. Download the latest release ZIP from the project's Releases page.
-2. Extract it to a folder anywhere on your PC, for example:
-   `C:\Games\Cooshee_BA_CFO\`
-3. That's it. There's no installer.
+1. Download or clone the repository to a folder on your PC, for example:
+   `~/Downloads/Cooshee_BA_CFO/`
+2. Make sure the startup script is executable:
+   `chmod +x start_server.sh`
 
 ---
 
 ## First-time setup
 
-1. **Start the dashboard.** Double-click `start_server.bat` in the folder where you extracted the tool. A small black window will appear with a message like `URL : http://localhost:8765`, and your browser should open the dashboard automatically. If it doesn't, open `http://localhost:8765` manually.
+1. **Start the dashboard.** Open a terminal in the folder where you extracted the tool and run `./start_server.sh`. A message will appear showing `URL : http://localhost:8765`, and your browser should open the dashboard automatically. If it doesn't, navigate to `http://localhost:8765` manually.
 2. **Open the Settings tab** (⚙ in the top navigation).
 3. **Set your Empire / Company Name** at the top.
-4. **Set the Save Game Folder.** Paste the folder path that contains your `Recover Midnight.hsg` file. It usually looks like:
-   `C:\Users\YOUR_USERNAME\AppData\LocalLow\Hovgaard Games\Big Ambitions\SaveGames\EA 0.10\SOMETHING==`
-   `AppData` is a hidden folder. To see it in File Explorer: click the **View** menu at the top → tick **"Hidden items"**. Then you can navigate into `C:\Users\YOUR_USERNAME\AppData\LocalLow\...` and copy the full address from the address bar. Paste that into the Save Game Folder field.
+4. **Set the Save Game Folder.** Paste the Linux/Proton folder path that contains your `Recover Midnight.hsg` file.
+   Depending on how you installed Steam, the path typically looks like one of the following:
+   
+   - **Standard Steam Install:**
+     `/home/YOUR_USERNAME/.local/share/Steam/steamapps/compatdata/1331550/pfx/drive_c/users/steamuser/AppData/LocalLow/Hovgaard Games/Big Ambitions/SaveGames/EA 0.10/SOMETHING==`
+     *(Note: `.local` is a hidden folder in your home directory; press `Ctrl + H` in your file manager to show hidden files).*
+     
+   - **Snap-based Steam Install:**
+     `/home/YOUR_USERNAME/snap/steam/common/.local/share/Steam/steamapps/compatdata/1331550/pfx/drive_c/users/steamuser/AppData/LocalLow/Hovgaard Games/Big Ambitions/SaveGames/EA 0.10/SOMETHING==`
+     
+   - **Flatpak-based Steam Install:**
+     `/home/YOUR_USERNAME/.var/app/com.valvesoftware.Steam/.local/share/Steam/steamapps/compatdata/1331550/pfx/drive_c/users/steamuser/AppData/LocalLow/Hovgaard Games/Big Ambitions/SaveGames/EA 0.10/SOMETHING==`
 5. **Add your businesses.** For each one, set:
    - **Name** (must match what shows in-game).
    - **Type** — *Retail*, *Support* (HQ, delivery company, etc.), or *Closed*.
@@ -94,7 +104,7 @@ The import is **additive** — your accumulated history is preserved.
 
 ## Stopping the server
 
-Close the small black window that opened when you double-clicked `start_server.bat` (click the **X** in the top right). This stops the server cleanly.
+Press **Ctrl + C** in the terminal window where the server script is running. This stops the server cleanly.
 
 ---
 
@@ -102,19 +112,20 @@ Close the small black window that opened when you double-clicked `start_server.b
 
 Upgrading is now **install-over-the-top** — your data never moves, so it can never be lost.
 
-**Why this is safe:** the download ZIP contains *only* program files (the `.py` files, `BA_dashboard.html`, `start_server.bat`, the boardroom photos, etc.). It does **not** contain any of your data — your database, settings, and mappings live only in your folder and are never in the ZIP. So when you copy the new program files over your folder, your data files are simply left alone.
+**Why this is safe:** the download ZIP/repository contains *only* program files (the `.py` files, `BA_dashboard.html`, `start_server.sh`, the boardroom photos, etc.). It does **not** contain any of your data — your database, settings, and mappings live only in your folder and are never in the ZIP. So when you copy the new program files over your folder, your data files are simply left alone.
 
 **Steps:**
 
-1. Download the new ZIP (e.g. `Cooshee_BA_CFO_v0.97.3.zip`) and extract it (double-click → **Extract All**). You'll get a folder like `Cooshee_BA_CFO_v0.97.3`.
-2. Open that extracted folder, select **everything inside it** (Ctrl+A), and **copy** (Ctrl+C).
-3. Open **your existing tool folder** (the one you've been launching `start_server.bat` from) and **paste** (Ctrl+V).
-4. When Windows asks, choose **"Replace the files in the destination."** That overwrites the old program files with the new ones. Your data files aren't in the new set, so they stay exactly as they were.
-5. Launch `start_server.bat` as usual. The dashboard opens with all your history intact, running the new version.
+1. Download the new ZIP (e.g. `Cooshee_BA_CFO_v0.97.3.zip`) and extract it. You'll get a folder like `Cooshee_BA_CFO_v0.97.3`.
+2. Open that extracted folder, select **everything inside it**, and **copy** it.
+3. Open **your existing tool folder** (the one you've been launching `start_server.sh` from) and **paste** (overwrite) the files.
+4. Make sure to set executable permissions on the startup script again:
+   `chmod +x start_server.sh`
+5. Launch `./start_server.sh` as usual. The dashboard opens with all your history intact, running the new version.
 
 That's it — no picking out data files to copy, no fresh folder to maintain. Keep using the **same folder** every time you upgrade.
 
-> **If you customised the boardroom photos** (replaced any of the `.jpg` files in the `cooshee_photos` folder with your own): step 4 will overwrite them with the shipped defaults. Either keep a copy of your custom photos and paste them back after upgrading, or simply un-tick / skip the `cooshee_photos` folder when copying. (Your own in-game character portrait at the head of the table is read live from your save folder, so that one always stays yours automatically.)
+> **If you customised the boardroom photos** (replaced any of the `.jpg` files in the `cooshee_photos` folder with your own): step 3 will overwrite them with the shipped defaults. Either keep a copy of your custom photos and paste them back after upgrading, or simply un-tick / skip the `cooshee_photos` folder when copying. (Your own in-game character portrait at the head of the table is read live from your save folder, so that one always stays yours automatically.)
 
 **Important:** never modify any `.py` or `.html` file by hand. Path-related issues from older versions are fixed in newer releases.
 
@@ -124,7 +135,7 @@ That's it — no picking out data files to copy, no fresh folder to maintain. Ke
 
 ## Troubleshooting
 
-**"Python was not found"** — install Python 3.10+ from python.org and tick "Add Python to PATH". Then double-click `start_server.bat` again.
+**"Python was not found"** — install Python 3.10+ using `sudo apt install python3`. Then run `./start_server.sh` again.
 
 **The dashboard opens but says "save_dir_not_set"** — go to ⚙ Settings, paste your save folder path, then click 💾 Save Settings & Import Data.
 
@@ -136,7 +147,7 @@ That's it — no picking out data files to copy, no fresh folder to maintain. Ke
 
 **"Other" costs allocated to a business before it was rented** — fixed in v0.94+. Make sure the business's address has the correct **From Day** value in Settings.
 
-**Port 8765 already in use** — the server will automatically try the next available port from 8766 to 8775 and open the browser at whichever one it found. Look at the CMD window for a line like `(default port 8765 was busy — using 8766 instead)`. If all ports in that range are taken, close any other running copy of Cooshee BA CFO and try again.
+**Port 8765 already in use** — the server will automatically try the next available port from 8766 to 8775 and open the browser at whichever one it found. Look at the terminal window for a line like `(default port 8765 was busy — using 8766 instead)`. If all ports in that range are taken, close any other running copy of Cooshee BA CFO and try again.
 
 ---
 
@@ -145,15 +156,15 @@ That's it — no picking out data files to copy, no fresh folder to maintain. Ke
 After extraction, you should have:
 
 ```
-Cooshee_BA_CFO\
-├── start_server.bat            ← double-click to launch
+Cooshee_BA_CFO/
+├── start_server.sh             ← run this to launch
 ├── BA_server.py                ← HTTP server
 ├── BA_tool.py                  ← data importer + summary builder
 ├── BA_hsg_reader.py            ← save-file parser
 ├── BA_settings.py              ← settings helpers
 ├── BA_dashboard.html           ← the entire UI (single file)
 ├── BA_item_ids.json            ← workstation / item ID → name mappings
-├── cooshee_photos\             ← boardroom executive portraits + skyline (replaceable)
+├── cooshee_photos/             ← boardroom executive portraits + skyline (replaceable)
 ├── README.md                   ← this file
 ├── RELEASE_NOTES.md            ← what changed in this version
 └── LICENSE                     ← MIT
