@@ -1,0 +1,8574 @@
+{
+  "_source": "buildings/neighborhoods/buildingtypes/buildingsizes/rivals bundles",
+  "_extracted": "2026-06-16",
+  "_game_build": "2022.3.62f2 (Big Ambitions EA 0.10)",
+  "_note": "Static city data extracted from the game install. Join HSG buildings by (street_id, street_number). Rent/price formula in Data_Dictionary \u00a726. Regenerate with archive/probes_v0.99_factory/_extract_city.py after a patch.",
+  "constants": {
+    "base_price_per_sqm": 20554.0,
+    "rent_mult_per_sqm": 0.0005600000149570405
+  },
+  "streets": {
+    "1": "1st Avenue",
+    "2": "2nd Avenue",
+    "3": "3rd Avenue",
+    "4": "4th Avenue",
+    "5": "5th Avenue",
+    "6": "6th Avenue",
+    "7": "1st Street",
+    "8": "2nd Street",
+    "9": "3rd Street",
+    "10": "4th Street",
+    "11": "5th Street",
+    "12": "6th Street",
+    "13": "7th Street",
+    "14": "8th Street",
+    "15": "9th Street",
+    "16": "10th Street",
+    "17": "Broadway",
+    "18": "Pier",
+    "20": "11th Street",
+    "22": "12th Street",
+    "25": "7th Avenue",
+    "26": "8th Avenue",
+    "27": "9th Avenue",
+    "28": "10th Avenue",
+    "30": "21st Street",
+    "31": "22nd Street",
+    "32": "23rd Street",
+    "33": "24th Street",
+    "34": "25th Street",
+    "35": "26th Street"
+  },
+  "neighborhoods": {
+    "0": {
+      "name": "Garment District",
+      "real_estate_mult": 0.65,
+      "working_pct": 70,
+      "middle_pct": 22,
+      "upper_pct": 8,
+      "parking_price": 0.0,
+      "marketing_strength": 0.9
+    },
+    "4": {
+      "name": "Global",
+      "real_estate_mult": 0.6,
+      "working_pct": 70,
+      "middle_pct": 22,
+      "upper_pct": 8,
+      "parking_price": 0.0,
+      "marketing_strength": 0.5
+    },
+    "1": {
+      "name": "Hell's Kitchen",
+      "real_estate_mult": 1.3,
+      "working_pct": 6,
+      "middle_pct": 82,
+      "upper_pct": 12,
+      "parking_price": 7.5,
+      "marketing_strength": 0.7
+    },
+    "6": {
+      "name": "Industry City",
+      "real_estate_mult": 0.5,
+      "working_pct": 80,
+      "middle_pct": 18,
+      "upper_pct": 2,
+      "parking_price": 0.0,
+      "marketing_strength": 1.0
+    },
+    "5": {
+      "name": "Lower Manhattan",
+      "real_estate_mult": 0.55,
+      "working_pct": 77,
+      "middle_pct": 19,
+      "upper_pct": 4,
+      "parking_price": 5.0,
+      "marketing_strength": 1.0
+    },
+    "3": {
+      "name": "Midtown",
+      "real_estate_mult": 2.2,
+      "working_pct": 0,
+      "middle_pct": 6,
+      "upper_pct": 94,
+      "parking_price": 15.0,
+      "marketing_strength": 0.5
+    },
+    "2": {
+      "name": "Murray Hill",
+      "real_estate_mult": 0.9,
+      "working_pct": 65,
+      "middle_pct": 11,
+      "upper_pct": 24,
+      "parking_price": 5.0,
+      "marketing_strength": 0.8
+    }
+  },
+  "building_types": {
+    "5": {
+      "name": "Cinema",
+      "price_mult": 1.0,
+      "rent_mult": 0.09799999743700027,
+      "deposit_days": 60
+    },
+    "2": {
+      "name": "Office",
+      "price_mult": 0.75,
+      "rent_mult": 0.13500000536441803,
+      "deposit_days": 60
+    },
+    "0": {
+      "name": "Residential",
+      "price_mult": 1.5,
+      "rent_mult": 0.06499999761581421,
+      "deposit_days": 30
+    },
+    "1": {
+      "name": "Retail",
+      "price_mult": 1.0,
+      "rent_mult": 0.09799999743700027,
+      "deposit_days": 60
+    },
+    "4": {
+      "name": "Special",
+      "price_mult": 0.0,
+      "rent_mult": 1.0,
+      "deposit_days": 30
+    },
+    "6": {
+      "name": "Theater",
+      "price_mult": 1.0,
+      "rent_mult": 0.09799999743700027,
+      "deposit_days": 60
+    },
+    "3": {
+      "name": "Warehouse",
+      "price_mult": 0.5,
+      "rent_mult": 0.19599999487400055,
+      "deposit_days": 90
+    }
+  },
+  "building_sizes": {
+    "0": {
+      "sqm": 75,
+      "capacities": {
+        "1": {
+          "0": 15
+        },
+        "2": {
+          "0": 4
+        },
+        "4": {
+          "0": 15
+        }
+      }
+    },
+    "1": {
+      "sqm": 54,
+      "capacities": {}
+    },
+    "14": {
+      "sqm": 0,
+      "capacities": {
+        "4": {
+          "0": 50
+        }
+      }
+    },
+    "2": {
+      "sqm": 225,
+      "capacities": {
+        "1": {
+          "0": 30
+        },
+        "2": {
+          "0": 8
+        },
+        "4": {
+          "0": 30
+        }
+      }
+    },
+    "3": {
+      "sqm": 285,
+      "capacities": {
+        "1": {
+          "0": 40
+        },
+        "2": {
+          "0": 10
+        },
+        "4": {
+          "0": 40
+        }
+      }
+    },
+    "4": {
+      "sqm": 1887,
+      "capacities": {
+        "4": {
+          "0": 20
+        }
+      }
+    },
+    "5": {
+      "sqm": 96,
+      "capacities": {}
+    },
+    "6": {
+      "sqm": 2000,
+      "capacities": {
+        "4": {
+          "0": 50
+        }
+      }
+    },
+    "7": {
+      "sqm": 690,
+      "capacities": {}
+    },
+    "8": {
+      "sqm": 1292,
+      "capacities": {}
+    },
+    "9": {
+      "sqm": 285,
+      "capacities": {
+        "2": {
+          "0": 10
+        }
+      }
+    },
+    "10": {
+      "sqm": 660,
+      "capacities": {
+        "2": {
+          "0": 50
+        }
+      }
+    },
+    "11": {
+      "sqm": 204,
+      "capacities": {}
+    },
+    "12": {
+      "sqm": 1000,
+      "capacities": {
+        "1": {
+          "0": 75
+        },
+        "4": {
+          "0": 75
+        }
+      }
+    },
+    "13": {
+      "sqm": 589,
+      "capacities": {}
+    },
+    "16": {
+      "sqm": 660,
+      "capacities": {}
+    },
+    "17": {
+      "sqm": 2184,
+      "capacities": {}
+    },
+    "15": {
+      "sqm": 0,
+      "capacities": {}
+    },
+    "18": {
+      "sqm": 2610,
+      "capacities": {}
+    },
+    "19": {
+      "sqm": 2000,
+      "capacities": {
+        "6": {
+          "3": 150,
+          "2": 175,
+          "1": 200
+        }
+      }
+    },
+    "20": {
+      "sqm": 2000,
+      "capacities": {
+        "5": {
+          "3": 100,
+          "2": 125,
+          "1": 150
+        }
+      }
+    }
+  },
+  "rivals": {
+    "yXNH9hTIv0KhI5OI8be0A==": "Huang Guo",
+    "jTnQhoNwhkuGDTnL6K0Sxw==": "Ingrid Schneider",
+    "HJFtA8Jq+kOZ6KHWfS8PQ==": "Jessica Johnson",
+    "ju1yVbREcE2B5ymg6q5tyA==": "Thierry Laurent Moreau"
+  },
+  "buildings": {
+    "17-1": {
+      "street_id": 17,
+      "street_number": 1,
+      "neighborhood": 1,
+      "building_type": 2,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 48567,
+      "traffic": 25
+    },
+    "17-10": {
+      "street_id": 17,
+      "street_number": 10,
+      "neighborhood": 3,
+      "building_type": 6,
+      "building_size": 19,
+      "building_version": 3,
+      "total_sqm": 38026,
+      "traffic": 72
+    },
+    "17-11": {
+      "street_id": 17,
+      "street_number": 11,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 0,
+      "building_version": 3,
+      "total_sqm": 12757,
+      "traffic": 39
+    },
+    "17-12": {
+      "street_id": 17,
+      "street_number": 12,
+      "neighborhood": 5,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 58989,
+      "traffic": 40
+    },
+    "17-13": {
+      "street_id": 17,
+      "street_number": 13,
+      "neighborhood": 3,
+      "building_type": 0,
+      "building_size": 13,
+      "building_version": 1,
+      "total_sqm": 7871,
+      "traffic": 40
+    },
+    "17-14": {
+      "street_id": 17,
+      "street_number": 14,
+      "neighborhood": 5,
+      "building_type": 5,
+      "building_size": 20,
+      "building_version": 1,
+      "total_sqm": 34786,
+      "traffic": 68
+    },
+    "17-15": {
+      "street_id": 17,
+      "street_number": 15,
+      "neighborhood": 2,
+      "building_type": 4,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 6689,
+      "traffic": 39
+    },
+    "17-17": {
+      "street_id": 17,
+      "street_number": 17,
+      "neighborhood": 2,
+      "building_type": 2,
+      "building_size": 9,
+      "building_version": 1,
+      "total_sqm": 13721,
+      "traffic": 29
+    },
+    "17-19": {
+      "street_id": 17,
+      "street_number": 19,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 2961,
+      "traffic": 40
+    },
+    "17-2": {
+      "street_id": 17,
+      "street_number": 2,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 43964,
+      "traffic": 27
+    },
+    "17-21": {
+      "street_id": 17,
+      "street_number": 21,
+      "neighborhood": 5,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 10841,
+      "traffic": 40
+    },
+    "17-23": {
+      "street_id": 17,
+      "street_number": 23,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 13,
+      "building_version": 1,
+      "total_sqm": 22508,
+      "traffic": 40
+    },
+    "17-3": {
+      "street_id": 17,
+      "street_number": 3,
+      "neighborhood": 3,
+      "building_type": 6,
+      "building_size": 19,
+      "building_version": 2,
+      "total_sqm": 51249,
+      "traffic": 79
+    },
+    "17-4": {
+      "street_id": 17,
+      "street_number": 4,
+      "neighborhood": 3,
+      "building_type": 5,
+      "building_size": 20,
+      "building_version": 1,
+      "total_sqm": 14536,
+      "traffic": 82
+    },
+    "17-5": {
+      "street_id": 17,
+      "street_number": 5,
+      "neighborhood": 3,
+      "building_type": 4,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 13436,
+      "traffic": 23
+    },
+    "17-6": {
+      "street_id": 17,
+      "street_number": 6,
+      "neighborhood": 3,
+      "building_type": 4,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 7886,
+      "traffic": 24
+    },
+    "17-7": {
+      "street_id": 17,
+      "street_number": 7,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 20899,
+      "traffic": 15
+    },
+    "17-8": {
+      "street_id": 17,
+      "street_number": 8,
+      "neighborhood": 3,
+      "building_type": 6,
+      "building_size": 19,
+      "building_version": 1,
+      "total_sqm": 26394,
+      "traffic": 84
+    },
+    "17-9": {
+      "street_id": 17,
+      "street_number": 9,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 14505,
+      "traffic": 29
+    },
+    "26-10": {
+      "street_id": 26,
+      "street_number": 10,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 3,
+      "total_sqm": 3208,
+      "traffic": 49
+    },
+    "26-2": {
+      "street_id": 26,
+      "street_number": 2,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 45
+    },
+    "26-4": {
+      "street_id": 26,
+      "street_number": 4,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 3,
+      "total_sqm": 3208,
+      "traffic": 33
+    },
+    "26-6": {
+      "street_id": 26,
+      "street_number": 6,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 33
+    },
+    "26-8": {
+      "street_id": 26,
+      "street_number": 8,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 3,
+      "total_sqm": 3208,
+      "traffic": 31
+    },
+    "14-10": {
+      "street_id": 14,
+      "street_number": 10,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 4328,
+      "traffic": 32
+    },
+    "14-11": {
+      "street_id": 14,
+      "street_number": 11,
+      "neighborhood": 5,
+      "building_type": 2,
+      "building_size": 9,
+      "building_version": 1,
+      "total_sqm": 7392,
+      "traffic": 28
+    },
+    "14-12": {
+      "street_id": 14,
+      "street_number": 12,
+      "neighborhood": 2,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 1,
+      "total_sqm": 3418,
+      "traffic": 22
+    },
+    "14-13": {
+      "street_id": 14,
+      "street_number": 13,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 9891,
+      "traffic": 34
+    },
+    "14-14": {
+      "street_id": 14,
+      "street_number": 14,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 1302,
+      "traffic": 14
+    },
+    "14-15": {
+      "street_id": 14,
+      "street_number": 15,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 2849,
+      "traffic": 38
+    },
+    "14-16": {
+      "street_id": 14,
+      "street_number": 16,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 2215,
+      "traffic": 12
+    },
+    "14-17": {
+      "street_id": 14,
+      "street_number": 17,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 7195,
+      "traffic": 21
+    },
+    "14-18": {
+      "street_id": 14,
+      "street_number": 18,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 2114,
+      "traffic": 22
+    },
+    "14-19": {
+      "street_id": 14,
+      "street_number": 19,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 1153,
+      "traffic": 24
+    },
+    "14-2": {
+      "street_id": 14,
+      "street_number": 2,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 9,
+      "building_version": 1,
+      "total_sqm": 8258,
+      "traffic": 29
+    },
+    "14-21": {
+      "street_id": 14,
+      "street_number": 21,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 3682,
+      "traffic": 37
+    },
+    "14-3": {
+      "street_id": 14,
+      "street_number": 3,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 9,
+      "building_version": 1,
+      "total_sqm": 26910,
+      "traffic": 24
+    },
+    "14-4": {
+      "street_id": 14,
+      "street_number": 4,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 23587,
+      "traffic": 10
+    },
+    "14-5": {
+      "street_id": 14,
+      "street_number": 5,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 5337,
+      "traffic": 10
+    },
+    "14-6": {
+      "street_id": 14,
+      "street_number": 6,
+      "neighborhood": 3,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 10407,
+      "traffic": 34
+    },
+    "14-7": {
+      "street_id": 14,
+      "street_number": 7,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 9,
+      "building_version": 1,
+      "total_sqm": 8258,
+      "traffic": 25
+    },
+    "14-8": {
+      "street_id": 14,
+      "street_number": 8,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 39560,
+      "traffic": 34
+    },
+    "14-9": {
+      "street_id": 14,
+      "street_number": 9,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 8002,
+      "traffic": 37
+    },
+    "20-1": {
+      "street_id": 20,
+      "street_number": 1,
+      "neighborhood": 5,
+      "building_type": 2,
+      "building_size": 9,
+      "building_version": 1,
+      "total_sqm": 2249,
+      "traffic": 31
+    },
+    "20-10": {
+      "street_id": 20,
+      "street_number": 10,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 13,
+      "building_version": 1,
+      "total_sqm": 912,
+      "traffic": 10
+    },
+    "20-11": {
+      "street_id": 20,
+      "street_number": 11,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 912,
+      "traffic": 10
+    },
+    "20-12": {
+      "street_id": 20,
+      "street_number": 12,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 13,
+      "building_version": 1,
+      "total_sqm": 9844,
+      "traffic": 10
+    },
+    "20-13": {
+      "street_id": 20,
+      "street_number": 13,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 13,
+      "building_version": 1,
+      "total_sqm": 1612,
+      "traffic": 10
+    },
+    "20-14": {
+      "street_id": 20,
+      "street_number": 14,
+      "neighborhood": 5,
+      "building_type": 4,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 454,
+      "traffic": 18
+    },
+    "20-15": {
+      "street_id": 20,
+      "street_number": 15,
+      "neighborhood": 5,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 909,
+      "traffic": 10
+    },
+    "20-16": {
+      "street_id": 20,
+      "street_number": 16,
+      "neighborhood": 5,
+      "building_type": 4,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 2515,
+      "traffic": 23
+    },
+    "20-17": {
+      "street_id": 20,
+      "street_number": 17,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 730,
+      "traffic": 29
+    },
+    "20-18": {
+      "street_id": 20,
+      "street_number": 18,
+      "neighborhood": 5,
+      "building_type": 2,
+      "building_size": 0,
+      "building_version": 3,
+      "total_sqm": 909,
+      "traffic": 24
+    },
+    "20-19": {
+      "street_id": 20,
+      "street_number": 19,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 730,
+      "traffic": 24
+    },
+    "20-2": {
+      "street_id": 20,
+      "street_number": 2,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1157,
+      "traffic": 26
+    },
+    "20-20": {
+      "street_id": 20,
+      "street_number": 20,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 640,
+      "traffic": 19
+    },
+    "20-21": {
+      "street_id": 20,
+      "street_number": 21,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 3168,
+      "traffic": 14
+    },
+    "20-22": {
+      "street_id": 20,
+      "street_number": 22,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 800,
+      "traffic": 13
+    },
+    "20-23": {
+      "street_id": 20,
+      "street_number": 23,
+      "neighborhood": 5,
+      "building_type": 3,
+      "building_size": 7,
+      "building_version": 1,
+      "total_sqm": 690,
+      "traffic": 40
+    },
+    "20-24": {
+      "street_id": 20,
+      "street_number": 24,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 938,
+      "traffic": 14
+    },
+    "20-26": {
+      "street_id": 20,
+      "street_number": 26,
+      "neighborhood": 5,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 1,
+      "total_sqm": 2256,
+      "traffic": 24
+    },
+    "20-3": {
+      "street_id": 20,
+      "street_number": 3,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1446,
+      "traffic": 24
+    },
+    "20-4": {
+      "street_id": 20,
+      "street_number": 4,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 912,
+      "traffic": 21
+    },
+    "20-5": {
+      "street_id": 20,
+      "street_number": 5,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1446,
+      "traffic": 18
+    },
+    "20-6": {
+      "street_id": 20,
+      "street_number": 6,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 13,
+      "building_version": 1,
+      "total_sqm": 912,
+      "traffic": 16
+    },
+    "20-7": {
+      "street_id": 20,
+      "street_number": 7,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 912,
+      "traffic": 12
+    },
+    "20-8": {
+      "street_id": 20,
+      "street_number": 8,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 912,
+      "traffic": 11
+    },
+    "20-9": {
+      "street_id": 20,
+      "street_number": 9,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 912,
+      "traffic": 10
+    },
+    "5-1": {
+      "street_id": 5,
+      "street_number": 1,
+      "neighborhood": 0,
+      "building_type": 2,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 2242,
+      "traffic": 41
+    },
+    "5-10": {
+      "street_id": 5,
+      "street_number": 10,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 1608,
+      "traffic": 38
+    },
+    "5-11": {
+      "street_id": 5,
+      "street_number": 11,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1166,
+      "traffic": 35
+    },
+    "5-12": {
+      "street_id": 5,
+      "street_number": 12,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 1109,
+      "traffic": 42
+    },
+    "5-13": {
+      "street_id": 5,
+      "street_number": 13,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 2624,
+      "traffic": 45
+    },
+    "5-14": {
+      "street_id": 5,
+      "street_number": 14,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 560,
+      "traffic": 48
+    },
+    "5-15": {
+      "street_id": 5,
+      "street_number": 15,
+      "neighborhood": 0,
+      "building_type": 2,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 1347,
+      "traffic": 49
+    },
+    "5-16": {
+      "street_id": 5,
+      "street_number": 16,
+      "neighborhood": 0,
+      "building_type": 4,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 851,
+      "traffic": 50
+    },
+    "5-17": {
+      "street_id": 5,
+      "street_number": 17,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 936,
+      "traffic": 50
+    },
+    "5-18": {
+      "street_id": 5,
+      "street_number": 18,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 906,
+      "traffic": 50
+    },
+    "5-19": {
+      "street_id": 5,
+      "street_number": 19,
+      "neighborhood": 0,
+      "building_type": 2,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 1450,
+      "traffic": 45
+    },
+    "5-2": {
+      "street_id": 5,
+      "street_number": 2,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 512,
+      "traffic": 50
+    },
+    "5-20": {
+      "street_id": 5,
+      "street_number": 20,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 560,
+      "traffic": 49
+    },
+    "5-21": {
+      "street_id": 5,
+      "street_number": 21,
+      "neighborhood": 0,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 5453,
+      "traffic": 40
+    },
+    "5-22": {
+      "street_id": 5,
+      "street_number": 22,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 775,
+      "traffic": 43
+    },
+    "5-23": {
+      "street_id": 5,
+      "street_number": 23,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 2849,
+      "traffic": 48
+    },
+    "5-24": {
+      "street_id": 5,
+      "street_number": 24,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 2178,
+      "traffic": 36
+    },
+    "5-25": {
+      "street_id": 5,
+      "street_number": 25,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 2242,
+      "traffic": 41
+    },
+    "5-26": {
+      "street_id": 5,
+      "street_number": 26,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 1109,
+      "traffic": 40
+    },
+    "5-27": {
+      "street_id": 5,
+      "street_number": 27,
+      "neighborhood": 2,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 1,
+      "total_sqm": 2249,
+      "traffic": 40
+    },
+    "5-28": {
+      "street_id": 5,
+      "street_number": 28,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 1248,
+      "traffic": 45
+    },
+    "5-29": {
+      "street_id": 5,
+      "street_number": 29,
+      "neighborhood": 2,
+      "building_type": 2,
+      "building_size": 0,
+      "building_version": 3,
+      "total_sqm": 1294,
+      "traffic": 47
+    },
+    "5-3": {
+      "street_id": 5,
+      "street_number": 3,
+      "neighborhood": 0,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 1,
+      "total_sqm": 2249,
+      "traffic": 40
+    },
+    "5-30": {
+      "street_id": 5,
+      "street_number": 30,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 788,
+      "traffic": 50
+    },
+    "5-31": {
+      "street_id": 5,
+      "street_number": 31,
+      "neighborhood": 2,
+      "building_type": 3,
+      "building_size": 7,
+      "building_version": 1,
+      "total_sqm": 1549,
+      "traffic": 49
+    },
+    "5-32": {
+      "street_id": 5,
+      "street_number": 32,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 687,
+      "traffic": 50
+    },
+    "5-33": {
+      "street_id": 5,
+      "street_number": 33,
+      "neighborhood": 2,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 1,
+      "total_sqm": 6813,
+      "traffic": 44
+    },
+    "5-34": {
+      "street_id": 5,
+      "street_number": 34,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 797,
+      "traffic": 48
+    },
+    "5-35": {
+      "street_id": 5,
+      "street_number": 35,
+      "neighborhood": 2,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 1,
+      "total_sqm": 3226,
+      "traffic": 36
+    },
+    "5-36": {
+      "street_id": 5,
+      "street_number": 36,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 1313,
+      "traffic": 42
+    },
+    "5-37": {
+      "street_id": 5,
+      "street_number": 37,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 2849,
+      "traffic": 48
+    },
+    "5-38": {
+      "street_id": 5,
+      "street_number": 38,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 1153,
+      "traffic": 35
+    },
+    "5-39": {
+      "street_id": 5,
+      "street_number": 39,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 2849,
+      "traffic": 48
+    },
+    "5-4": {
+      "street_id": 5,
+      "street_number": 4,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 775,
+      "traffic": 48
+    },
+    "5-40": {
+      "street_id": 5,
+      "street_number": 40,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 797,
+      "traffic": 41
+    },
+    "5-41": {
+      "street_id": 5,
+      "street_number": 41,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 2242,
+      "traffic": 41
+    },
+    "5-42": {
+      "street_id": 5,
+      "street_number": 42,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 525,
+      "traffic": 46
+    },
+    "5-43": {
+      "street_id": 5,
+      "street_number": 43,
+      "neighborhood": 2,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 1,
+      "total_sqm": 2249,
+      "traffic": 40
+    },
+    "5-44": {
+      "street_id": 5,
+      "street_number": 44,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 736,
+      "traffic": 50
+    },
+    "5-45": {
+      "street_id": 5,
+      "street_number": 45,
+      "neighborhood": 2,
+      "building_type": 2,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 1294,
+      "traffic": 47
+    },
+    "5-46": {
+      "street_id": 5,
+      "street_number": 46,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 3682,
+      "traffic": 44
+    },
+    "5-47": {
+      "street_id": 5,
+      "street_number": 47,
+      "neighborhood": 2,
+      "building_type": 4,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 454,
+      "traffic": 50
+    },
+    "5-48": {
+      "street_id": 5,
+      "street_number": 48,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 1153,
+      "traffic": 44
+    },
+    "5-49": {
+      "street_id": 5,
+      "street_number": 49,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 2249,
+      "traffic": 45
+    },
+    "5-5": {
+      "street_id": 5,
+      "street_number": 5,
+      "neighborhood": 0,
+      "building_type": 2,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 1294,
+      "traffic": 47
+    },
+    "5-50": {
+      "street_id": 5,
+      "street_number": 50,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 2878,
+      "traffic": 37
+    },
+    "5-51": {
+      "street_id": 5,
+      "street_number": 51,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 2249,
+      "traffic": 50
+    },
+    "5-52": {
+      "street_id": 5,
+      "street_number": 52,
+      "neighborhood": 2,
+      "building_type": 2,
+      "building_size": 9,
+      "building_version": 1,
+      "total_sqm": 34886,
+      "traffic": 37
+    },
+    "5-53": {
+      "street_id": 5,
+      "street_number": 53,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 4220,
+      "traffic": 50
+    },
+    "5-54": {
+      "street_id": 5,
+      "street_number": 54,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 14337,
+      "traffic": 40
+    },
+    "5-55": {
+      "street_id": 5,
+      "street_number": 55,
+      "neighborhood": 5,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 3,
+      "total_sqm": 2001,
+      "traffic": 48
+    },
+    "5-56": {
+      "street_id": 5,
+      "street_number": 56,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 1349,
+      "traffic": 38
+    },
+    "5-57": {
+      "street_id": 5,
+      "street_number": 57,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 1554,
+      "traffic": 43
+    },
+    "5-58": {
+      "street_id": 5,
+      "street_number": 58,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 1313,
+      "traffic": 38
+    },
+    "5-59": {
+      "street_id": 5,
+      "street_number": 59,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 1317,
+      "traffic": 35
+    },
+    "5-6": {
+      "street_id": 5,
+      "street_number": 6,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 560,
+      "traffic": 42
+    },
+    "5-60": {
+      "street_id": 5,
+      "street_number": 60,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 852,
+      "traffic": 45
+    },
+    "5-61": {
+      "street_id": 5,
+      "street_number": 61,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 1353,
+      "traffic": 41
+    },
+    "5-62": {
+      "street_id": 5,
+      "street_number": 62,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 3230,
+      "traffic": 48
+    },
+    "5-64": {
+      "street_id": 5,
+      "street_number": 64,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 5376,
+      "traffic": 47
+    },
+    "5-66": {
+      "street_id": 5,
+      "street_number": 66,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 18565,
+      "traffic": 41
+    },
+    "5-68": {
+      "street_id": 5,
+      "street_number": 68,
+      "neighborhood": 2,
+      "building_type": 4,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 5344,
+      "traffic": 48
+    },
+    "5-7": {
+      "street_id": 5,
+      "street_number": 7,
+      "neighborhood": 0,
+      "building_type": 2,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 1719,
+      "traffic": 50
+    },
+    "5-70": {
+      "street_id": 5,
+      "street_number": 70,
+      "neighborhood": 2,
+      "building_type": 4,
+      "building_size": 9,
+      "building_version": 1,
+      "total_sqm": 139136,
+      "traffic": 32
+    },
+    "5-72": {
+      "street_id": 5,
+      "street_number": 72,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1094,
+      "traffic": 21
+    },
+    "5-74": {
+      "street_id": 5,
+      "street_number": 74,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1094,
+      "traffic": 20
+    },
+    "5-76": {
+      "street_id": 5,
+      "street_number": 76,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 2456,
+      "traffic": 49
+    },
+    "5-78": {
+      "street_id": 5,
+      "street_number": 78,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 1634,
+      "traffic": 39
+    },
+    "5-8": {
+      "street_id": 5,
+      "street_number": 8,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 1109,
+      "traffic": 37
+    },
+    "5-80": {
+      "street_id": 5,
+      "street_number": 80,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 1317,
+      "traffic": 43
+    },
+    "5-9": {
+      "street_id": 5,
+      "street_number": 9,
+      "neighborhood": 0,
+      "building_type": 2,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 1302,
+      "traffic": 42
+    },
+    "11-1": {
+      "street_id": 11,
+      "street_number": 1,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 0,
+      "building_version": 3,
+      "total_sqm": 5376,
+      "traffic": 36
+    },
+    "11-10": {
+      "street_id": 11,
+      "street_number": 10,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 5647,
+      "traffic": 10
+    },
+    "11-11": {
+      "street_id": 11,
+      "street_number": 11,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 10
+    },
+    "11-12": {
+      "street_id": 11,
+      "street_number": 12,
+      "neighborhood": 2,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 1,
+      "total_sqm": 3226,
+      "traffic": 20
+    },
+    "11-13": {
+      "street_id": 11,
+      "street_number": 13,
+      "neighborhood": 2,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 1,
+      "total_sqm": 3418,
+      "traffic": 22
+    },
+    "11-14": {
+      "street_id": 11,
+      "street_number": 14,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1648,
+      "traffic": 12
+    },
+    "11-15": {
+      "street_id": 11,
+      "street_number": 15,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 2878,
+      "traffic": 14
+    },
+    "11-16": {
+      "street_id": 11,
+      "street_number": 16,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3971,
+      "traffic": 22
+    },
+    "11-17": {
+      "street_id": 11,
+      "street_number": 17,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 1153,
+      "traffic": 13
+    },
+    "11-18": {
+      "street_id": 11,
+      "street_number": 18,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 1594,
+      "traffic": 28
+    },
+    "11-2": {
+      "street_id": 11,
+      "street_number": 2,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 4275,
+      "traffic": 39
+    },
+    "11-20": {
+      "street_id": 11,
+      "street_number": 20,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 2474,
+      "traffic": 36
+    },
+    "11-3": {
+      "street_id": 11,
+      "street_number": 3,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 9,
+      "building_version": 1,
+      "total_sqm": 11684,
+      "traffic": 18
+    },
+    "11-4": {
+      "street_id": 11,
+      "street_number": 4,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 9,
+      "building_version": 1,
+      "total_sqm": 10903,
+      "traffic": 26
+    },
+    "11-5": {
+      "street_id": 11,
+      "street_number": 5,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 10903,
+      "traffic": 10
+    },
+    "11-6": {
+      "street_id": 11,
+      "street_number": 6,
+      "neighborhood": 3,
+      "building_type": 6,
+      "building_size": 19,
+      "building_version": 3,
+      "total_sqm": 56687,
+      "traffic": 67
+    },
+    "11-7": {
+      "street_id": 11,
+      "street_number": 7,
+      "neighborhood": 2,
+      "building_type": 2,
+      "building_size": 0,
+      "building_version": 3,
+      "total_sqm": 1442,
+      "traffic": 10
+    },
+    "11-8": {
+      "street_id": 11,
+      "street_number": 8,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 48237,
+      "traffic": 10
+    },
+    "11-9": {
+      "street_id": 11,
+      "street_number": 9,
+      "neighborhood": 2,
+      "building_type": 2,
+      "building_size": 0,
+      "building_version": 3,
+      "total_sqm": 1565,
+      "traffic": 10
+    },
+    "1-1": {
+      "street_id": 1,
+      "street_number": 1,
+      "neighborhood": 1,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 39096,
+      "traffic": 43
+    },
+    "1-10": {
+      "street_id": 1,
+      "street_number": 10,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 4373,
+      "traffic": 35
+    },
+    "1-11": {
+      "street_id": 1,
+      "street_number": 11,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 5501,
+      "traffic": 47
+    },
+    "1-12": {
+      "street_id": 1,
+      "street_number": 12,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 2878,
+      "traffic": 43
+    },
+    "1-13": {
+      "street_id": 1,
+      "street_number": 13,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 8496,
+      "traffic": 46
+    },
+    "1-14": {
+      "street_id": 1,
+      "street_number": 14,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 3000,
+      "traffic": 47
+    },
+    "1-15": {
+      "street_id": 1,
+      "street_number": 15,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 3216,
+      "traffic": 37
+    },
+    "1-16": {
+      "street_id": 1,
+      "street_number": 16,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 5063,
+      "traffic": 48
+    },
+    "1-17": {
+      "street_id": 1,
+      "street_number": 17,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 5491,
+      "traffic": 47
+    },
+    "1-18": {
+      "street_id": 1,
+      "street_number": 18,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 14336,
+      "traffic": 41
+    },
+    "1-19": {
+      "street_id": 1,
+      "street_number": 19,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 18478,
+      "traffic": 44
+    },
+    "1-2": {
+      "street_id": 1,
+      "street_number": 2,
+      "neighborhood": 1,
+      "building_type": 4,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 5376,
+      "traffic": 46
+    },
+    "1-20": {
+      "street_id": 1,
+      "street_number": 20,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 5376,
+      "traffic": 46
+    },
+    "1-21": {
+      "street_id": 1,
+      "street_number": 21,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 9939,
+      "traffic": 37
+    },
+    "1-22": {
+      "street_id": 1,
+      "street_number": 22,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 4859,
+      "traffic": 38
+    },
+    "1-23": {
+      "street_id": 1,
+      "street_number": 23,
+      "neighborhood": 3,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 48237,
+      "traffic": 39
+    },
+    "1-24": {
+      "street_id": 1,
+      "street_number": 24,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 2115,
+      "traffic": 47
+    },
+    "1-25": {
+      "street_id": 1,
+      "street_number": 25,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 9,
+      "building_version": 1,
+      "total_sqm": 23965,
+      "traffic": 41
+    },
+    "1-26": {
+      "street_id": 1,
+      "street_number": 26,
+      "neighborhood": 3,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 10407,
+      "traffic": 43
+    },
+    "1-27": {
+      "street_id": 1,
+      "street_number": 27,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 8496,
+      "traffic": 47
+    },
+    "1-28": {
+      "street_id": 1,
+      "street_number": 28,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 9,
+      "building_version": 1,
+      "total_sqm": 4479,
+      "traffic": 36
+    },
+    "1-29": {
+      "street_id": 1,
+      "street_number": 29,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 9862,
+      "traffic": 44
+    },
+    "1-3": {
+      "street_id": 1,
+      "street_number": 3,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 4373,
+      "traffic": 36
+    },
+    "1-30": {
+      "street_id": 1,
+      "street_number": 30,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 5491,
+      "traffic": 48
+    },
+    "1-31": {
+      "street_id": 1,
+      "street_number": 31,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 9,
+      "building_version": 1,
+      "total_sqm": 15989,
+      "traffic": 37
+    },
+    "1-32": {
+      "street_id": 1,
+      "street_number": 32,
+      "neighborhood": 3,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 5063,
+      "traffic": 49
+    },
+    "1-33": {
+      "street_id": 1,
+      "street_number": 33,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 18564,
+      "traffic": 42
+    },
+    "1-34": {
+      "street_id": 1,
+      "street_number": 34,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 14336,
+      "traffic": 40
+    },
+    "1-35": {
+      "street_id": 1,
+      "street_number": 35,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 18478,
+      "traffic": 44
+    },
+    "1-36": {
+      "street_id": 1,
+      "street_number": 36,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 18478,
+      "traffic": 44
+    },
+    "1-38": {
+      "street_id": 1,
+      "street_number": 38,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 23965,
+      "traffic": 41
+    },
+    "1-4": {
+      "street_id": 1,
+      "street_number": 4,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 4859,
+      "traffic": 38
+    },
+    "1-40": {
+      "street_id": 1,
+      "street_number": 40,
+      "neighborhood": 3,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 5501,
+      "traffic": 48
+    },
+    "1-42": {
+      "street_id": 1,
+      "street_number": 42,
+      "neighborhood": 3,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 4373,
+      "traffic": 37
+    },
+    "1-44": {
+      "street_id": 1,
+      "street_number": 44,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 8496,
+      "traffic": 47
+    },
+    "1-5": {
+      "street_id": 1,
+      "street_number": 5,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 14336,
+      "traffic": 40
+    },
+    "1-6": {
+      "street_id": 1,
+      "street_number": 6,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 2115,
+      "traffic": 48
+    },
+    "1-7": {
+      "street_id": 1,
+      "street_number": 7,
+      "neighborhood": 1,
+      "building_type": 4,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 454,
+      "traffic": 50
+    },
+    "1-8": {
+      "street_id": 1,
+      "street_number": 8,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 3230,
+      "traffic": 45
+    },
+    "1-9": {
+      "street_id": 1,
+      "street_number": 9,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 5101,
+      "traffic": 36
+    },
+    "7-1": {
+      "street_id": 7,
+      "street_number": 1,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 3808,
+      "traffic": 19
+    },
+    "7-10": {
+      "street_id": 7,
+      "street_number": 10,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 1867,
+      "traffic": 12
+    },
+    "7-11": {
+      "street_id": 7,
+      "street_number": 11,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1523,
+      "traffic": 10
+    },
+    "7-12": {
+      "street_id": 7,
+      "street_number": 12,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3971,
+      "traffic": 17
+    },
+    "7-13": {
+      "street_id": 7,
+      "street_number": 13,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1065,
+      "traffic": 10
+    },
+    "7-14": {
+      "street_id": 7,
+      "street_number": 14,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 2878,
+      "traffic": 30
+    },
+    "7-15": {
+      "street_id": 7,
+      "street_number": 15,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 2039,
+      "traffic": 15
+    },
+    "7-16": {
+      "street_id": 7,
+      "street_number": 16,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 3682,
+      "traffic": 54
+    },
+    "7-17": {
+      "street_id": 7,
+      "street_number": 17,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1466,
+      "traffic": 27
+    },
+    "7-18": {
+      "street_id": 7,
+      "street_number": 18,
+      "neighborhood": 1,
+      "building_type": 4,
+      "building_size": 4,
+      "building_version": 1,
+      "total_sqm": 5653,
+      "traffic": 56
+    },
+    "7-19": {
+      "street_id": 7,
+      "street_number": 19,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1465,
+      "traffic": 35
+    },
+    "7-2": {
+      "street_id": 7,
+      "street_number": 2,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 2115,
+      "traffic": 39
+    },
+    "7-21": {
+      "street_id": 7,
+      "street_number": 21,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1559,
+      "traffic": 30
+    },
+    "7-22": {
+      "street_id": 7,
+      "street_number": 22,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 20632,
+      "traffic": 28
+    },
+    "7-23": {
+      "street_id": 7,
+      "street_number": 23,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1940,
+      "traffic": 16
+    },
+    "7-24": {
+      "street_id": 7,
+      "street_number": 24,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 3009,
+      "traffic": 38
+    },
+    "7-25": {
+      "street_id": 7,
+      "street_number": 25,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1533,
+      "traffic": 10
+    },
+    "7-26": {
+      "street_id": 7,
+      "street_number": 26,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3733,
+      "traffic": 37
+    },
+    "7-27": {
+      "street_id": 7,
+      "street_number": 27,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1640,
+      "traffic": 10
+    },
+    "7-28": {
+      "street_id": 7,
+      "street_number": 28,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1907,
+      "traffic": 21
+    },
+    "7-29": {
+      "street_id": 7,
+      "street_number": 29,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1535,
+      "traffic": 15
+    },
+    "7-3": {
+      "street_id": 7,
+      "street_number": 3,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 11
+    },
+    "7-30": {
+      "street_id": 7,
+      "street_number": 30,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1559,
+      "traffic": 10
+    },
+    "7-31": {
+      "street_id": 7,
+      "street_number": 31,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 953,
+      "traffic": 23
+    },
+    "7-32": {
+      "street_id": 7,
+      "street_number": 32,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1533,
+      "traffic": 10
+    },
+    "7-33": {
+      "street_id": 7,
+      "street_number": 33,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 2724,
+      "traffic": 32
+    },
+    "7-34": {
+      "street_id": 7,
+      "street_number": 34,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 638,
+      "traffic": 10
+    },
+    "7-35": {
+      "street_id": 7,
+      "street_number": 35,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 2849,
+      "traffic": 38
+    },
+    "7-36": {
+      "street_id": 7,
+      "street_number": 36,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1347,
+      "traffic": 17
+    },
+    "7-37": {
+      "street_id": 7,
+      "street_number": 37,
+      "neighborhood": 0,
+      "building_type": 4,
+      "building_size": 4,
+      "building_version": 1,
+      "total_sqm": 5773,
+      "traffic": 15
+    },
+    "7-38": {
+      "street_id": 7,
+      "street_number": 38,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 2646,
+      "traffic": 27
+    },
+    "7-4": {
+      "street_id": 7,
+      "street_number": 4,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 2878,
+      "traffic": 35
+    },
+    "7-40": {
+      "street_id": 7,
+      "street_number": 40,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 1751,
+      "traffic": 40
+    },
+    "7-42": {
+      "street_id": 7,
+      "street_number": 42,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 924,
+      "traffic": 40
+    },
+    "7-44": {
+      "street_id": 7,
+      "street_number": 44,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1283,
+      "traffic": 35
+    },
+    "7-46": {
+      "street_id": 7,
+      "street_number": 46,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1283,
+      "traffic": 28
+    },
+    "7-48": {
+      "street_id": 7,
+      "street_number": 48,
+      "neighborhood": 0,
+      "building_type": 2,
+      "building_size": 0,
+      "building_version": 3,
+      "total_sqm": 909,
+      "traffic": 22
+    },
+    "7-5": {
+      "street_id": 7,
+      "street_number": 5,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 4421,
+      "traffic": 21
+    },
+    "7-50": {
+      "street_id": 7,
+      "street_number": 50,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 909,
+      "traffic": 16
+    },
+    "7-52": {
+      "street_id": 7,
+      "street_number": 52,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 909,
+      "traffic": 11
+    },
+    "7-54": {
+      "street_id": 7,
+      "street_number": 54,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1507,
+      "traffic": 10
+    },
+    "7-56": {
+      "street_id": 7,
+      "street_number": 56,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 909,
+      "traffic": 10
+    },
+    "7-58": {
+      "street_id": 7,
+      "street_number": 58,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1509,
+      "traffic": 10
+    },
+    "7-6": {
+      "street_id": 7,
+      "street_number": 6,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 4373,
+      "traffic": 27
+    },
+    "7-60": {
+      "street_id": 7,
+      "street_number": 60,
+      "neighborhood": 0,
+      "building_type": 2,
+      "building_size": 0,
+      "building_version": 3,
+      "total_sqm": 909,
+      "traffic": 14
+    },
+    "7-62": {
+      "street_id": 7,
+      "street_number": 62,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 909,
+      "traffic": 20
+    },
+    "7-64": {
+      "street_id": 7,
+      "street_number": 64,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 909,
+      "traffic": 25
+    },
+    "7-66": {
+      "street_id": 7,
+      "street_number": 66,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1496,
+      "traffic": 35
+    },
+    "7-68": {
+      "street_id": 7,
+      "street_number": 68,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 906,
+      "traffic": 40
+    },
+    "7-7": {
+      "street_id": 7,
+      "street_number": 7,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 2646,
+      "traffic": 24
+    },
+    "7-70": {
+      "street_id": 7,
+      "street_number": 70,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 936,
+      "traffic": 40
+    },
+    "7-72": {
+      "street_id": 7,
+      "street_number": 72,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 2624,
+      "traffic": 32
+    },
+    "7-74": {
+      "street_id": 7,
+      "street_number": 74,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 5453,
+      "traffic": 14
+    },
+    "7-76": {
+      "street_id": 7,
+      "street_number": 76,
+      "neighborhood": 0,
+      "building_type": 2,
+      "building_size": 0,
+      "building_version": 3,
+      "total_sqm": 765,
+      "traffic": 19
+    },
+    "7-78": {
+      "street_id": 7,
+      "street_number": 78,
+      "neighborhood": 0,
+      "building_type": 2,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 3418,
+      "traffic": 25
+    },
+    "7-8": {
+      "street_id": 7,
+      "street_number": 8,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 2436,
+      "traffic": 19
+    },
+    "7-80": {
+      "street_id": 7,
+      "street_number": 80,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 4317,
+      "traffic": 33
+    },
+    "7-82": {
+      "street_id": 7,
+      "street_number": 82,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 1333,
+      "traffic": 39
+    },
+    "7-9": {
+      "street_id": 7,
+      "street_number": 9,
+      "neighborhood": 1,
+      "building_type": 2,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 2265,
+      "traffic": 13
+    },
+    "4-1": {
+      "street_id": 4,
+      "street_number": 1,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1261,
+      "traffic": 50
+    },
+    "4-10": {
+      "street_id": 4,
+      "street_number": 10,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 1003,
+      "traffic": 50
+    },
+    "4-11": {
+      "street_id": 4,
+      "street_number": 11,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1347,
+      "traffic": 41
+    },
+    "4-12": {
+      "street_id": 4,
+      "street_number": 12,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 998,
+      "traffic": 42
+    },
+    "4-13": {
+      "street_id": 4,
+      "street_number": 13,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 924,
+      "traffic": 50
+    },
+    "4-14": {
+      "street_id": 4,
+      "street_number": 14,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 1957,
+      "traffic": 39
+    },
+    "4-15": {
+      "street_id": 4,
+      "street_number": 15,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 3000,
+      "traffic": 48
+    },
+    "4-16": {
+      "street_id": 4,
+      "street_number": 16,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 780,
+      "traffic": 50
+    },
+    "4-17": {
+      "street_id": 4,
+      "street_number": 17,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 1594,
+      "traffic": 46
+    },
+    "4-18": {
+      "street_id": 4,
+      "street_number": 18,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 1349,
+      "traffic": 38
+    },
+    "4-19": {
+      "street_id": 4,
+      "street_number": 19,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 2474,
+      "traffic": 39
+    },
+    "4-2": {
+      "street_id": 4,
+      "street_number": 2,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1056,
+      "traffic": 50
+    },
+    "4-20": {
+      "street_id": 4,
+      "street_number": 20,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 2436,
+      "traffic": 38
+    },
+    "4-21": {
+      "street_id": 4,
+      "street_number": 21,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 2436,
+      "traffic": 39
+    },
+    "4-22": {
+      "street_id": 4,
+      "street_number": 22,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 852,
+      "traffic": 45
+    },
+    "4-23": {
+      "street_id": 4,
+      "street_number": 23,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 1594,
+      "traffic": 46
+    },
+    "4-24": {
+      "street_id": 4,
+      "street_number": 24,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 1949,
+      "traffic": 50
+    },
+    "4-25": {
+      "street_id": 4,
+      "street_number": 25,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 3230,
+      "traffic": 49
+    },
+    "4-26": {
+      "street_id": 4,
+      "street_number": 26,
+      "neighborhood": 3,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 13662,
+      "traffic": 40
+    },
+    "4-27": {
+      "street_id": 4,
+      "street_number": 27,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 7538,
+      "traffic": 40
+    },
+    "4-28": {
+      "street_id": 4,
+      "street_number": 28,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 19552,
+      "traffic": 43
+    },
+    "4-29": {
+      "street_id": 4,
+      "street_number": 29,
+      "neighborhood": 2,
+      "building_type": 2,
+      "building_size": 9,
+      "building_version": 1,
+      "total_sqm": 33630,
+      "traffic": 32
+    },
+    "4-3": {
+      "street_id": 4,
+      "street_number": 3,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1771,
+      "traffic": 38
+    },
+    "4-30": {
+      "street_id": 4,
+      "street_number": 30,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 10381,
+      "traffic": 46
+    },
+    "4-31": {
+      "street_id": 4,
+      "street_number": 31,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 7538,
+      "traffic": 40
+    },
+    "4-32": {
+      "street_id": 4,
+      "street_number": 32,
+      "neighborhood": 3,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 17796,
+      "traffic": 36
+    },
+    "4-33": {
+      "street_id": 4,
+      "street_number": 33,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 61167,
+      "traffic": 42
+    },
+    "4-34": {
+      "street_id": 4,
+      "street_number": 34,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 11500,
+      "traffic": 49
+    },
+    "4-35": {
+      "street_id": 4,
+      "street_number": 35,
+      "neighborhood": 2,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 15657,
+      "traffic": 39
+    },
+    "4-37": {
+      "street_id": 4,
+      "street_number": 37,
+      "neighborhood": 5,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 37420,
+      "traffic": 36
+    },
+    "4-39": {
+      "street_id": 4,
+      "street_number": 39,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 9539,
+      "traffic": 48
+    },
+    "4-4": {
+      "street_id": 4,
+      "street_number": 4,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1224,
+      "traffic": 39
+    },
+    "4-41": {
+      "street_id": 4,
+      "street_number": 41,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 5715,
+      "traffic": 50
+    },
+    "4-43": {
+      "street_id": 4,
+      "street_number": 43,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 10891,
+      "traffic": 50
+    },
+    "4-45": {
+      "street_id": 4,
+      "street_number": 45,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 13,
+      "building_version": 1,
+      "total_sqm": 5530,
+      "traffic": 50
+    },
+    "4-47": {
+      "street_id": 4,
+      "street_number": 47,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 4981,
+      "traffic": 50
+    },
+    "4-49": {
+      "street_id": 4,
+      "street_number": 49,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 13,
+      "building_version": 1,
+      "total_sqm": 1799,
+      "traffic": 36
+    },
+    "4-5": {
+      "street_id": 4,
+      "street_number": 5,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1015,
+      "traffic": 49
+    },
+    "4-51": {
+      "street_id": 4,
+      "street_number": 51,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 2858,
+      "traffic": 48
+    },
+    "4-53": {
+      "street_id": 4,
+      "street_number": 53,
+      "neighborhood": 5,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 4051,
+      "traffic": 49
+    },
+    "4-6": {
+      "street_id": 4,
+      "street_number": 6,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 760,
+      "traffic": 41
+    },
+    "4-7": {
+      "street_id": 4,
+      "street_number": 7,
+      "neighborhood": 0,
+      "building_type": 4,
+      "building_size": 3,
+      "building_version": 1,
+      "total_sqm": 3733,
+      "traffic": 48
+    },
+    "4-8": {
+      "street_id": 4,
+      "street_number": 8,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1109,
+      "traffic": 50
+    },
+    "4-9": {
+      "street_id": 4,
+      "street_number": 9,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 638,
+      "traffic": 36
+    },
+    "10-1": {
+      "street_id": 10,
+      "street_number": 1,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 27
+    },
+    "10-10": {
+      "street_id": 10,
+      "street_number": 10,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1280,
+      "traffic": 10
+    },
+    "10-11": {
+      "street_id": 10,
+      "street_number": 11,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 9939,
+      "traffic": 10
+    },
+    "10-12": {
+      "street_id": 10,
+      "street_number": 12,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1280,
+      "traffic": 10
+    },
+    "10-13": {
+      "street_id": 10,
+      "street_number": 13,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1449,
+      "traffic": 15
+    },
+    "10-14": {
+      "street_id": 10,
+      "street_number": 14,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1280,
+      "traffic": 17
+    },
+    "10-15": {
+      "street_id": 10,
+      "street_number": 15,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1474,
+      "traffic": 21
+    },
+    "10-16": {
+      "street_id": 10,
+      "street_number": 16,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1280,
+      "traffic": 24
+    },
+    "10-17": {
+      "street_id": 10,
+      "street_number": 17,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 7195,
+      "traffic": 15
+    },
+    "10-18": {
+      "street_id": 10,
+      "street_number": 18,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1280,
+      "traffic": 32
+    },
+    "10-19": {
+      "street_id": 10,
+      "street_number": 19,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 1153,
+      "traffic": 24
+    },
+    "10-2": {
+      "street_id": 10,
+      "street_number": 2,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3100,
+      "traffic": 24
+    },
+    "10-20": {
+      "street_id": 10,
+      "street_number": 20,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1565,
+      "traffic": 29
+    },
+    "10-21": {
+      "street_id": 10,
+      "street_number": 21,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 1153,
+      "traffic": 24
+    },
+    "10-22": {
+      "street_id": 10,
+      "street_number": 22,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1442,
+      "traffic": 23
+    },
+    "10-24": {
+      "street_id": 10,
+      "street_number": 24,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1442,
+      "traffic": 17
+    },
+    "10-26": {
+      "street_id": 10,
+      "street_number": 26,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1474,
+      "traffic": 11
+    },
+    "10-28": {
+      "street_id": 10,
+      "street_number": 28,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1448,
+      "traffic": 10
+    },
+    "10-3": {
+      "street_id": 10,
+      "street_number": 3,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 2114,
+      "traffic": 39
+    },
+    "10-30": {
+      "street_id": 10,
+      "street_number": 30,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1565,
+      "traffic": 10
+    },
+    "10-32": {
+      "street_id": 10,
+      "street_number": 32,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1474,
+      "traffic": 10
+    },
+    "10-34": {
+      "street_id": 10,
+      "street_number": 34,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1442,
+      "traffic": 10
+    },
+    "10-36": {
+      "street_id": 10,
+      "street_number": 36,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1565,
+      "traffic": 15
+    },
+    "10-38": {
+      "street_id": 10,
+      "street_number": 38,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1442,
+      "traffic": 21
+    },
+    "10-4": {
+      "street_id": 10,
+      "street_number": 4,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 4479,
+      "traffic": 30
+    },
+    "10-40": {
+      "street_id": 10,
+      "street_number": 40,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1280,
+      "traffic": 28
+    },
+    "10-42": {
+      "street_id": 10,
+      "street_number": 42,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1280,
+      "traffic": 35
+    },
+    "10-44": {
+      "street_id": 10,
+      "street_number": 44,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 1333,
+      "traffic": 39
+    },
+    "10-46": {
+      "street_id": 10,
+      "street_number": 46,
+      "neighborhood": 0,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 1,
+      "total_sqm": 3418,
+      "traffic": 26
+    },
+    "10-48": {
+      "street_id": 10,
+      "street_number": 48,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 4317,
+      "traffic": 16
+    },
+    "10-5": {
+      "street_id": 10,
+      "street_number": 5,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 17771,
+      "traffic": 10
+    },
+    "10-50": {
+      "street_id": 10,
+      "street_number": 50,
+      "neighborhood": 0,
+      "building_type": 4,
+      "building_size": 6,
+      "building_version": 1,
+      "total_sqm": 19651,
+      "traffic": 34
+    },
+    "10-52": {
+      "street_id": 10,
+      "street_number": 52,
+      "neighborhood": 0,
+      "building_type": 4,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 19651,
+      "traffic": 34
+    },
+    "10-6": {
+      "street_id": 10,
+      "street_number": 6,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1442,
+      "traffic": 10
+    },
+    "10-7": {
+      "street_id": 10,
+      "street_number": 7,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 5547,
+      "traffic": 30
+    },
+    "10-8": {
+      "street_id": 10,
+      "street_number": 8,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1565,
+      "traffic": 10
+    },
+    "10-9": {
+      "street_id": 10,
+      "street_number": 9,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 11
+    },
+    "27-1": {
+      "street_id": 27,
+      "street_number": 1,
+      "neighborhood": 6,
+      "building_type": 4,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 40
+    },
+    "27-10": {
+      "street_id": 27,
+      "street_number": 10,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 50
+    },
+    "27-11": {
+      "street_id": 27,
+      "street_number": 11,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 36
+    },
+    "27-12": {
+      "street_id": 27,
+      "street_number": 12,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 44
+    },
+    "27-13": {
+      "street_id": 27,
+      "street_number": 13,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 44
+    },
+    "27-14": {
+      "street_id": 27,
+      "street_number": 14,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 39
+    },
+    "27-15": {
+      "street_id": 27,
+      "street_number": 15,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 48
+    },
+    "27-16": {
+      "street_id": 27,
+      "street_number": 16,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 36
+    },
+    "27-17": {
+      "street_id": 27,
+      "street_number": 17,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 49
+    },
+    "27-18": {
+      "street_id": 27,
+      "street_number": 18,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 43
+    },
+    "27-19": {
+      "street_id": 27,
+      "street_number": 19,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 38
+    },
+    "27-2": {
+      "street_id": 27,
+      "street_number": 2,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 50
+    },
+    "27-20": {
+      "street_id": 27,
+      "street_number": 20,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 50
+    },
+    "27-22": {
+      "street_id": 27,
+      "street_number": 22,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 49
+    },
+    "27-24": {
+      "street_id": 27,
+      "street_number": 24,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 44
+    },
+    "27-26": {
+      "street_id": 27,
+      "street_number": 26,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 38
+    },
+    "27-28": {
+      "street_id": 27,
+      "street_number": 28,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 36
+    },
+    "27-3": {
+      "street_id": 27,
+      "street_number": 3,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 50
+    },
+    "27-30": {
+      "street_id": 27,
+      "street_number": 30,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 46
+    },
+    "27-32": {
+      "street_id": 27,
+      "street_number": 32,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 50
+    },
+    "27-4": {
+      "street_id": 27,
+      "street_number": 4,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 44
+    },
+    "27-5": {
+      "street_id": 27,
+      "street_number": 5,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 39
+    },
+    "27-6": {
+      "street_id": 27,
+      "street_number": 6,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 37
+    },
+    "27-7": {
+      "street_id": 27,
+      "street_number": 7,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 34
+    },
+    "27-8": {
+      "street_id": 27,
+      "street_number": 8,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 47
+    },
+    "27-9": {
+      "street_id": 27,
+      "street_number": 9,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 42
+    },
+    "15-10": {
+      "street_id": 15,
+      "street_number": 10,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 5507,
+      "traffic": 40
+    },
+    "15-11": {
+      "street_id": 15,
+      "street_number": 11,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 2249,
+      "traffic": 22
+    },
+    "15-12": {
+      "street_id": 15,
+      "street_number": 12,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 4859,
+      "traffic": 40
+    },
+    "15-13": {
+      "street_id": 15,
+      "street_number": 13,
+      "neighborhood": 5,
+      "building_type": 3,
+      "building_size": 7,
+      "building_version": 1,
+      "total_sqm": 1332,
+      "traffic": 22
+    },
+    "15-14": {
+      "street_id": 15,
+      "street_number": 14,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 10438,
+      "traffic": 40
+    },
+    "15-16": {
+      "street_id": 15,
+      "street_number": 16,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 13,
+      "building_version": 1,
+      "total_sqm": 5308,
+      "traffic": 40
+    },
+    "15-18": {
+      "street_id": 15,
+      "street_number": 18,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 13,
+      "building_version": 1,
+      "total_sqm": 5392,
+      "traffic": 40
+    },
+    "15-2": {
+      "street_id": 15,
+      "street_number": 2,
+      "neighborhood": 3,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 9862,
+      "traffic": 31
+    },
+    "15-20": {
+      "street_id": 15,
+      "street_number": 20,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 13,
+      "building_version": 1,
+      "total_sqm": 4974,
+      "traffic": 25
+    },
+    "15-22": {
+      "street_id": 15,
+      "street_number": 22,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3102,
+      "traffic": 19
+    },
+    "15-24": {
+      "street_id": 15,
+      "street_number": 24,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3694,
+      "traffic": 37
+    },
+    "15-3": {
+      "street_id": 15,
+      "street_number": 3,
+      "neighborhood": 3,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 9939,
+      "traffic": 20
+    },
+    "15-4": {
+      "street_id": 15,
+      "street_number": 4,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 23587,
+      "traffic": 12
+    },
+    "15-5": {
+      "street_id": 15,
+      "street_number": 5,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 10903,
+      "traffic": 18
+    },
+    "15-6": {
+      "street_id": 15,
+      "street_number": 6,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 9,
+      "building_version": 1,
+      "total_sqm": 26911,
+      "traffic": 30
+    },
+    "15-7": {
+      "street_id": 15,
+      "street_number": 7,
+      "neighborhood": 3,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 2215,
+      "traffic": 27
+    },
+    "15-8": {
+      "street_id": 15,
+      "street_number": 8,
+      "neighborhood": 3,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 2115,
+      "traffic": 39
+    },
+    "15-9": {
+      "street_id": 15,
+      "street_number": 9,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 2249,
+      "traffic": 31
+    },
+    "18-1": {
+      "street_id": 18,
+      "street_number": 1,
+      "neighborhood": 0,
+      "building_type": 4,
+      "building_size": 7,
+      "building_version": 1,
+      "total_sqm": 1069,
+      "traffic": 10
+    },
+    "18-2": {
+      "street_id": 18,
+      "street_number": 2,
+      "neighborhood": 0,
+      "building_type": 4,
+      "building_size": 7,
+      "building_version": 1,
+      "total_sqm": 2197,
+      "traffic": 17
+    },
+    "18-3": {
+      "street_id": 18,
+      "street_number": 3,
+      "neighborhood": 2,
+      "building_type": 4,
+      "building_size": 7,
+      "building_version": 1,
+      "total_sqm": 4636,
+      "traffic": 10
+    },
+    "18-4": {
+      "street_id": 18,
+      "street_number": 4,
+      "neighborhood": 2,
+      "building_type": 4,
+      "building_size": 7,
+      "building_version": 1,
+      "total_sqm": 2147,
+      "traffic": 18
+    },
+    "18-5": {
+      "street_id": 18,
+      "street_number": 5,
+      "neighborhood": 2,
+      "building_type": 4,
+      "building_size": 14,
+      "building_version": 1,
+      "total_sqm": 9,
+      "traffic": 10
+    },
+    "18-6": {
+      "street_id": 18,
+      "street_number": 6,
+      "neighborhood": 5,
+      "building_type": 4,
+      "building_size": 7,
+      "building_version": 1,
+      "total_sqm": 2147,
+      "traffic": 18
+    },
+    "18-7": {
+      "street_id": 18,
+      "street_number": 7,
+      "neighborhood": 5,
+      "building_type": 4,
+      "building_size": 7,
+      "building_version": 1,
+      "total_sqm": 2147,
+      "traffic": 18
+    },
+    "18-8": {
+      "street_id": 18,
+      "street_number": 8,
+      "neighborhood": 5,
+      "building_type": 4,
+      "building_size": 7,
+      "building_version": 1,
+      "total_sqm": 2147,
+      "traffic": 18
+    },
+    "18-9": {
+      "street_id": 18,
+      "street_number": 9,
+      "neighborhood": 5,
+      "building_type": 4,
+      "building_size": 7,
+      "building_version": 1,
+      "total_sqm": 2147,
+      "traffic": 18
+    },
+    "2-1": {
+      "street_id": 2,
+      "street_number": 1,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 2114,
+      "traffic": 64
+    },
+    "2-10": {
+      "street_id": 2,
+      "street_number": 10,
+      "neighborhood": 1,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 23146,
+      "traffic": 74
+    },
+    "2-11": {
+      "street_id": 2,
+      "street_number": 11,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 14336,
+      "traffic": 42
+    },
+    "2-12": {
+      "street_id": 2,
+      "street_number": 12,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 5376,
+      "traffic": 72
+    },
+    "2-13": {
+      "street_id": 2,
+      "street_number": 13,
+      "neighborhood": 3,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 5715,
+      "traffic": 43
+    },
+    "2-14": {
+      "street_id": 2,
+      "street_number": 14,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 13,
+      "building_version": 1,
+      "total_sqm": 7794,
+      "traffic": 57
+    },
+    "2-15": {
+      "street_id": 2,
+      "street_number": 15,
+      "neighborhood": 3,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3890,
+      "traffic": 37
+    },
+    "2-16": {
+      "street_id": 2,
+      "street_number": 16,
+      "neighborhood": 1,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 34886,
+      "traffic": 38
+    },
+    "2-17": {
+      "street_id": 2,
+      "street_number": 17,
+      "neighborhood": 3,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 5501,
+      "traffic": 49
+    },
+    "2-18": {
+      "street_id": 2,
+      "street_number": 18,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 18564,
+      "traffic": 42
+    },
+    "2-2": {
+      "street_id": 2,
+      "street_number": 2,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 19111,
+      "traffic": 55
+    },
+    "2-20": {
+      "street_id": 2,
+      "street_number": 20,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 26910,
+      "traffic": 34
+    },
+    "2-22": {
+      "street_id": 2,
+      "street_number": 22,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 71333,
+      "traffic": 20
+    },
+    "2-24": {
+      "street_id": 2,
+      "street_number": 24,
+      "neighborhood": 3,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 82329,
+      "traffic": 39
+    },
+    "2-26": {
+      "street_id": 2,
+      "street_number": 26,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 5971,
+      "traffic": 36
+    },
+    "2-28": {
+      "street_id": 2,
+      "street_number": 28,
+      "neighborhood": 3,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 9862,
+      "traffic": 44
+    },
+    "2-3": {
+      "street_id": 2,
+      "street_number": 3,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 4859,
+      "traffic": 53
+    },
+    "2-30": {
+      "street_id": 2,
+      "street_number": 30,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 8496,
+      "traffic": 47
+    },
+    "2-4": {
+      "street_id": 2,
+      "street_number": 4,
+      "neighborhood": 1,
+      "building_type": 2,
+      "building_size": 9,
+      "building_version": 1,
+      "total_sqm": 33055,
+      "traffic": 72
+    },
+    "2-5": {
+      "street_id": 2,
+      "street_number": 5,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 3945,
+      "traffic": 74
+    },
+    "2-6": {
+      "street_id": 2,
+      "street_number": 6,
+      "neighborhood": 1,
+      "building_type": 2,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 18564,
+      "traffic": 61
+    },
+    "2-7": {
+      "street_id": 2,
+      "street_number": 7,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 39096,
+      "traffic": 44
+    },
+    "2-8": {
+      "street_id": 2,
+      "street_number": 8,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 4159,
+      "traffic": 70
+    },
+    "2-9": {
+      "street_id": 2,
+      "street_number": 9,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 4373,
+      "traffic": 37
+    },
+    "8-1": {
+      "street_id": 8,
+      "street_number": 1,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1648,
+      "traffic": 25
+    },
+    "8-10": {
+      "street_id": 8,
+      "street_number": 10,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1442,
+      "traffic": 10
+    },
+    "8-11": {
+      "street_id": 8,
+      "street_number": 11,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1425,
+      "traffic": 10
+    },
+    "8-12": {
+      "street_id": 8,
+      "street_number": 12,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1154,
+      "traffic": 10
+    },
+    "8-13": {
+      "street_id": 8,
+      "street_number": 13,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1442,
+      "traffic": 10
+    },
+    "8-14": {
+      "street_id": 8,
+      "street_number": 14,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1442,
+      "traffic": 10
+    },
+    "8-15": {
+      "street_id": 8,
+      "street_number": 15,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1154,
+      "traffic": 10
+    },
+    "8-16": {
+      "street_id": 8,
+      "street_number": 16,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1442,
+      "traffic": 10
+    },
+    "8-17": {
+      "street_id": 8,
+      "street_number": 17,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1442,
+      "traffic": 11
+    },
+    "8-18": {
+      "street_id": 8,
+      "street_number": 18,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1587,
+      "traffic": 12
+    },
+    "8-19": {
+      "street_id": 8,
+      "street_number": 19,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1442,
+      "traffic": 17
+    },
+    "8-2": {
+      "street_id": 8,
+      "street_number": 2,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 6901,
+      "traffic": 23
+    },
+    "8-20": {
+      "street_id": 8,
+      "street_number": 20,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1587,
+      "traffic": 18
+    },
+    "8-21": {
+      "street_id": 8,
+      "street_number": 21,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1154,
+      "traffic": 22
+    },
+    "8-22": {
+      "street_id": 8,
+      "street_number": 22,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1154,
+      "traffic": 23
+    },
+    "8-23": {
+      "street_id": 8,
+      "street_number": 23,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1587,
+      "traffic": 27
+    },
+    "8-24": {
+      "street_id": 8,
+      "street_number": 24,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1442,
+      "traffic": 29
+    },
+    "8-25": {
+      "street_id": 8,
+      "street_number": 25,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1587,
+      "traffic": 33
+    },
+    "8-26": {
+      "street_id": 8,
+      "street_number": 26,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1442,
+      "traffic": 34
+    },
+    "8-27": {
+      "street_id": 8,
+      "street_number": 27,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1509,
+      "traffic": 29
+    },
+    "8-28": {
+      "street_id": 8,
+      "street_number": 28,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1280,
+      "traffic": 36
+    },
+    "8-29": {
+      "street_id": 8,
+      "street_number": 29,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 909,
+      "traffic": 22
+    },
+    "8-3": {
+      "street_id": 8,
+      "street_number": 3,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 4249,
+      "traffic": 12
+    },
+    "8-30": {
+      "street_id": 8,
+      "street_number": 30,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1280,
+      "traffic": 29
+    },
+    "8-31": {
+      "street_id": 8,
+      "street_number": 31,
+      "neighborhood": 0,
+      "building_type": 2,
+      "building_size": 0,
+      "building_version": 3,
+      "total_sqm": 909,
+      "traffic": 17
+    },
+    "8-32": {
+      "street_id": 8,
+      "street_number": 32,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1280,
+      "traffic": 22
+    },
+    "8-33": {
+      "street_id": 8,
+      "street_number": 33,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1509,
+      "traffic": 10
+    },
+    "8-34": {
+      "street_id": 8,
+      "street_number": 34,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1280,
+      "traffic": 15
+    },
+    "8-35": {
+      "street_id": 8,
+      "street_number": 35,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 909,
+      "traffic": 10
+    },
+    "8-36": {
+      "street_id": 8,
+      "street_number": 36,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 909,
+      "traffic": 27
+    },
+    "8-37": {
+      "street_id": 8,
+      "street_number": 37,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1507,
+      "traffic": 10
+    },
+    "8-38": {
+      "street_id": 8,
+      "street_number": 38,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 909,
+      "traffic": 10
+    },
+    "8-39": {
+      "street_id": 8,
+      "street_number": 39,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 909,
+      "traffic": 10
+    },
+    "8-4": {
+      "street_id": 8,
+      "street_number": 4,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1587,
+      "traffic": 24
+    },
+    "8-40": {
+      "street_id": 8,
+      "street_number": 40,
+      "neighborhood": 0,
+      "building_type": 2,
+      "building_size": 0,
+      "building_version": 3,
+      "total_sqm": 909,
+      "traffic": 10
+    },
+    "8-41": {
+      "street_id": 8,
+      "street_number": 41,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 909,
+      "traffic": 14
+    },
+    "8-42": {
+      "street_id": 8,
+      "street_number": 42,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 909,
+      "traffic": 10
+    },
+    "8-43": {
+      "street_id": 8,
+      "street_number": 43,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 909,
+      "traffic": 19
+    },
+    "8-44": {
+      "street_id": 8,
+      "street_number": 44,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 940,
+      "traffic": 10
+    },
+    "8-45": {
+      "street_id": 8,
+      "street_number": 45,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1283,
+      "traffic": 25
+    },
+    "8-46": {
+      "street_id": 8,
+      "street_number": 46,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 909,
+      "traffic": 15
+    },
+    "8-47": {
+      "street_id": 8,
+      "street_number": 47,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1283,
+      "traffic": 33
+    },
+    "8-48": {
+      "street_id": 8,
+      "street_number": 48,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 909,
+      "traffic": 20
+    },
+    "8-49": {
+      "street_id": 8,
+      "street_number": 49,
+      "neighborhood": 0,
+      "building_type": 3,
+      "building_size": 7,
+      "building_version": 1,
+      "total_sqm": 2332,
+      "traffic": 27
+    },
+    "8-5": {
+      "street_id": 8,
+      "street_number": 5,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1154,
+      "traffic": 20
+    },
+    "8-50": {
+      "street_id": 8,
+      "street_number": 50,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 909,
+      "traffic": 26
+    },
+    "8-51": {
+      "street_id": 8,
+      "street_number": 51,
+      "neighborhood": 0,
+      "building_type": 3,
+      "building_size": 7,
+      "building_version": 1,
+      "total_sqm": 4113,
+      "traffic": 14
+    },
+    "8-52": {
+      "street_id": 8,
+      "street_number": 52,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1090,
+      "traffic": 33
+    },
+    "8-54": {
+      "street_id": 8,
+      "street_number": 54,
+      "neighborhood": 0,
+      "building_type": 2,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 7195,
+      "traffic": 12
+    },
+    "8-56": {
+      "street_id": 8,
+      "street_number": 56,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1842,
+      "traffic": 27
+    },
+    "8-58": {
+      "street_id": 8,
+      "street_number": 58,
+      "neighborhood": 0,
+      "building_type": 2,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 4966,
+      "traffic": 37
+    },
+    "8-6": {
+      "street_id": 8,
+      "street_number": 6,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1154,
+      "traffic": 18
+    },
+    "8-7": {
+      "street_id": 8,
+      "street_number": 7,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1587,
+      "traffic": 14
+    },
+    "8-8": {
+      "street_id": 8,
+      "street_number": 8,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1442,
+      "traffic": 13
+    },
+    "8-9": {
+      "street_id": 8,
+      "street_number": 9,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1587,
+      "traffic": 10
+    },
+    "25-1": {
+      "street_id": 25,
+      "street_number": 1,
+      "neighborhood": 6,
+      "building_type": 4,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 45
+    },
+    "25-2": {
+      "street_id": 25,
+      "street_number": 2,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 3,
+      "total_sqm": 3208,
+      "traffic": 45
+    },
+    "25-3": {
+      "street_id": 25,
+      "street_number": 3,
+      "neighborhood": 6,
+      "building_type": 4,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 45
+    },
+    "25-4": {
+      "street_id": 25,
+      "street_number": 4,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 3,
+      "total_sqm": 3208,
+      "traffic": 43
+    },
+    "25-6": {
+      "street_id": 25,
+      "street_number": 6,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 17,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 40
+    },
+    "25-8": {
+      "street_id": 25,
+      "street_number": 8,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 18,
+      "building_version": 3,
+      "total_sqm": 3208,
+      "traffic": 34
+    },
+    "13-2": {
+      "street_id": 13,
+      "street_number": 2,
+      "neighborhood": 3,
+      "building_type": 4,
+      "building_size": 16,
+      "building_version": 1,
+      "total_sqm": 48263,
+      "traffic": 18
+    },
+    "13-1": {
+      "street_id": 13,
+      "street_number": 1,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 8258,
+      "traffic": 25
+    },
+    "13-12": {
+      "street_id": 13,
+      "street_number": 12,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 2215,
+      "traffic": 23
+    },
+    "13-11": {
+      "street_id": 13,
+      "street_number": 11,
+      "neighborhood": 3,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 12122,
+      "traffic": 25
+    },
+    "13-13": {
+      "street_id": 13,
+      "street_number": 13,
+      "neighborhood": 3,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 6980,
+      "traffic": 40
+    },
+    "13-15": {
+      "street_id": 13,
+      "street_number": 15,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 17433,
+      "traffic": 40
+    },
+    "13-17": {
+      "street_id": 13,
+      "street_number": 17,
+      "neighborhood": 2,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 102502,
+      "traffic": 28
+    },
+    "13-19": {
+      "street_id": 13,
+      "street_number": 19,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 28571,
+      "traffic": 11
+    },
+    "13-4": {
+      "street_id": 13,
+      "street_number": 4,
+      "neighborhood": 2,
+      "building_type": 2,
+      "building_size": 9,
+      "building_version": 1,
+      "total_sqm": 5762,
+      "traffic": 35
+    },
+    "13-21": {
+      "street_id": 13,
+      "street_number": 21,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 3344,
+      "traffic": 26
+    },
+    "13-23": {
+      "street_id": 13,
+      "street_number": 23,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 1302,
+      "traffic": 32
+    },
+    "13-25": {
+      "street_id": 13,
+      "street_number": 25,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 5453,
+      "traffic": 17
+    },
+    "13-3": {
+      "street_id": 13,
+      "street_number": 3,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 5337,
+      "traffic": 10
+    },
+    "13-6": {
+      "street_id": 13,
+      "street_number": 6,
+      "neighborhood": 2,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 6569,
+      "traffic": 18
+    },
+    "13-5": {
+      "street_id": 13,
+      "street_number": 5,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 26910,
+      "traffic": 24
+    },
+    "13-8": {
+      "street_id": 13,
+      "street_number": 8,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 7118,
+      "traffic": 20
+    },
+    "13-7": {
+      "street_id": 13,
+      "street_number": 7,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 18564,
+      "traffic": 32
+    },
+    "13-10": {
+      "street_id": 13,
+      "street_number": 10,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 7195,
+      "traffic": 15
+    },
+    "13-9": {
+      "street_id": 13,
+      "street_number": 9,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 12771,
+      "traffic": 16
+    },
+    "6-10": {
+      "street_id": 6,
+      "street_number": 10,
+      "neighborhood": 2,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 23965,
+      "traffic": 41
+    },
+    "6-12": {
+      "street_id": 6,
+      "street_number": 12,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 2115,
+      "traffic": 49
+    },
+    "6-14": {
+      "street_id": 6,
+      "street_number": 14,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 4421,
+      "traffic": 37
+    },
+    "6-16": {
+      "street_id": 6,
+      "street_number": 16,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 5376,
+      "traffic": 47
+    },
+    "6-18": {
+      "street_id": 6,
+      "street_number": 18,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 5501,
+      "traffic": 47
+    },
+    "6-2": {
+      "street_id": 6,
+      "street_number": 2,
+      "neighborhood": 0,
+      "building_type": 3,
+      "building_size": 7,
+      "building_version": 1,
+      "total_sqm": 4828,
+      "traffic": 44
+    },
+    "6-20": {
+      "street_id": 6,
+      "street_number": 20,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 4479,
+      "traffic": 37
+    },
+    "6-22": {
+      "street_id": 6,
+      "street_number": 22,
+      "neighborhood": 2,
+      "building_type": 2,
+      "building_size": 9,
+      "building_version": 1,
+      "total_sqm": 11419,
+      "traffic": 38
+    },
+    "6-24": {
+      "street_id": 6,
+      "street_number": 24,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 8496,
+      "traffic": 45
+    },
+    "6-26": {
+      "street_id": 6,
+      "street_number": 26,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 4421,
+      "traffic": 36
+    },
+    "6-28": {
+      "street_id": 6,
+      "street_number": 28,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 4373,
+      "traffic": 42
+    },
+    "6-30": {
+      "street_id": 6,
+      "street_number": 30,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 3230,
+      "traffic": 47
+    },
+    "6-32": {
+      "street_id": 6,
+      "street_number": 32,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 4172,
+      "traffic": 43
+    },
+    "6-34": {
+      "street_id": 6,
+      "street_number": 34,
+      "neighborhood": 5,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 2,
+      "total_sqm": 3088,
+      "traffic": 44
+    },
+    "6-36": {
+      "street_id": 6,
+      "street_number": 36,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 1157,
+      "traffic": 45
+    },
+    "6-38": {
+      "street_id": 6,
+      "street_number": 38,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 13,
+      "building_version": 1,
+      "total_sqm": 4360,
+      "traffic": 38
+    },
+    "6-6": {
+      "street_id": 6,
+      "street_number": 6,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3682,
+      "traffic": 47
+    },
+    "6-40": {
+      "street_id": 6,
+      "street_number": 40,
+      "neighborhood": 5,
+      "building_type": 3,
+      "building_size": 7,
+      "building_version": 3,
+      "total_sqm": 2170,
+      "traffic": 45
+    },
+    "6-42": {
+      "street_id": 6,
+      "street_number": 42,
+      "neighborhood": 5,
+      "building_type": 3,
+      "building_size": 7,
+      "building_version": 1,
+      "total_sqm": 363,
+      "traffic": 43
+    },
+    "6-44": {
+      "street_id": 6,
+      "street_number": 44,
+      "neighborhood": 5,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 1,
+      "total_sqm": 3791,
+      "traffic": 44
+    },
+    "6-46": {
+      "street_id": 6,
+      "street_number": 46,
+      "neighborhood": 5,
+      "building_type": 3,
+      "building_size": 7,
+      "building_version": 1,
+      "total_sqm": 1233,
+      "traffic": 40
+    },
+    "6-4": {
+      "street_id": 6,
+      "street_number": 4,
+      "neighborhood": 2,
+      "building_type": 4,
+      "building_size": 4,
+      "building_version": 1,
+      "total_sqm": 4159,
+      "traffic": 43
+    },
+    "6-8": {
+      "street_id": 6,
+      "street_number": 8,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 1153,
+      "traffic": 35
+    },
+    "12-1": {
+      "street_id": 12,
+      "street_number": 1,
+      "neighborhood": 3,
+      "building_type": 4,
+      "building_size": 4,
+      "building_version": 1,
+      "total_sqm": 4074,
+      "traffic": 25
+    },
+    "12-10": {
+      "street_id": 12,
+      "street_number": 10,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 17777,
+      "traffic": 21
+    },
+    "12-11": {
+      "street_id": 12,
+      "street_number": 11,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 1867,
+      "traffic": 10
+    },
+    "12-12": {
+      "street_id": 12,
+      "street_number": 12,
+      "neighborhood": 3,
+      "building_type": 0,
+      "building_size": 13,
+      "building_version": 1,
+      "total_sqm": 20714,
+      "traffic": 40
+    },
+    "12-13": {
+      "street_id": 12,
+      "street_number": 13,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 3808,
+      "traffic": 15
+    },
+    "12-14": {
+      "street_id": 12,
+      "street_number": 14,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 33757,
+      "traffic": 40
+    },
+    "12-15": {
+      "street_id": 12,
+      "street_number": 15,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 4074,
+      "traffic": 25
+    },
+    "12-16": {
+      "street_id": 12,
+      "street_number": 16,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 13,
+      "building_version": 1,
+      "total_sqm": 21053,
+      "traffic": 35
+    },
+    "12-17": {
+      "street_id": 12,
+      "street_number": 17,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1302,
+      "traffic": 20
+    },
+    "12-18": {
+      "street_id": 12,
+      "street_number": 18,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 13,
+      "building_version": 1,
+      "total_sqm": 29538,
+      "traffic": 13
+    },
+    "12-19": {
+      "street_id": 12,
+      "street_number": 19,
+      "neighborhood": 2,
+      "building_type": 2,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 1450,
+      "traffic": 12
+    },
+    "12-2": {
+      "street_id": 12,
+      "street_number": 2,
+      "neighborhood": 3,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 2215,
+      "traffic": 27
+    },
+    "12-20": {
+      "street_id": 12,
+      "street_number": 20,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 23
+    },
+    "12-21": {
+      "street_id": 12,
+      "street_number": 21,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 9939,
+      "traffic": 24
+    },
+    "12-22": {
+      "street_id": 12,
+      "street_number": 22,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 1450,
+      "traffic": 23
+    },
+    "12-24": {
+      "street_id": 12,
+      "street_number": 24,
+      "neighborhood": 2,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 4249,
+      "traffic": 12
+    },
+    "12-26": {
+      "street_id": 12,
+      "street_number": 26,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 7370,
+      "traffic": 21
+    },
+    "12-3": {
+      "street_id": 12,
+      "street_number": 3,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 4074,
+      "traffic": 25
+    },
+    "12-4": {
+      "street_id": 12,
+      "street_number": 4,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 10903,
+      "traffic": 29
+    },
+    "12-5": {
+      "street_id": 12,
+      "street_number": 5,
+      "neighborhood": 3,
+      "building_type": 5,
+      "building_size": 20,
+      "building_version": 2,
+      "total_sqm": 53133,
+      "traffic": 77
+    },
+    "12-6": {
+      "street_id": 12,
+      "street_number": 6,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 9939,
+      "traffic": 32
+    },
+    "12-7": {
+      "street_id": 12,
+      "street_number": 7,
+      "neighborhood": 2,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 9539,
+      "traffic": 12
+    },
+    "12-8": {
+      "street_id": 12,
+      "street_number": 8,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 18478,
+      "traffic": 34
+    },
+    "12-9": {
+      "street_id": 12,
+      "street_number": 9,
+      "neighborhood": 2,
+      "building_type": 2,
+      "building_size": 9,
+      "building_version": 1,
+      "total_sqm": 10903,
+      "traffic": 10
+    },
+    "28-1": {
+      "street_id": 28,
+      "street_number": 1,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 50
+    },
+    "28-10": {
+      "street_id": 28,
+      "street_number": 10,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 50
+    },
+    "28-11": {
+      "street_id": 28,
+      "street_number": 11,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 50
+    },
+    "28-12": {
+      "street_id": 28,
+      "street_number": 12,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 49
+    },
+    "28-13": {
+      "street_id": 28,
+      "street_number": 13,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 40
+    },
+    "28-14": {
+      "street_id": 28,
+      "street_number": 14,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 46
+    },
+    "28-15": {
+      "street_id": 28,
+      "street_number": 15,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 35
+    },
+    "28-16": {
+      "street_id": 28,
+      "street_number": 16,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 40
+    },
+    "28-17": {
+      "street_id": 28,
+      "street_number": 17,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 45
+    },
+    "28-18": {
+      "street_id": 28,
+      "street_number": 18,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 39
+    },
+    "28-19": {
+      "street_id": 28,
+      "street_number": 19,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 50
+    },
+    "28-2": {
+      "street_id": 28,
+      "street_number": 2,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 50
+    },
+    "28-20": {
+      "street_id": 28,
+      "street_number": 20,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 47
+    },
+    "28-21": {
+      "street_id": 28,
+      "street_number": 21,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 45
+    },
+    "28-22": {
+      "street_id": 28,
+      "street_number": 22,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 50
+    },
+    "28-23": {
+      "street_id": 28,
+      "street_number": 23,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 26
+    },
+    "28-24": {
+      "street_id": 28,
+      "street_number": 24,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 49
+    },
+    "28-26": {
+      "street_id": 28,
+      "street_number": 26,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 44
+    },
+    "28-28": {
+      "street_id": 28,
+      "street_number": 28,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 36
+    },
+    "28-3": {
+      "street_id": 28,
+      "street_number": 3,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 42
+    },
+    "28-30": {
+      "street_id": 28,
+      "street_number": 30,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 47
+    },
+    "28-32": {
+      "street_id": 28,
+      "street_number": 32,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 50
+    },
+    "28-34": {
+      "street_id": 28,
+      "street_number": 34,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 45
+    },
+    "28-36": {
+      "street_id": 28,
+      "street_number": 36,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 41
+    },
+    "28-38": {
+      "street_id": 28,
+      "street_number": 38,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 35
+    },
+    "28-4": {
+      "street_id": 28,
+      "street_number": 4,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 38
+    },
+    "28-40": {
+      "street_id": 28,
+      "street_number": 40,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 41
+    },
+    "28-42": {
+      "street_id": 28,
+      "street_number": 42,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 45
+    },
+    "28-5": {
+      "street_id": 28,
+      "street_number": 5,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 37
+    },
+    "28-6": {
+      "street_id": 28,
+      "street_number": 6,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 38
+    },
+    "28-7": {
+      "street_id": 28,
+      "street_number": 7,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 38
+    },
+    "28-8": {
+      "street_id": 28,
+      "street_number": 8,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 42
+    },
+    "28-9": {
+      "street_id": 28,
+      "street_number": 9,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 45
+    },
+    "16-1": {
+      "street_id": 16,
+      "street_number": 1,
+      "neighborhood": 5,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 11543,
+      "traffic": 40
+    },
+    "16-10": {
+      "street_id": 16,
+      "street_number": 10,
+      "neighborhood": 5,
+      "building_type": 2,
+      "building_size": 0,
+      "building_version": 3,
+      "total_sqm": 2887,
+      "traffic": 21
+    },
+    "16-11": {
+      "street_id": 16,
+      "street_number": 11,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 13,
+      "building_version": 1,
+      "total_sqm": 912,
+      "traffic": 26
+    },
+    "16-12": {
+      "street_id": 16,
+      "street_number": 12,
+      "neighborhood": 5,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 2517,
+      "traffic": 23
+    },
+    "16-13": {
+      "street_id": 16,
+      "street_number": 13,
+      "neighborhood": 5,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 33155,
+      "traffic": 37
+    },
+    "16-14": {
+      "street_id": 16,
+      "street_number": 14,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 912,
+      "traffic": 23
+    },
+    "16-16": {
+      "street_id": 16,
+      "street_number": 16,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 912,
+      "traffic": 29
+    },
+    "16-2": {
+      "street_id": 16,
+      "street_number": 2,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 4981,
+      "traffic": 37
+    },
+    "16-3": {
+      "street_id": 16,
+      "street_number": 3,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 2887,
+      "traffic": 40
+    },
+    "16-4": {
+      "street_id": 16,
+      "street_number": 4,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 13,
+      "building_version": 1,
+      "total_sqm": 2142,
+      "traffic": 27
+    },
+    "16-5": {
+      "street_id": 16,
+      "street_number": 5,
+      "neighborhood": 5,
+      "building_type": 2,
+      "building_size": 9,
+      "building_version": 1,
+      "total_sqm": 10936,
+      "traffic": 40
+    },
+    "16-6": {
+      "street_id": 16,
+      "street_number": 6,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 2443,
+      "traffic": 21
+    },
+    "16-7": {
+      "street_id": 16,
+      "street_number": 7,
+      "neighborhood": 5,
+      "building_type": 2,
+      "building_size": 10,
+      "building_version": 1,
+      "total_sqm": 12256,
+      "traffic": 21
+    },
+    "16-8": {
+      "street_id": 16,
+      "street_number": 8,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 13,
+      "building_version": 1,
+      "total_sqm": 4386,
+      "traffic": 21
+    },
+    "16-9": {
+      "street_id": 16,
+      "street_number": 9,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 13,
+      "building_version": 1,
+      "total_sqm": 912,
+      "traffic": 21
+    },
+    "3-1": {
+      "street_id": 3,
+      "street_number": 1,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 1751,
+      "traffic": 48
+    },
+    "3-11": {
+      "street_id": 3,
+      "street_number": 11,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3682,
+      "traffic": 47
+    },
+    "3-13": {
+      "street_id": 3,
+      "street_number": 13,
+      "neighborhood": 1,
+      "building_type": 2,
+      "building_size": 9,
+      "building_version": 1,
+      "total_sqm": 42433,
+      "traffic": 60
+    },
+    "3-15": {
+      "street_id": 3,
+      "street_number": 15,
+      "neighborhood": 1,
+      "building_type": 5,
+      "building_size": 20,
+      "building_version": 3,
+      "total_sqm": 40352,
+      "traffic": 74
+    },
+    "3-17": {
+      "street_id": 3,
+      "street_number": 17,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 8365,
+      "traffic": 29
+    },
+    "3-19": {
+      "street_id": 3,
+      "street_number": 19,
+      "neighborhood": 3,
+      "building_type": 2,
+      "building_size": 9,
+      "building_version": 1,
+      "total_sqm": 11967,
+      "traffic": 41
+    },
+    "3-2": {
+      "street_id": 3,
+      "street_number": 2,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 4859,
+      "traffic": 41
+    },
+    "3-21": {
+      "street_id": 3,
+      "street_number": 21,
+      "neighborhood": 3,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 58657,
+      "traffic": 46
+    },
+    "3-3": {
+      "street_id": 3,
+      "street_number": 3,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 2878,
+      "traffic": 45
+    },
+    "3-4": {
+      "street_id": 3,
+      "street_number": 4,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 23284,
+      "traffic": 44
+    },
+    "3-5": {
+      "street_id": 3,
+      "street_number": 5,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 2436,
+      "traffic": 38
+    },
+    "3-6": {
+      "street_id": 3,
+      "street_number": 6,
+      "neighborhood": 3,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 8496,
+      "traffic": 47
+    },
+    "3-7": {
+      "street_id": 3,
+      "street_number": 7,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 1867,
+      "traffic": 39
+    },
+    "3-9": {
+      "street_id": 3,
+      "street_number": 9,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3971,
+      "traffic": 44
+    },
+    "9-1": {
+      "street_id": 9,
+      "street_number": 1,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 11770,
+      "traffic": 17
+    },
+    "9-10": {
+      "street_id": 9,
+      "street_number": 10,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 739,
+      "traffic": 15
+    },
+    "9-11": {
+      "street_id": 9,
+      "street_number": 11,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1449,
+      "traffic": 10
+    },
+    "9-12": {
+      "street_id": 9,
+      "street_number": 12,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 601,
+      "traffic": 10
+    },
+    "9-13": {
+      "street_id": 9,
+      "street_number": 13,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1474,
+      "traffic": 11
+    },
+    "9-14": {
+      "street_id": 9,
+      "street_number": 14,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 422,
+      "traffic": 10
+    },
+    "9-15": {
+      "street_id": 9,
+      "street_number": 15,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1442,
+      "traffic": 17
+    },
+    "9-16": {
+      "street_id": 9,
+      "street_number": 16,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1185,
+      "traffic": 10
+    },
+    "9-17": {
+      "street_id": 9,
+      "street_number": 17,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1442,
+      "traffic": 23
+    },
+    "9-18": {
+      "street_id": 9,
+      "street_number": 18,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 422,
+      "traffic": 10
+    },
+    "9-19": {
+      "street_id": 9,
+      "street_number": 19,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1565,
+      "traffic": 29
+    },
+    "9-2": {
+      "street_id": 9,
+      "street_number": 2,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 4074,
+      "traffic": 23
+    },
+    "9-20": {
+      "street_id": 9,
+      "street_number": 20,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 774,
+      "traffic": 10
+    },
+    "9-21": {
+      "street_id": 9,
+      "street_number": 21,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1283,
+      "traffic": 35
+    },
+    "9-22": {
+      "street_id": 9,
+      "street_number": 22,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 591,
+      "traffic": 10
+    },
+    "9-23": {
+      "street_id": 9,
+      "street_number": 23,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3230,
+      "traffic": 39
+    },
+    "9-24": {
+      "street_id": 9,
+      "street_number": 24,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 1185,
+      "traffic": 15
+    },
+    "9-25": {
+      "street_id": 9,
+      "street_number": 25,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 725,
+      "traffic": 29
+    },
+    "9-26": {
+      "street_id": 9,
+      "street_number": 26,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 616,
+      "traffic": 20
+    },
+    "9-27": {
+      "street_id": 9,
+      "street_number": 27,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 443,
+      "traffic": 25
+    },
+    "9-28": {
+      "street_id": 9,
+      "street_number": 28,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 443,
+      "traffic": 24
+    },
+    "9-29": {
+      "street_id": 9,
+      "street_number": 29,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 739,
+      "traffic": 21
+    },
+    "9-3": {
+      "street_id": 9,
+      "street_number": 3,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 11,
+      "building_version": 1,
+      "total_sqm": 5647,
+      "traffic": 32
+    },
+    "9-30": {
+      "street_id": 9,
+      "street_number": 30,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 601,
+      "traffic": 27
+    },
+    "9-31": {
+      "street_id": 9,
+      "street_number": 31,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 601,
+      "traffic": 18
+    },
+    "9-32": {
+      "street_id": 9,
+      "street_number": 32,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 739,
+      "traffic": 31
+    },
+    "9-33": {
+      "street_id": 9,
+      "street_number": 33,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 443,
+      "traffic": 14
+    },
+    "9-34": {
+      "street_id": 9,
+      "street_number": 34,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 443,
+      "traffic": 35
+    },
+    "9-35": {
+      "street_id": 9,
+      "street_number": 35,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 616,
+      "traffic": 11
+    },
+    "9-36": {
+      "street_id": 9,
+      "street_number": 36,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 422,
+      "traffic": 38
+    },
+    "9-37": {
+      "street_id": 9,
+      "street_number": 37,
+      "neighborhood": 0,
+      "building_type": 2,
+      "building_size": 0,
+      "building_version": 3,
+      "total_sqm": 1461,
+      "traffic": 10
+    },
+    "9-38": {
+      "street_id": 9,
+      "street_number": 38,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 906,
+      "traffic": 35
+    },
+    "9-39": {
+      "street_id": 9,
+      "street_number": 39,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 591,
+      "traffic": 10
+    },
+    "9-4": {
+      "street_id": 9,
+      "street_number": 4,
+      "neighborhood": 1,
+      "building_type": 2,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 3344,
+      "traffic": 12
+    },
+    "9-40": {
+      "street_id": 9,
+      "street_number": 40,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 616,
+      "traffic": 30
+    },
+    "9-41": {
+      "street_id": 9,
+      "street_number": 41,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 774,
+      "traffic": 10
+    },
+    "9-42": {
+      "street_id": 9,
+      "street_number": 42,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 443,
+      "traffic": 26
+    },
+    "9-43": {
+      "street_id": 9,
+      "street_number": 43,
+      "neighborhood": 0,
+      "building_type": 2,
+      "building_size": 0,
+      "building_version": 3,
+      "total_sqm": 422,
+      "traffic": 10
+    },
+    "9-44": {
+      "street_id": 9,
+      "street_number": 44,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 739,
+      "traffic": 23
+    },
+    "9-45": {
+      "street_id": 9,
+      "street_number": 45,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1185,
+      "traffic": 10
+    },
+    "9-46": {
+      "street_id": 9,
+      "street_number": 46,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 601,
+      "traffic": 19
+    },
+    "9-47": {
+      "street_id": 9,
+      "street_number": 47,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 422,
+      "traffic": 15
+    },
+    "9-48": {
+      "street_id": 9,
+      "street_number": 48,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 422,
+      "traffic": 15
+    },
+    "9-49": {
+      "street_id": 9,
+      "street_number": 49,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 601,
+      "traffic": 19
+    },
+    "9-5": {
+      "street_id": 9,
+      "street_number": 5,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1565,
+      "traffic": 10
+    },
+    "9-50": {
+      "street_id": 9,
+      "street_number": 50,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1185,
+      "traffic": 10
+    },
+    "9-51": {
+      "street_id": 9,
+      "street_number": 51,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 739,
+      "traffic": 23
+    },
+    "9-52": {
+      "street_id": 9,
+      "street_number": 52,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 422,
+      "traffic": 10
+    },
+    "9-53": {
+      "street_id": 9,
+      "street_number": 53,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 443,
+      "traffic": 26
+    },
+    "9-54": {
+      "street_id": 9,
+      "street_number": 54,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 774,
+      "traffic": 10
+    },
+    "9-55": {
+      "street_id": 9,
+      "street_number": 55,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 616,
+      "traffic": 30
+    },
+    "9-56": {
+      "street_id": 9,
+      "street_number": 56,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 591,
+      "traffic": 10
+    },
+    "9-57": {
+      "street_id": 9,
+      "street_number": 57,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 906,
+      "traffic": 35
+    },
+    "9-58": {
+      "street_id": 9,
+      "street_number": 58,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1461,
+      "traffic": 10
+    },
+    "9-59": {
+      "street_id": 9,
+      "street_number": 59,
+      "neighborhood": 0,
+      "building_type": 3,
+      "building_size": 7,
+      "building_version": 1,
+      "total_sqm": 1201,
+      "traffic": 31
+    },
+    "9-6": {
+      "street_id": 9,
+      "street_number": 6,
+      "neighborhood": 1,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 7733,
+      "traffic": 32
+    },
+    "9-60": {
+      "street_id": 9,
+      "street_number": 60,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 616,
+      "traffic": 11
+    },
+    "9-61": {
+      "street_id": 9,
+      "street_number": 61,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 9815,
+      "traffic": 20
+    },
+    "9-62": {
+      "street_id": 9,
+      "street_number": 62,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 443,
+      "traffic": 14
+    },
+    "9-64": {
+      "street_id": 9,
+      "street_number": 64,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 601,
+      "traffic": 18
+    },
+    "9-66": {
+      "street_id": 9,
+      "street_number": 66,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 739,
+      "traffic": 21
+    },
+    "9-68": {
+      "street_id": 9,
+      "street_number": 68,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 443,
+      "traffic": 25
+    },
+    "9-7": {
+      "street_id": 9,
+      "street_number": 7,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1442,
+      "traffic": 10
+    },
+    "9-70": {
+      "street_id": 9,
+      "street_number": 70,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 725,
+      "traffic": 29
+    },
+    "9-72": {
+      "street_id": 9,
+      "street_number": 72,
+      "neighborhood": 0,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 641,
+      "traffic": 34
+    },
+    "9-74": {
+      "street_id": 9,
+      "street_number": 74,
+      "neighborhood": 0,
+      "building_type": 2,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 1123,
+      "traffic": 27
+    },
+    "9-76": {
+      "street_id": 9,
+      "street_number": 76,
+      "neighborhood": 0,
+      "building_type": 4,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 1569,
+      "traffic": 14
+    },
+    "9-78": {
+      "street_id": 9,
+      "street_number": 78,
+      "neighborhood": 0,
+      "building_type": 1,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 2705,
+      "traffic": 37
+    },
+    "9-8": {
+      "street_id": 9,
+      "street_number": 8,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1185,
+      "traffic": 24
+    },
+    "9-80": {
+      "street_id": 9,
+      "street_number": 80,
+      "neighborhood": 0,
+      "building_type": 4,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 6250,
+      "traffic": 22
+    },
+    "9-9": {
+      "street_id": 9,
+      "street_number": 9,
+      "neighborhood": 1,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 1565,
+      "traffic": 10
+    },
+    "22-1": {
+      "street_id": 22,
+      "street_number": 1,
+      "neighborhood": 5,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 1,
+      "total_sqm": 8236,
+      "traffic": 38
+    },
+    "22-10": {
+      "street_id": 22,
+      "street_number": 10,
+      "neighborhood": 5,
+      "building_type": 3,
+      "building_size": 7,
+      "building_version": 2,
+      "total_sqm": 690,
+      "traffic": 31
+    },
+    "22-11": {
+      "street_id": 22,
+      "street_number": 11,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 3745,
+      "traffic": 38
+    },
+    "22-12": {
+      "street_id": 22,
+      "street_number": 12,
+      "neighborhood": 5,
+      "building_type": 3,
+      "building_size": 7,
+      "building_version": 1,
+      "total_sqm": 1273,
+      "traffic": 40
+    },
+    "22-13": {
+      "street_id": 22,
+      "street_number": 13,
+      "neighborhood": 5,
+      "building_type": 4,
+      "building_size": 4,
+      "building_version": 1,
+      "total_sqm": 12408,
+      "traffic": 14
+    },
+    "22-14": {
+      "street_id": 22,
+      "street_number": 14,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 1757,
+      "traffic": 40
+    },
+    "22-15": {
+      "street_id": 22,
+      "street_number": 15,
+      "neighborhood": 5,
+      "building_type": 4,
+      "building_size": 8,
+      "building_version": 4,
+      "total_sqm": 2623,
+      "traffic": 26
+    },
+    "22-16": {
+      "street_id": 22,
+      "street_number": 16,
+      "neighborhood": 5,
+      "building_type": 2,
+      "building_size": 0,
+      "building_version": 3,
+      "total_sqm": 2887,
+      "traffic": 27
+    },
+    "22-18": {
+      "street_id": 22,
+      "street_number": 18,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3005,
+      "traffic": 16
+    },
+    "22-2": {
+      "street_id": 22,
+      "street_number": 2,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 2858,
+      "traffic": 38
+    },
+    "22-20": {
+      "street_id": 22,
+      "street_number": 20,
+      "neighborhood": 5,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 912,
+      "traffic": 14
+    },
+    "22-22": {
+      "street_id": 22,
+      "street_number": 22,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 2887,
+      "traffic": 21
+    },
+    "22-24": {
+      "street_id": 22,
+      "street_number": 24,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 2887,
+      "traffic": 29
+    },
+    "22-26": {
+      "street_id": 22,
+      "street_number": 26,
+      "neighborhood": 5,
+      "building_type": 3,
+      "building_size": 7,
+      "building_version": 1,
+      "total_sqm": 1332,
+      "traffic": 37
+    },
+    "22-3": {
+      "street_id": 22,
+      "street_number": 3,
+      "neighborhood": 5,
+      "building_type": 3,
+      "building_size": 7,
+      "building_version": 1,
+      "total_sqm": 4843,
+      "traffic": 10
+    },
+    "22-4": {
+      "street_id": 22,
+      "street_number": 4,
+      "neighborhood": 5,
+      "building_type": 3,
+      "building_size": 7,
+      "building_version": 3,
+      "total_sqm": 2170,
+      "traffic": 22
+    },
+    "22-5": {
+      "street_id": 22,
+      "street_number": 5,
+      "neighborhood": 5,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 1,
+      "total_sqm": 1292,
+      "traffic": 10
+    },
+    "22-6": {
+      "street_id": 22,
+      "street_number": 6,
+      "neighborhood": 5,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 2,
+      "total_sqm": 3768,
+      "traffic": 10
+    },
+    "22-7": {
+      "street_id": 22,
+      "street_number": 7,
+      "neighborhood": 5,
+      "building_type": 3,
+      "building_size": 7,
+      "building_version": 1,
+      "total_sqm": 795,
+      "traffic": 26
+    },
+    "22-8": {
+      "street_id": 22,
+      "street_number": 8,
+      "neighborhood": 5,
+      "building_type": 3,
+      "building_size": 7,
+      "building_version": 1,
+      "total_sqm": 1507,
+      "traffic": 17
+    },
+    "22-9": {
+      "street_id": 22,
+      "street_number": 9,
+      "neighborhood": 5,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 2653,
+      "traffic": 39
+    },
+    "34-1": {
+      "street_id": 34,
+      "street_number": 1,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 17,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 20
+    },
+    "34-10": {
+      "street_id": 34,
+      "street_number": 10,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 17,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 32
+    },
+    "34-11": {
+      "street_id": 34,
+      "street_number": 11,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 39
+    },
+    "34-12": {
+      "street_id": 34,
+      "street_number": 12,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 39
+    },
+    "34-13": {
+      "street_id": 34,
+      "street_number": 13,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 33
+    },
+    "34-14": {
+      "street_id": 34,
+      "street_number": 14,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 34
+    },
+    "34-15": {
+      "street_id": 34,
+      "street_number": 15,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 28
+    },
+    "34-16": {
+      "street_id": 34,
+      "street_number": 16,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 29
+    },
+    "34-17": {
+      "street_id": 34,
+      "street_number": 17,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 23
+    },
+    "34-18": {
+      "street_id": 34,
+      "street_number": 18,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 24
+    },
+    "34-19": {
+      "street_id": 34,
+      "street_number": 19,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 23
+    },
+    "34-2": {
+      "street_id": 34,
+      "street_number": 2,
+      "neighborhood": 6,
+      "building_type": 4,
+      "building_size": 12,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 37
+    },
+    "34-20": {
+      "street_id": 34,
+      "street_number": 20,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 22
+    },
+    "34-21": {
+      "street_id": 34,
+      "street_number": 21,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 28
+    },
+    "34-22": {
+      "street_id": 34,
+      "street_number": 22,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 27
+    },
+    "34-23": {
+      "street_id": 34,
+      "street_number": 23,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 33
+    },
+    "34-24": {
+      "street_id": 34,
+      "street_number": 24,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 32
+    },
+    "34-25": {
+      "street_id": 34,
+      "street_number": 25,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 38
+    },
+    "34-26": {
+      "street_id": 34,
+      "street_number": 26,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 37
+    },
+    "34-27": {
+      "street_id": 34,
+      "street_number": 27,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 48
+    },
+    "34-28": {
+      "street_id": 34,
+      "street_number": 28,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 43
+    },
+    "34-3": {
+      "street_id": 34,
+      "street_number": 3,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 17,
+      "building_version": 3,
+      "total_sqm": 3208,
+      "traffic": 38
+    },
+    "34-4": {
+      "street_id": 34,
+      "street_number": 4,
+      "neighborhood": 6,
+      "building_type": 4,
+      "building_size": 4,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 37
+    },
+    "34-5": {
+      "street_id": 34,
+      "street_number": 5,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 17,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 20
+    },
+    "34-6": {
+      "street_id": 34,
+      "street_number": 6,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 18,
+      "building_version": 3,
+      "total_sqm": 3208,
+      "traffic": 36
+    },
+    "34-7": {
+      "street_id": 34,
+      "street_number": 7,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 17,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 30
+    },
+    "34-8": {
+      "street_id": 34,
+      "street_number": 8,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 18,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 20
+    },
+    "34-9": {
+      "street_id": 34,
+      "street_number": 9,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 44
+    },
+    "30-1": {
+      "street_id": 30,
+      "street_number": 1,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 20
+    },
+    "30-10": {
+      "street_id": 30,
+      "street_number": 10,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 38
+    },
+    "30-11": {
+      "street_id": 30,
+      "street_number": 11,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 20
+    },
+    "30-13": {
+      "street_id": 30,
+      "street_number": 13,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 20
+    },
+    "30-15": {
+      "street_id": 30,
+      "street_number": 15,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 21
+    },
+    "30-17": {
+      "street_id": 30,
+      "street_number": 17,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 27
+    },
+    "30-19": {
+      "street_id": 30,
+      "street_number": 19,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 33
+    },
+    "30-2": {
+      "street_id": 30,
+      "street_number": 2,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 18,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 34
+    },
+    "30-20": {
+      "street_id": 30,
+      "street_number": 20,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 44
+    },
+    "30-18": {
+      "street_id": 30,
+      "street_number": 18,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 27
+    },
+    "30-16": {
+      "street_id": 30,
+      "street_number": 16,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 27
+    },
+    "30-14": {
+      "street_id": 30,
+      "street_number": 14,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 27
+    },
+    "30-12": {
+      "street_id": 30,
+      "street_number": 12,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 27
+    },
+    "30-21": {
+      "street_id": 30,
+      "street_number": 21,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 39
+    },
+    "30-23": {
+      "street_id": 30,
+      "street_number": 23,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 48
+    },
+    "30-25": {
+      "street_id": 30,
+      "street_number": 25,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 27
+    },
+    "30-27": {
+      "street_id": 30,
+      "street_number": 27,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 44
+    },
+    "30-29": {
+      "street_id": 30,
+      "street_number": 29,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 39
+    },
+    "30-3": {
+      "street_id": 30,
+      "street_number": 3,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 35
+    },
+    "30-31": {
+      "street_id": 30,
+      "street_number": 31,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 33
+    },
+    "30-33": {
+      "street_id": 30,
+      "street_number": 33,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 28
+    },
+    "30-35": {
+      "street_id": 30,
+      "street_number": 35,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 23
+    },
+    "30-37": {
+      "street_id": 30,
+      "street_number": 37,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 23
+    },
+    "30-39": {
+      "street_id": 30,
+      "street_number": 39,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 28
+    },
+    "30-4": {
+      "street_id": 30,
+      "street_number": 4,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 17,
+      "building_version": 3,
+      "total_sqm": 3208,
+      "traffic": 38
+    },
+    "30-41": {
+      "street_id": 30,
+      "street_number": 41,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 33
+    },
+    "30-43": {
+      "street_id": 30,
+      "street_number": 43,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 38
+    },
+    "30-45": {
+      "street_id": 30,
+      "street_number": 45,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 27
+    },
+    "30-5": {
+      "street_id": 30,
+      "street_number": 5,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 49
+    },
+    "30-6": {
+      "street_id": 30,
+      "street_number": 6,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 48
+    },
+    "30-7": {
+      "street_id": 30,
+      "street_number": 7,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 31
+    },
+    "30-8": {
+      "street_id": 30,
+      "street_number": 8,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 45
+    },
+    "30-9": {
+      "street_id": 30,
+      "street_number": 9,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 0,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 23
+    },
+    "33-1": {
+      "street_id": 33,
+      "street_number": 1,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 17,
+      "building_version": 3,
+      "total_sqm": 3208,
+      "traffic": 20
+    },
+    "33-10": {
+      "street_id": 33,
+      "street_number": 10,
+      "neighborhood": 6,
+      "building_type": 4,
+      "building_size": 0,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 40
+    },
+    "33-11": {
+      "street_id": 33,
+      "street_number": 11,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 22
+    },
+    "33-12": {
+      "street_id": 33,
+      "street_number": 12,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 45
+    },
+    "33-13": {
+      "street_id": 33,
+      "street_number": 13,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 23
+    },
+    "33-14": {
+      "street_id": 33,
+      "street_number": 14,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 39
+    },
+    "33-15": {
+      "street_id": 33,
+      "street_number": 15,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 28
+    },
+    "33-16": {
+      "street_id": 33,
+      "street_number": 16,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 34
+    },
+    "33-17": {
+      "street_id": 33,
+      "street_number": 17,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 34
+    },
+    "33-18": {
+      "street_id": 33,
+      "street_number": 18,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 29
+    },
+    "33-19": {
+      "street_id": 33,
+      "street_number": 19,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 39
+    },
+    "33-2": {
+      "street_id": 33,
+      "street_number": 2,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 17,
+      "building_version": 3,
+      "total_sqm": 3208,
+      "traffic": 20
+    },
+    "33-20": {
+      "street_id": 33,
+      "street_number": 20,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 24
+    },
+    "33-21": {
+      "street_id": 33,
+      "street_number": 21,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 48
+    },
+    "33-22": {
+      "street_id": 33,
+      "street_number": 22,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 21
+    },
+    "33-24": {
+      "street_id": 33,
+      "street_number": 24,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 27
+    },
+    "33-26": {
+      "street_id": 33,
+      "street_number": 26,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 32
+    },
+    "33-28": {
+      "street_id": 33,
+      "street_number": 28,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 37
+    },
+    "33-3": {
+      "street_id": 33,
+      "street_number": 3,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 43
+    },
+    "33-30": {
+      "street_id": 33,
+      "street_number": 30,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 43
+    },
+    "33-4": {
+      "street_id": 33,
+      "street_number": 4,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 17,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 39
+    },
+    "33-5": {
+      "street_id": 33,
+      "street_number": 5,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 38
+    },
+    "33-6": {
+      "street_id": 33,
+      "street_number": 6,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 3,
+      "total_sqm": 3208,
+      "traffic": 20
+    },
+    "33-7": {
+      "street_id": 33,
+      "street_number": 7,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 33
+    },
+    "33-8": {
+      "street_id": 33,
+      "street_number": 8,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 17,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 27
+    },
+    "33-9": {
+      "street_id": 33,
+      "street_number": 9,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 28
+    },
+    "31-1": {
+      "street_id": 31,
+      "street_number": 1,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 3,
+      "total_sqm": 3208,
+      "traffic": 26
+    },
+    "31-10": {
+      "street_id": 31,
+      "street_number": 10,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 45
+    },
+    "31-11": {
+      "street_id": 31,
+      "street_number": 11,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 18,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 23
+    },
+    "31-12": {
+      "street_id": 31,
+      "street_number": 12,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 50
+    },
+    "31-2": {
+      "street_id": 31,
+      "street_number": 2,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 17,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 42
+    },
+    "31-3": {
+      "street_id": 31,
+      "street_number": 3,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 17,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 20
+    },
+    "31-4": {
+      "street_id": 31,
+      "street_number": 4,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 3,
+      "total_sqm": 3208,
+      "traffic": 23
+    },
+    "31-5": {
+      "street_id": 31,
+      "street_number": 5,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 17,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 39
+    },
+    "31-6": {
+      "street_id": 31,
+      "street_number": 6,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 18,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 34
+    },
+    "31-7": {
+      "street_id": 31,
+      "street_number": 7,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 3,
+      "total_sqm": 3208,
+      "traffic": 41
+    },
+    "31-8": {
+      "street_id": 31,
+      "street_number": 8,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 3,
+      "total_sqm": 3208,
+      "traffic": 25
+    },
+    "31-9": {
+      "street_id": 31,
+      "street_number": 9,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 17,
+      "building_version": 3,
+      "total_sqm": 3208,
+      "traffic": 20
+    },
+    "35-1": {
+      "street_id": 35,
+      "street_number": 1,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 3,
+      "total_sqm": 3208,
+      "traffic": 31
+    },
+    "35-11": {
+      "street_id": 35,
+      "street_number": 11,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 32
+    },
+    "35-13": {
+      "street_id": 35,
+      "street_number": 13,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 27
+    },
+    "35-15": {
+      "street_id": 35,
+      "street_number": 15,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 22
+    },
+    "35-17": {
+      "street_id": 35,
+      "street_number": 17,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 20
+    },
+    "35-19": {
+      "street_id": 35,
+      "street_number": 19,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 20
+    },
+    "35-21": {
+      "street_id": 35,
+      "street_number": 21,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 20
+    },
+    "35-23": {
+      "street_id": 35,
+      "street_number": 23,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 22
+    },
+    "35-3": {
+      "street_id": 35,
+      "street_number": 3,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 3,
+      "total_sqm": 3208,
+      "traffic": 34
+    },
+    "35-5": {
+      "street_id": 35,
+      "street_number": 5,
+      "neighborhood": 6,
+      "building_type": 4,
+      "building_size": 3,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 46
+    },
+    "35-7": {
+      "street_id": 35,
+      "street_number": 7,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 43
+    },
+    "35-9": {
+      "street_id": 35,
+      "street_number": 9,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 38
+    },
+    "32-1": {
+      "street_id": 32,
+      "street_number": 1,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 17,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 42
+    },
+    "32-10": {
+      "street_id": 32,
+      "street_number": 10,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 34
+    },
+    "32-11": {
+      "street_id": 32,
+      "street_number": 11,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 33
+    },
+    "32-12": {
+      "street_id": 32,
+      "street_number": 12,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 29
+    },
+    "32-13": {
+      "street_id": 32,
+      "street_number": 13,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 49
+    },
+    "32-14": {
+      "street_id": 32,
+      "street_number": 14,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 24
+    },
+    "32-16": {
+      "street_id": 32,
+      "street_number": 16,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 21
+    },
+    "32-18": {
+      "street_id": 32,
+      "street_number": 18,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 26
+    },
+    "32-2": {
+      "street_id": 32,
+      "street_number": 2,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 17,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 20
+    },
+    "32-20": {
+      "street_id": 32,
+      "street_number": 20,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 5,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 32
+    },
+    "32-22": {
+      "street_id": 32,
+      "street_number": 22,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 37
+    },
+    "32-24": {
+      "street_id": 32,
+      "street_number": 24,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 42
+    },
+    "32-3": {
+      "street_id": 32,
+      "street_number": 3,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 17,
+      "building_version": 3,
+      "total_sqm": 3208,
+      "traffic": 20
+    },
+    "32-4": {
+      "street_id": 32,
+      "street_number": 4,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 18,
+      "building_version": 2,
+      "total_sqm": 3208,
+      "traffic": 33
+    },
+    "32-5": {
+      "street_id": 32,
+      "street_number": 5,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 3,
+      "total_sqm": 3208,
+      "traffic": 26
+    },
+    "32-6": {
+      "street_id": 32,
+      "street_number": 6,
+      "neighborhood": 6,
+      "building_type": 1,
+      "building_size": 2,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 49
+    },
+    "32-7": {
+      "street_id": 32,
+      "street_number": 7,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 8,
+      "building_version": 3,
+      "total_sqm": 3208,
+      "traffic": 49
+    },
+    "32-8": {
+      "street_id": 32,
+      "street_number": 8,
+      "neighborhood": 6,
+      "building_type": 0,
+      "building_size": 1,
+      "building_version": 1,
+      "total_sqm": 3208,
+      "traffic": 40
+    },
+    "32-9": {
+      "street_id": 32,
+      "street_number": 9,
+      "neighborhood": 6,
+      "building_type": 3,
+      "building_size": 18,
+      "building_version": 3,
+      "total_sqm": 3208,
+      "traffic": 21
+    }
+  }
+}

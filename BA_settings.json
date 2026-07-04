@@ -1,0 +1,29 @@
+{
+  "empire_name": "My Empire",
+  "mission": "Build a diversified retail-and-manufacturing empire across the city — quality products at fair prices, run lean and profitable, growing by reinvesting smartly.",
+  "vision": "To be the city's most respected empire: present in every district, integrated from factory to storefront, and known for operational excellence.",
+  "save_dir": "",
+  "businesses": [
+    {
+      "name": "My Store",
+      "type": "retail",
+      "opened_day": 1,
+      "closed_day": null,
+      "aliases": [],
+      "addresses": [
+        {
+          "address": "1 1st Avenue",
+          "from_day": 1,
+          "to_day": null
+        }
+      ]
+    }
+  ],
+  "hr_managers": {},
+  "mfg_suggest_min_daily_rev": 330000,
+  "manufacturing": {
+    "operating_hours_per_day": 24,
+    "operating_schedule": null,
+    "machine_counts": {}
+  }
+}

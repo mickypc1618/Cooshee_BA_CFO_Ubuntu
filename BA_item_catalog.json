@@ -1,0 +1,3339 @@
+{
+  "_source": "items AssetBundle + locale/en.json display names",
+  "_extracted": "2026-06-16",
+  "_game_build": "2022.3.62f2 (Big Ambitions EA 0.10)",
+  "_note": "Authoritative id->display-name/category/wholesale for every item. Server uses this as a naming fallback; player BA_item_ids.json overrides. Regenerate with archive/probes_v0.99_factory/_extract_items.py after a patch.",
+  "items": {
+    "1": {
+      "name": "Pizza Oven",
+      "category": "machine",
+      "internal": "PizzaOven"
+    },
+    "2": {
+      "name": "Hotdog",
+      "category": "product",
+      "wholesale": 4.45
+    },
+    "3": {
+      "name": "Soda Can",
+      "category": "product",
+      "wholesale": 0.5,
+      "internal": "SodaCan"
+    },
+    "4": {
+      "name": "Open Cardboard Box",
+      "category": "other",
+      "internal": "OpenCardboardBox"
+    },
+    "5": {
+      "name": "Closed Cardboard Box",
+      "category": "furniture",
+      "internal": "ClosedCardboardBox"
+    },
+    "6": {
+      "name": "Pizza",
+      "category": "product",
+      "wholesale": 8.0
+    },
+    "7": {
+      "name": "Industrial Fryer Machine",
+      "category": "machine",
+      "internal": "IndustrialFryerMachine"
+    },
+    "8": {
+      "name": "Rounded Shelf",
+      "category": "machine",
+      "internal": "RoundedShelf"
+    },
+    "9": {
+      "name": "Standard Fridge",
+      "category": "furniture",
+      "internal": "StandardFridge"
+    },
+    "10": {
+      "name": "Standard Bed",
+      "category": "furniture",
+      "internal": "Bed1"
+    },
+    "11": {
+      "name": "Small Cabinet",
+      "category": "furniture",
+      "internal": "SmallCabinet"
+    },
+    "12": {
+      "name": "Hotdog Grill",
+      "category": "machine",
+      "internal": "HotdogGrill"
+    },
+    "13": {
+      "name": "Paper Bag",
+      "category": "furniture",
+      "wholesale": 0.16,
+      "internal": "PaperBag"
+    },
+    "14": {
+      "name": "Floor Lamp",
+      "category": "furniture",
+      "internal": "FloorLamp"
+    },
+    "15": {
+      "name": "Henningsen Pinecone",
+      "category": "furniture",
+      "internal": "CeilingLampPinecone"
+    },
+    "16": {
+      "name": "Cleaning Station",
+      "category": "furniture",
+      "internal": "CleaningStation"
+    },
+    "17": {
+      "name": "King Sized Bed",
+      "category": "furniture",
+      "internal": "KingSizeBed"
+    },
+    "18": {
+      "name": "Industrial Grill",
+      "category": "machine",
+      "internal": "IndustrialGrill"
+    },
+    "19": {
+      "name": "Burger",
+      "category": "product",
+      "wholesale": 4.75
+    },
+    "20": {
+      "name": "Gift (Expensive)",
+      "category": "product",
+      "wholesale": 7.0,
+      "internal": "ExpensiveGift"
+    },
+    "21": {
+      "name": "Drinks Fridge",
+      "category": "machine",
+      "internal": "DrinksFridge"
+    },
+    "22": {
+      "name": "French Fries",
+      "category": "product",
+      "wholesale": 2.22,
+      "internal": "FrenchFries"
+    },
+    "23": {
+      "name": "Regular Chair",
+      "category": "furniture",
+      "internal": "RegularChair"
+    },
+    "24": {
+      "name": "Modern Coffee Table",
+      "category": "furniture",
+      "internal": "CoffeeTable1"
+    },
+    "25": {
+      "name": "Storage Shelf",
+      "category": "furniture",
+      "internal": "StorageShelf"
+    },
+    "26": {
+      "name": "Fresh Food",
+      "category": "product",
+      "wholesale": 2.5,
+      "internal": "FreshFood"
+    },
+    "27": {
+      "name": "Oval Coffee Table",
+      "category": "furniture",
+      "internal": "CoffeeTable2"
+    },
+    "28": {
+      "name": "Industrial Fridge",
+      "category": "machine",
+      "internal": "IndustrialFridge"
+    },
+    "29": {
+      "name": "Frozen Food",
+      "category": "product",
+      "wholesale": 1.1,
+      "internal": "FrozenFood"
+    },
+    "30": {
+      "name": "Double-sided Coffee Table",
+      "category": "furniture",
+      "internal": "CoffeeTable3"
+    },
+    "31": {
+      "name": "Multipurpose Chair",
+      "category": "furniture",
+      "internal": "MultiPurposeChair"
+    },
+    "32": {
+      "name": "Computer",
+      "category": "furniture"
+    },
+    "33": {
+      "name": "Standard Office Desk",
+      "category": "furniture",
+      "internal": "OfficeDesk1"
+    },
+    "34": {
+      "name": "Standard Table",
+      "category": "furniture",
+      "internal": "Table1"
+    },
+    "35": {
+      "name": "Cash Register",
+      "category": "machine",
+      "internal": "CashRegister"
+    },
+    "36": {
+      "name": "Stack Of Shopping Baskets",
+      "category": "machine",
+      "internal": "StackOfShoppingBaskets"
+    },
+    "37": {
+      "name": "Shopping Basket",
+      "category": "other",
+      "internal": "ShoppingBasket"
+    },
+    "38": {
+      "name": "Programmer Fee (Hourly)",
+      "category": "service",
+      "internal": "HourlyProgrammerFee"
+    },
+    "39": {
+      "name": "Executive Office Desk (Left)",
+      "category": "furniture",
+      "internal": "OfficeDesk2Left"
+    },
+    "40": {
+      "name": "Hanging Sign High",
+      "category": "furniture",
+      "internal": "HangingSignHigh"
+    },
+    "41": {
+      "name": "Jewelry Floor Showcase",
+      "category": "machine",
+      "internal": "JewelryFloorShowcase"
+    },
+    "42": {
+      "name": "Jewelry (Cheap)",
+      "category": "product",
+      "wholesale": 91.0,
+      "internal": "CheapJewelry"
+    },
+    "43": {
+      "name": "Jewelry (Expensive)",
+      "category": "product",
+      "wholesale": 768.0,
+      "internal": "ExpensiveJewelry"
+    },
+    "44": {
+      "name": "Croissant",
+      "category": "product",
+      "wholesale": 2.91
+    },
+    "45": {
+      "name": "Cup Of Coffee",
+      "category": "product",
+      "wholesale": 0.9,
+      "internal": "CupOfCoffee"
+    },
+    "46": {
+      "name": "Tall Potted Plant",
+      "category": "furniture",
+      "internal": "PottedPlant1"
+    },
+    "47": {
+      "name": "Gift (Cheap)",
+      "category": "product",
+      "wholesale": 5.0,
+      "internal": "CheapGift"
+    },
+    "48": {
+      "name": "Industrial Coffee Machine",
+      "category": "machine",
+      "internal": "IndustrialCoffeeMachine"
+    },
+    "49": {
+      "name": "Clothing (Classic Cheap Male)",
+      "category": "product",
+      "wholesale": 24.0,
+      "internal": "ClassicCheapMaleClothing"
+    },
+    "50": {
+      "name": "Bakery Showcase",
+      "category": "machine",
+      "internal": "BakeryShowcase"
+    },
+    "51": {
+      "name": "Disco Ball For Sale",
+      "category": "furniture",
+      "internal": "DiscoBallForSale"
+    },
+    "52": {
+      "name": "Mop",
+      "category": "other"
+    },
+    "53": {
+      "name": "Salad Bar",
+      "category": "machine",
+      "internal": "SaladBar"
+    },
+    "54": {
+      "name": "Salad",
+      "category": "product",
+      "wholesale": 4.9
+    },
+    "55": {
+      "name": "Cabinet with Drawers",
+      "category": "furniture",
+      "internal": "Counter1"
+    },
+    "56": {
+      "name": "Industrial Freezer (Small)",
+      "category": "machine",
+      "internal": "SmallIndustrialFreezer"
+    },
+    "57": {
+      "name": "Office Chair",
+      "category": "furniture",
+      "internal": "OfficeChair"
+    },
+    "58": {
+      "name": "Pallet Shelf",
+      "category": "furniture",
+      "internal": "PalletShelf"
+    },
+    "59": {
+      "name": "Pallet",
+      "category": "furniture"
+    },
+    "60": {
+      "name": "Clothing Rack",
+      "category": "machine",
+      "internal": "ClothingRack"
+    },
+    "61": {
+      "name": "Clothing (Classic Cheap Female)",
+      "category": "product",
+      "wholesale": 24.0,
+      "internal": "ClassicCheapFemaleClothing"
+    },
+    "62": {
+      "name": "Cigar",
+      "category": "product",
+      "wholesale": 3.6
+    },
+    "63": {
+      "name": "Clothing (Modern Cheap Male)",
+      "category": "product",
+      "wholesale": 27.0,
+      "internal": "ModernCheapMaleClothing"
+    },
+    "64": {
+      "name": "Bottle of Wine",
+      "category": "product",
+      "wholesale": 5.8,
+      "internal": "BottleOfWine"
+    },
+    "65": {
+      "name": "Clothing (Modern Cheap Female)",
+      "category": "product",
+      "wholesale": 27.0,
+      "internal": "ModernCheapFemaleClothing"
+    },
+    "66": {
+      "name": "Wine Shelf",
+      "category": "machine",
+      "internal": "WineShelf"
+    },
+    "67": {
+      "name": "Clothing (Classic Expensive Male)",
+      "category": "product",
+      "wholesale": 41.0,
+      "internal": "ClassicExpensiveMaleClothing"
+    },
+    "68": {
+      "name": "Tobacco Shelf (Large)",
+      "category": "machine",
+      "internal": "TobaccoShelf1"
+    },
+    "69": {
+      "name": "Clothing (Classic Expensive Female)",
+      "category": "product",
+      "wholesale": 41.0,
+      "internal": "ClassicExpensiveFemaleClothing"
+    },
+    "70": {
+      "name": "Checkout Counter (Right)",
+      "category": "machine",
+      "internal": "CheckoutCounterRight"
+    },
+    "71": {
+      "name": "Clothing (Modern Expensive Male)",
+      "category": "product",
+      "wholesale": 45.0,
+      "internal": "ModernExpensiveMaleClothing"
+    },
+    "73": {
+      "name": "Clothing (Modern Expensive Female)",
+      "category": "product",
+      "wholesale": 45.0,
+      "internal": "ModernExpensiveFemaleClothing"
+    },
+    "74": {
+      "name": "Hand Truck",
+      "category": "furniture",
+      "internal": "HandTruck"
+    },
+    "78": {
+      "name": "Lawyer Fee (Hourly)",
+      "category": "service",
+      "internal": "HourlyLawyerFee"
+    },
+    "79": {
+      "name": "Trash Bin",
+      "category": "furniture",
+      "internal": "TrashBin"
+    },
+    "80": {
+      "name": "ELGE 8467NW-43283833 43\" TV",
+      "category": "furniture",
+      "internal": "WallMountedTV"
+    },
+    "81": {
+      "name": "Painting 40x30",
+      "category": "furniture",
+      "internal": "Painting40X30"
+    },
+    "82": {
+      "name": "Painting 30x30",
+      "category": "furniture",
+      "internal": "Painting30X30"
+    },
+    "83": {
+      "name": "Painting 50x70",
+      "category": "furniture",
+      "internal": "Painting50X70"
+    },
+    "84": {
+      "name": "Picture Frame",
+      "category": "furniture",
+      "internal": "PictureFrame"
+    },
+    "85": {
+      "name": "Wall Clock",
+      "category": "furniture",
+      "internal": "WallClock"
+    },
+    "86": {
+      "name": "Product Panel",
+      "category": "machine",
+      "internal": "ProductPanel"
+    },
+    "87": {
+      "name": "Ceiling Lamp Round",
+      "category": "furniture",
+      "internal": "CeilingLampRound"
+    },
+    "88": {
+      "name": "Ceiling Lamp Square",
+      "category": "furniture",
+      "internal": "CeilingLampSquare"
+    },
+    "89": {
+      "name": "Ceiling Lamp Tube",
+      "category": "furniture",
+      "internal": "CeilingLampTube"
+    },
+    "90": {
+      "name": "Cabinet with Doors",
+      "category": "furniture",
+      "internal": "Counter2"
+    },
+    "91": {
+      "name": "Cabinet Corner",
+      "category": "furniture",
+      "internal": "CounterCorner"
+    },
+    "92": {
+      "name": "Cabinet End (Left)",
+      "category": "furniture",
+      "internal": "CounterLeftEnd"
+    },
+    "93": {
+      "name": "Cabinet End (Right)",
+      "category": "furniture",
+      "internal": "CounterRightEnd"
+    },
+    "94": {
+      "name": "Modular Sofa L",
+      "category": "furniture",
+      "internal": "ModularSofaL"
+    },
+    "95": {
+      "name": "Modular Sofa R",
+      "category": "furniture",
+      "internal": "ModularSofaR"
+    },
+    "96": {
+      "name": "Modular Sofa M",
+      "category": "furniture",
+      "internal": "ModularSofaM"
+    },
+    "97": {
+      "name": "Sommerhus Arm Chair",
+      "category": "furniture",
+      "internal": "ArmChair1"
+    },
+    "98": {
+      "name": "Gammel Arm Chair",
+      "category": "furniture",
+      "internal": "ArmChair2"
+    },
+    "99": {
+      "name": "Changing Room",
+      "category": "furniture",
+      "internal": "ChangingRoom"
+    },
+    "100": {
+      "name": "Pattern Carpet",
+      "category": "furniture",
+      "internal": "PatternCarpet"
+    },
+    "101": {
+      "name": "Persian Carpet",
+      "category": "furniture",
+      "internal": "PersianCarpet"
+    },
+    "102": {
+      "name": "Wavy Carpet",
+      "category": "furniture",
+      "internal": "ColorfulCarpet"
+    },
+    "103": {
+      "name": "Round Carpet",
+      "category": "furniture",
+      "internal": "RoundCarpet"
+    },
+    "104": {
+      "name": "Jerry Can (10L)",
+      "category": "furniture",
+      "internal": "JerryCan"
+    },
+    "105": {
+      "name": "Flower (Cheap)",
+      "category": "product",
+      "wholesale": 6.0,
+      "internal": "CheapFlower"
+    },
+    "106": {
+      "name": "Flower (Expensive)",
+      "category": "product",
+      "wholesale": 10.0,
+      "internal": "ExpensiveFlower"
+    },
+    "107": {
+      "name": "Desk Plant 01",
+      "category": "furniture",
+      "internal": "DeskPlant01"
+    },
+    "108": {
+      "name": "Desk Plant 02",
+      "category": "furniture",
+      "internal": "DeskPlant02"
+    },
+    "109": {
+      "name": "Square Desk Plant",
+      "category": "furniture",
+      "internal": "DeskPlant03"
+    },
+    "110": {
+      "name": "Meeting Table (Large)",
+      "category": "furniture",
+      "internal": "LargeMeetingTable"
+    },
+    "111": {
+      "name": "Wall Clock (Large)",
+      "category": "furniture",
+      "internal": "LargeWallClock"
+    },
+    "112": {
+      "name": "LCD Restaurant Screen",
+      "category": "furniture",
+      "internal": "LCDRestaurantScreen"
+    },
+    "113": {
+      "name": "Wall Radiator",
+      "category": "furniture",
+      "internal": "WallRadiator"
+    },
+    "114": {
+      "name": "Stump Mesh Office Chair",
+      "category": "furniture",
+      "internal": "OfficeChair2"
+    },
+    "115": {
+      "name": "Valencia Chair",
+      "category": "furniture",
+      "internal": "ValenciaChair"
+    },
+    "116": {
+      "name": "Valencia Ottoman",
+      "category": "furniture",
+      "internal": "ValenciaOttoman"
+    },
+    "117": {
+      "name": "IRS Counter A",
+      "category": "furniture",
+      "internal": "IrsCounterA"
+    },
+    "118": {
+      "name": "IRS Counter B",
+      "category": "furniture",
+      "internal": "IrsCounterB"
+    },
+    "119": {
+      "name": "IRS Counter C",
+      "category": "furniture",
+      "internal": "IrsCounterC"
+    },
+    "120": {
+      "name": "Donut",
+      "category": "product",
+      "wholesale": 1.52
+    },
+    "121": {
+      "name": "JayBeeel Loudspeaker (Medium)",
+      "category": "furniture",
+      "internal": "Loudspeaker1"
+    },
+    "122": {
+      "name": "JayBeeel Loudspeaker (Large)",
+      "category": "furniture",
+      "internal": "Loudspeaker2"
+    },
+    "123": {
+      "name": "James Lawns Chair",
+      "category": "furniture",
+      "internal": "EamesChair"
+    },
+    "124": {
+      "name": "James Lawns Ottoman",
+      "category": "furniture",
+      "internal": "EamesOttoman"
+    },
+    "125": {
+      "name": "Basic Gaming PC Setup",
+      "category": "furniture",
+      "internal": "GamingComputer"
+    },
+    "126": {
+      "name": "P&S Peolab 90",
+      "category": "furniture",
+      "internal": "Loudspeaker3"
+    },
+    "127": {
+      "name": "JayBeeel Loudspeaker (Small)",
+      "category": "furniture",
+      "internal": "Loudspeaker4"
+    },
+    "128": {
+      "name": "P&S Sympathy 88\"",
+      "category": "furniture",
+      "internal": "ExpensiveTV"
+    },
+    "129": {
+      "name": "Plant in Tall Vase 1",
+      "category": "furniture",
+      "internal": "GroundPlant01"
+    },
+    "130": {
+      "name": "Plant in Tall Vase 2",
+      "category": "furniture",
+      "internal": "GroundPlant02"
+    },
+    "131": {
+      "name": "Plant in Square Vase",
+      "category": "furniture",
+      "internal": "GroundPlant03"
+    },
+    "132": {
+      "name": "Planter Box",
+      "category": "furniture",
+      "internal": "GroundPlant04"
+    },
+    "133": {
+      "name": "Preben Sofa",
+      "category": "furniture",
+      "internal": "CornerSofa01"
+    },
+    "134": {
+      "name": "Preben Sofa (with Chaiselong Right)",
+      "category": "furniture",
+      "internal": "CornerSofa02Right"
+    },
+    "135": {
+      "name": "Restaurant Booth",
+      "category": "furniture",
+      "internal": "RestaurantBooth"
+    },
+    "136": {
+      "name": "Scorpio Gaming Setup",
+      "category": "furniture",
+      "internal": "ScorpioGamingSetup"
+    },
+    "137": {
+      "name": "Gaming Chair",
+      "category": "furniture",
+      "internal": "GamingChair"
+    },
+    "138": {
+      "name": "Cupcake",
+      "category": "product",
+      "wholesale": 2.1
+    },
+    "139": {
+      "name": "Cheap Coffee Machine",
+      "category": "furniture",
+      "internal": "CheapCoffeeMachine"
+    },
+    "140": {
+      "name": "Stove Oven",
+      "category": "furniture",
+      "internal": "StoveOven"
+    },
+    "141": {
+      "name": "Bookshelf (Small Decorative)",
+      "category": "furniture",
+      "internal": "DecorativeBookshelf"
+    },
+    "142": {
+      "name": "ZanaMan Computer",
+      "category": "furniture",
+      "internal": "DesktopComputer"
+    },
+    "143": {
+      "name": "Traffic Sign 1",
+      "category": "furniture",
+      "internal": "TrafficSign01"
+    },
+    "144": {
+      "name": "Traffic Sign 2",
+      "category": "furniture",
+      "internal": "TrafficSign02"
+    },
+    "145": {
+      "name": "Wardrobe",
+      "category": "furniture"
+    },
+    "146": {
+      "name": "Industrial Freezer",
+      "category": "machine",
+      "internal": "IndustrialFreezer"
+    },
+    "147": {
+      "name": "Shop Barrier",
+      "category": "furniture",
+      "internal": "ShopBarrier"
+    },
+    "148": {
+      "name": "Waiting Room Chairs",
+      "category": "furniture",
+      "internal": "WaitingRoomChairs"
+    },
+    "149": {
+      "name": "Framed Certificate",
+      "category": "furniture",
+      "internal": "FramedCertificate"
+    },
+    "150": {
+      "name": "Round Table",
+      "category": "furniture",
+      "internal": "RoundTable"
+    },
+    "151": {
+      "name": "Drinks Fridge (Large)",
+      "category": "machine",
+      "internal": "LargeDrinksFridge"
+    },
+    "152": {
+      "name": "Modern Cabinet",
+      "category": "furniture",
+      "internal": "ModernCounter"
+    },
+    "153": {
+      "name": "Modern Cabinet Corner",
+      "category": "furniture",
+      "internal": "ModernCounterCorner"
+    },
+    "154": {
+      "name": "Office Lockers",
+      "category": "furniture",
+      "internal": "OfficeLockers"
+    },
+    "155": {
+      "name": "Rope Barrier",
+      "category": "furniture",
+      "internal": "RopeBarrier"
+    },
+    "156": {
+      "name": "Exit Sign",
+      "category": "furniture",
+      "internal": "ExitSign"
+    },
+    "157": {
+      "name": "Belt Barrier",
+      "category": "furniture",
+      "internal": "BeltBarrier"
+    },
+    "158": {
+      "name": "Clothing Rack (Angled)",
+      "category": "machine",
+      "internal": "ClothingRackAngled"
+    },
+    "159": {
+      "name": "Counter With Glass",
+      "category": "furniture",
+      "internal": "CounterWithGlass"
+    },
+    "160": {
+      "name": "Counter With Glass Right Corner",
+      "category": "furniture",
+      "internal": "CounterWithGlassCornerRight"
+    },
+    "161": {
+      "name": "Counter With Glass Left Corner",
+      "category": "furniture",
+      "internal": "CounterWithGlassCornerLeft"
+    },
+    "162": {
+      "name": "Glass Barrier",
+      "category": "furniture",
+      "internal": "GlassBarrier"
+    },
+    "163": {
+      "name": "Paper Bin",
+      "category": "furniture",
+      "internal": "PaperBin"
+    },
+    "164": {
+      "name": "Modern Shelf",
+      "category": "furniture",
+      "internal": "ModernShelf"
+    },
+    "165": {
+      "name": "Modern Shelf Horizontal",
+      "category": "furniture",
+      "internal": "ModernShelfHorizontal"
+    },
+    "166": {
+      "name": "Fitball",
+      "category": "furniture"
+    },
+    "167": {
+      "name": "Fitness Trampoline",
+      "category": "furniture",
+      "internal": "FitnessTrampoline"
+    },
+    "168": {
+      "name": "Boxing Bag",
+      "category": "furniture",
+      "internal": "BoxingBag"
+    },
+    "169": {
+      "name": "Treadmill",
+      "category": "furniture"
+    },
+    "170": {
+      "name": "Gym Mat",
+      "category": "furniture",
+      "internal": "GymMat"
+    },
+    "171": {
+      "name": "Workout Bench",
+      "category": "furniture",
+      "internal": "WorkoutBench"
+    },
+    "172": {
+      "name": "Squats Station",
+      "category": "furniture",
+      "internal": "SquatsStation"
+    },
+    "173": {
+      "name": "Display Stand (Wooden)",
+      "category": "furniture",
+      "internal": "FlatWoodenDisplayStand"
+    },
+    "174": {
+      "name": "Display Stand (Large Wooden)",
+      "category": "machine",
+      "internal": "AngledWoodenDisplayStand"
+    },
+    "175": {
+      "name": "Standing Digital Scale",
+      "category": "furniture",
+      "internal": "StandingDigitalScale"
+    },
+    "176": {
+      "name": "Wooden Product Crate",
+      "category": "machine",
+      "internal": "WoodenProductCrate"
+    },
+    "177": {
+      "name": "Bag of Apples",
+      "category": "product",
+      "wholesale": 0.32,
+      "internal": "Apple"
+    },
+    "178": {
+      "name": "Bag of Pears",
+      "category": "product",
+      "wholesale": 0.29,
+      "internal": "Pear"
+    },
+    "179": {
+      "name": "Bag of Bananas",
+      "category": "product",
+      "wholesale": 0.26,
+      "internal": "Banana"
+    },
+    "180": {
+      "name": "Bag of Carrots",
+      "category": "product",
+      "wholesale": 0.28,
+      "internal": "Carrot"
+    },
+    "181": {
+      "name": "Bag of Lettuce",
+      "category": "product",
+      "wholesale": 0.28,
+      "internal": "Lettuce"
+    },
+    "182": {
+      "name": "Bag of Tomatoes",
+      "category": "product",
+      "wholesale": 0.29,
+      "internal": "Tomato"
+    },
+    "183": {
+      "name": "Laptop",
+      "category": "furniture"
+    },
+    "184": {
+      "name": "Mouse Pad",
+      "category": "furniture",
+      "internal": "MousePad"
+    },
+    "185": {
+      "name": "Graphic Tablet",
+      "category": "furniture",
+      "internal": "GraphicTablet"
+    },
+    "186": {
+      "name": "Graphic Tablet (with Screen)",
+      "category": "furniture",
+      "internal": "GraphicTabletWithScreen"
+    },
+    "187": {
+      "name": "Graphic Designer Fee (Hourly)",
+      "category": "service",
+      "internal": "HourlyGraphicDesignerFee"
+    },
+    "188": {
+      "name": "Shop Entrance Left",
+      "category": "furniture",
+      "internal": "ShopEntranceLeft"
+    },
+    "189": {
+      "name": "Shop Entrance Right",
+      "category": "furniture",
+      "internal": "ShopEntranceRight"
+    },
+    "190": {
+      "name": "Kettlebell 1 kg",
+      "category": "furniture",
+      "internal": "Kettlebell1Kg"
+    },
+    "191": {
+      "name": "Kettlebell 2 kg",
+      "category": "furniture",
+      "internal": "Kettlebell2Kg"
+    },
+    "192": {
+      "name": "Kettlebell 5 kg",
+      "category": "furniture",
+      "internal": "Kettlebell5Kg"
+    },
+    "193": {
+      "name": "Kettlebell 10 kg",
+      "category": "furniture",
+      "internal": "Kettlebell10Kg"
+    },
+    "194": {
+      "name": "Kettlebell 15 kg",
+      "category": "furniture",
+      "internal": "Kettlebell15Kg"
+    },
+    "195": {
+      "name": "Kettlebell 25 kg",
+      "category": "furniture",
+      "internal": "Kettlebell25Kg"
+    },
+    "196": {
+      "name": "Pull-Up Bar",
+      "category": "furniture",
+      "internal": "PullUpBar"
+    },
+    "198": {
+      "name": "Nightclub Weekend Cover Charge",
+      "category": "service",
+      "internal": "NightclubWeekendCoverCharge"
+    },
+    "199": {
+      "name": "DJ Booth",
+      "category": "furniture",
+      "internal": "DJBooth"
+    },
+    "200": {
+      "name": "Coat Check (Left)",
+      "category": "machine",
+      "internal": "CoatCheckLeft"
+    },
+    "201": {
+      "name": "Coat Check Fee",
+      "category": "service",
+      "internal": "CoatCheckFee"
+    },
+    "202": {
+      "name": "Disco Ball",
+      "category": "furniture",
+      "internal": "DiscoBall"
+    },
+    "203": {
+      "name": "Barstool",
+      "category": "furniture"
+    },
+    "204": {
+      "name": "Cocktail Bar",
+      "category": "furniture",
+      "internal": "CocktailBar"
+    },
+    "205": {
+      "name": "Cocktail Bar (Beer Shelf)",
+      "category": "machine",
+      "internal": "CocktailBarBeerShelf"
+    },
+    "206": {
+      "name": "Cocktail Bar (Corner)",
+      "category": "furniture",
+      "internal": "CocktailBarCorner"
+    },
+    "207": {
+      "name": "Stage Lights",
+      "category": "furniture",
+      "internal": "StageLights"
+    },
+    "208": {
+      "name": "Decorative Drinks Shelf",
+      "category": "furniture",
+      "internal": "DecorativeDrinksShelf"
+    },
+    "209": {
+      "name": "Standard Dance Floor",
+      "category": "furniture",
+      "internal": "DanceFloor6x6"
+    },
+    "210": {
+      "name": "Hair Shampooing & Blowout Fee",
+      "category": "service",
+      "internal": "HairShampooingFee"
+    },
+    "211": {
+      "name": "Hair Cutting Fee",
+      "category": "service",
+      "internal": "HairCuttingFee"
+    },
+    "212": {
+      "name": "Hair Styling Fee",
+      "category": "service",
+      "internal": "HairStylingFee"
+    },
+    "213": {
+      "name": "Hair Chemical / Color Fee",
+      "category": "service",
+      "internal": "HairChemicalFee"
+    },
+    "214": {
+      "name": "Nightclub Weekday Cover Charge",
+      "category": "service",
+      "internal": "NightclubWeekdayCoverCharge"
+    },
+    "215": {
+      "name": "Cactus Neon",
+      "category": "furniture",
+      "internal": "CactusNeon"
+    },
+    "216": {
+      "name": "Circle Neon",
+      "category": "furniture",
+      "internal": "CircleNeon"
+    },
+    "217": {
+      "name": "Iris Neon",
+      "category": "furniture",
+      "internal": "IrisNeon"
+    },
+    "218": {
+      "name": "Cocktail Neon",
+      "category": "furniture",
+      "internal": "CocktailNeon"
+    },
+    "219": {
+      "name": "Modular Dance Floor 1x1",
+      "category": "furniture",
+      "internal": "DanceFloor1x1"
+    },
+    "220": {
+      "name": "Cocktail Bar (Drinks Counter)",
+      "category": "machine",
+      "internal": "CocktailBarDrinksCounter"
+    },
+    "221": {
+      "name": "Margarita",
+      "category": "product",
+      "wholesale": 4.0
+    },
+    "222": {
+      "name": "Whisky",
+      "category": "product",
+      "wholesale": 8.0
+    },
+    "223": {
+      "name": "Martini",
+      "category": "product",
+      "wholesale": 5.0
+    },
+    "224": {
+      "name": "Beer",
+      "category": "product",
+      "wholesale": 2.0
+    },
+    "225": {
+      "name": "Windowed Room Divider",
+      "category": "furniture",
+      "internal": "WindowedRoomDivider"
+    },
+    "226": {
+      "name": "Flowered Ottoman",
+      "category": "furniture",
+      "internal": "Pouf"
+    },
+    "227": {
+      "name": "Hairdresser Chair",
+      "category": "machine",
+      "internal": "HairdresserChair"
+    },
+    "228": {
+      "name": "Modular Dance Floor 2x2",
+      "category": "furniture",
+      "internal": "DanceFloor2x2"
+    },
+    "229": {
+      "name": "Modular Dance Floor 4x4",
+      "category": "furniture",
+      "internal": "DanceFloor4x4"
+    },
+    "230": {
+      "name": "High Table",
+      "category": "furniture",
+      "internal": "HighTable"
+    },
+    "231": {
+      "name": "Classic Loudspeaker (Small)",
+      "category": "furniture",
+      "internal": "ClassicLoudspeakerSmall"
+    },
+    "232": {
+      "name": "Classic Loudspeaker (Medium)",
+      "category": "furniture",
+      "internal": "ClassicLoudspeakerMedium"
+    },
+    "233": {
+      "name": "Classic Loudspeaker (Large)",
+      "category": "furniture",
+      "internal": "ClassicLoudspeakerBig"
+    },
+    "234": {
+      "name": "Product Sign (Hanging Rectangular)",
+      "category": "furniture",
+      "internal": "HangingProductSignRectangular"
+    },
+    "235": {
+      "name": "Product Sign (Hanging Square)",
+      "category": "furniture",
+      "internal": "HangingProductSignSquare"
+    },
+    "236": {
+      "name": "Product Sign (Wall)",
+      "category": "furniture",
+      "internal": "WallProductSign"
+    },
+    "237": {
+      "name": "Preview Terminal",
+      "category": "furniture",
+      "internal": "PreviewTerminal"
+    },
+    "239": {
+      "name": "Stage Lights For Sale",
+      "category": "furniture",
+      "internal": "StageLightsForSale"
+    },
+    "240": {
+      "name": "Hairdresser Head Wash",
+      "category": "machine",
+      "internal": "HairdresserHeadWash"
+    },
+    "241": {
+      "name": "Hairdresser Mirror",
+      "category": "furniture",
+      "internal": "HairdresserMirror"
+    },
+    "242": {
+      "name": "Hairdresser Shelf",
+      "category": "machine",
+      "internal": "HairdresserShelf"
+    },
+    "243": {
+      "name": "Hairdresser Chair (Modern)",
+      "category": "machine",
+      "internal": "HairdresserChairModern"
+    },
+    "244": {
+      "name": "Hairdresser Sign",
+      "category": "furniture",
+      "internal": "HairdresserSign"
+    },
+    "245": {
+      "name": "Decorative Shampoo",
+      "category": "furniture",
+      "internal": "DecorativeShampoo"
+    },
+    "246": {
+      "name": "Hair Care Product",
+      "category": "product",
+      "wholesale": 9.0,
+      "internal": "HairCareProduct"
+    },
+    "247": {
+      "name": "Picture Frame 2",
+      "category": "furniture",
+      "internal": "PictureFrame2"
+    },
+    "248": {
+      "name": "Picture Frame 3",
+      "category": "furniture",
+      "internal": "PictureFrame3"
+    },
+    "249": {
+      "name": "Picture Frame 4",
+      "category": "furniture",
+      "internal": "PictureFrame4"
+    },
+    "250": {
+      "name": "Picture Frame 5",
+      "category": "furniture",
+      "internal": "PictureFrame5"
+    },
+    "251": {
+      "name": "Picture Frame 6",
+      "category": "furniture",
+      "internal": "PictureFrame6"
+    },
+    "252": {
+      "name": "Security Camera",
+      "category": "furniture",
+      "internal": "SecurityCamera"
+    },
+    "253": {
+      "name": "Security Panel",
+      "category": "furniture",
+      "internal": "SecurityPanel"
+    },
+    "254": {
+      "name": "Security Guard Locker",
+      "category": "furniture",
+      "internal": "SecurityGuardLocker"
+    },
+    "255": {
+      "name": "Ice Cream Counter",
+      "category": "machine",
+      "internal": "IceCreamCounter"
+    },
+    "256": {
+      "name": "Ice Cream",
+      "category": "product",
+      "wholesale": 4.33,
+      "internal": "IceCream"
+    },
+    "257": {
+      "name": "Office Phone",
+      "category": "furniture",
+      "internal": "OfficePhone"
+    },
+    "258": {
+      "name": "Classic Phone",
+      "category": "furniture",
+      "internal": "ClassicPhone"
+    },
+    "259": {
+      "name": "Security Sign",
+      "category": "furniture",
+      "internal": "SecuritySign"
+    },
+    "260": {
+      "name": "Security Camera (Dome)",
+      "category": "furniture",
+      "internal": "SecurityCameraRoof"
+    },
+    "261": {
+      "name": "Drinks Shelf",
+      "category": "machine",
+      "internal": "DrinksShelf"
+    },
+    "262": {
+      "name": "Water Cooler Dispenser",
+      "category": "furniture",
+      "internal": "WaterCoolerDispenser"
+    },
+    "263": {
+      "name": "Tobacco Shelf (Medium)",
+      "category": "machine",
+      "internal": "TobaccoShelf2"
+    },
+    "264": {
+      "name": "Tobacco Shelf (Small)",
+      "category": "machine",
+      "internal": "TobaccoShelf3"
+    },
+    "265": {
+      "name": "Display Table (Product)",
+      "category": "machine",
+      "internal": "ProductDisplayTable"
+    },
+    "266": {
+      "name": "Arty Fish Phone",
+      "category": "product",
+      "wholesale": 350.0,
+      "internal": "Smartphone1"
+    },
+    "267": {
+      "name": "ZanaMan Phone",
+      "category": "product",
+      "wholesale": 450.0,
+      "internal": "Smartphone2"
+    },
+    "268": {
+      "name": "ZanaMan Smartwatch",
+      "category": "product",
+      "wholesale": 250.0,
+      "internal": "Smartwatch1"
+    },
+    "269": {
+      "name": "Arty Fish Smartwatch",
+      "category": "product",
+      "wholesale": 150.0,
+      "internal": "Smartwatch2"
+    },
+    "270": {
+      "name": "Checkout Counter (Left)",
+      "category": "machine",
+      "internal": "CheckoutCounterLeft"
+    },
+    "271": {
+      "name": "Executive Office Desk (Right)",
+      "category": "furniture",
+      "internal": "OfficeDesk2Right"
+    },
+    "272": {
+      "name": "Preben Sofa (with Chaiselong Left)",
+      "category": "furniture",
+      "internal": "CornerSofa02Left"
+    },
+    "273": {
+      "name": "Coat Check (Right)",
+      "category": "machine",
+      "internal": "CoatCheckRight"
+    },
+    "274": {
+      "name": "Noize Boss Earbuds",
+      "category": "product",
+      "wholesale": 79.0,
+      "internal": "Earbuds01"
+    },
+    "275": {
+      "name": "Rhythm By Tre Headphones",
+      "category": "product",
+      "wholesale": 200.0,
+      "internal": "Headphones01"
+    },
+    "276": {
+      "name": "Chicken Kabob Skewer",
+      "category": "product",
+      "wholesale": 5.2,
+      "internal": "Kabob"
+    },
+    "277": {
+      "name": "Special Gift 2023",
+      "category": "furniture",
+      "internal": "SpecialGift2023"
+    },
+    "278": {
+      "name": "Pre-Lit Artificial Christmas Tree",
+      "category": "furniture",
+      "internal": "ChristmasTree"
+    },
+    "279": {
+      "name": "Giant Decorative Candy Cane",
+      "category": "furniture",
+      "internal": "CandyCane"
+    },
+    "280": {
+      "name": "Simple Christmas Present",
+      "category": "furniture",
+      "internal": "ChristmasGift01"
+    },
+    "281": {
+      "name": "Christmas Stockings",
+      "category": "furniture",
+      "internal": "ChristmasStockings"
+    },
+    "282": {
+      "name": "Christmas String Lights",
+      "category": "furniture",
+      "internal": "ChristmasLights01"
+    },
+    "283": {
+      "name": "Nice Christmas Present",
+      "category": "furniture",
+      "internal": "ChristmasGift02"
+    },
+    "284": {
+      "name": "Expensive Christmas Present",
+      "category": "furniture",
+      "internal": "ChristmasGift03"
+    },
+    "285": {
+      "name": "Luxury Christmas Present",
+      "category": "furniture",
+      "internal": "ChristmasGift04"
+    },
+    "286": {
+      "name": "Christmas Present Bundle (Small)",
+      "category": "furniture",
+      "internal": "ChristmasGifts01"
+    },
+    "287": {
+      "name": "Christmas Present Bundle (Medium)",
+      "category": "furniture",
+      "internal": "ChristmasGifts02"
+    },
+    "288": {
+      "name": "Christmas Present Bundle (Large)",
+      "category": "furniture",
+      "internal": "ChristmasGifts03"
+    },
+    "289": {
+      "name": "Christmas Star Light String",
+      "category": "furniture",
+      "internal": "ChristmasLights02"
+    },
+    "290": {
+      "name": "Christmas Mistletoe Light String",
+      "category": "furniture",
+      "internal": "ChristmasLights03"
+    },
+    "291": {
+      "name": "Cookies & Milk",
+      "category": "furniture",
+      "internal": "ChristmasCookies"
+    },
+    "292": {
+      "name": "Seasonal Neon",
+      "category": "furniture",
+      "internal": "SeasonalNeon"
+    },
+    "293": {
+      "name": "Seasonal Decoration",
+      "category": "furniture",
+      "internal": "SeasonalDecoration"
+    },
+    "294": {
+      "name": "Glowing Jack-O-Lantern (Small)",
+      "category": "furniture",
+      "internal": "JackOLanternSmall"
+    },
+    "295": {
+      "name": "Glowing Jack-O-Lantern (Medium)",
+      "category": "furniture",
+      "internal": "JackOLanternMedium"
+    },
+    "296": {
+      "name": "Glowing Jack-O-Lantern (Large)",
+      "category": "furniture",
+      "internal": "JackOLanternBig"
+    },
+    "297": {
+      "name": "Slot Machine",
+      "category": "furniture",
+      "internal": "CasinoSlotMachine"
+    },
+    "298": {
+      "name": "Slot Machine Chair",
+      "category": "furniture",
+      "internal": "CasinoSlotMachineChair"
+    },
+    "299": {
+      "name": "Roulette",
+      "category": "furniture",
+      "internal": "CasinoRouletteTable"
+    },
+    "300": {
+      "name": "Blackjack",
+      "category": "furniture",
+      "internal": "CasinoBlackjackTable"
+    },
+    "301": {
+      "name": "Desk",
+      "category": "furniture",
+      "internal": "SpecialEmployeeDesk"
+    },
+    "302": {
+      "name": "Small Sign With Text For Sale",
+      "category": "furniture",
+      "internal": "SmallSignWithTextForSale"
+    },
+    "303": {
+      "name": "Small Wall Sign With Text For Sale",
+      "category": "furniture",
+      "internal": "SmallWallSignWithTextForSale"
+    },
+    "305": {
+      "name": "Cocktail Bar (Wooden)",
+      "category": "furniture",
+      "internal": "WoodenCocktailBar"
+    },
+    "306": {
+      "name": "Cocktail Bar (Corner Wooden)",
+      "category": "furniture",
+      "internal": "WoodenCocktailBarCorner"
+    },
+    "307": {
+      "name": "Cocktail Bar (Beer Shelf Wooden)",
+      "category": "machine",
+      "internal": "WoodenCocktailBarBeerShelf"
+    },
+    "308": {
+      "name": "Cocktail Bar (Drinks Counter Wooden)",
+      "category": "machine",
+      "internal": "WoodenCocktailBarDrinksCounter"
+    },
+    "309": {
+      "name": "Wooden Salad Bar",
+      "category": "machine",
+      "internal": "WoodenSaladBar"
+    },
+    "310": {
+      "name": "Flatbed",
+      "category": "furniture"
+    },
+    "311": {
+      "name": "Cocktail Bar (Large Wooden)",
+      "category": "furniture",
+      "internal": "LargeWoodenCocktailBar"
+    },
+    "312": {
+      "name": "Cocktail Bar (Large)",
+      "category": "furniture",
+      "internal": "LargeCocktailBar"
+    },
+    "313": {
+      "name": "Cocktail Bar (Roof Wooden)",
+      "category": "furniture",
+      "internal": "WoodenCocktailBarRoof"
+    },
+    "314": {
+      "name": "Cocktail Bar (Roof Corner Wooden)",
+      "category": "furniture",
+      "internal": "WoodenCocktailBarCornerRoof"
+    },
+    "315": {
+      "name": "Novel",
+      "category": "product",
+      "wholesale": 11.5
+    },
+    "316": {
+      "name": "Youth Novel",
+      "category": "product",
+      "wholesale": 5.5,
+      "internal": "YoungNovel"
+    },
+    "317": {
+      "name": "Motivational Book",
+      "category": "product",
+      "wholesale": 10.0,
+      "internal": "MotivationalBook"
+    },
+    "318": {
+      "name": "Technical Manual",
+      "category": "product",
+      "wholesale": 18.0,
+      "internal": "TechnicalManual"
+    },
+    "319": {
+      "name": "Picture Book",
+      "category": "product",
+      "wholesale": 2.5,
+      "internal": "PictureBook"
+    },
+    "320": {
+      "name": "Limited Edition Book",
+      "category": "product",
+      "wholesale": 45.0,
+      "internal": "LimitedEditionBook"
+    },
+    "321": {
+      "name": "Scooter",
+      "category": "furniture"
+    },
+    "322": {
+      "name": "Bookshelf (Small)",
+      "category": "machine",
+      "internal": "SingleBookshelf"
+    },
+    "323": {
+      "name": "Bookshelf (Large)",
+      "category": "machine",
+      "internal": "LargeBookshelf"
+    },
+    "324": {
+      "name": "Bookshelf (Large Decorative)",
+      "category": "furniture",
+      "internal": "LargeDecorativeBookshelf"
+    },
+    "325": {
+      "name": "Computer Monitor",
+      "category": "furniture",
+      "internal": "ComputerMonitor"
+    },
+    "326": {
+      "name": "Decorative Barrel",
+      "category": "furniture",
+      "internal": "DecorativeBarrel"
+    },
+    "327": {
+      "name": "Stack Of Shopping Baskets For Sale",
+      "category": "furniture",
+      "internal": "StackOfShoppingBasketsForSale"
+    },
+    "328": {
+      "name": "Wooden Cocktail Bar Roof For Sale",
+      "category": "furniture",
+      "internal": "WoodenCocktailBarRoofForSale"
+    },
+    "329": {
+      "name": "Wooden Cocktail Bar Corner Roof For Sale",
+      "category": "furniture",
+      "internal": "WoodenCocktailBarCornerRoofForSale"
+    },
+    "330": {
+      "name": "Security Camera For Sale",
+      "category": "furniture",
+      "internal": "SecurityCameraForSale"
+    },
+    "331": {
+      "name": "Security Camera Roof For Sale",
+      "category": "furniture",
+      "internal": "SecurityCameraRoofForSale"
+    },
+    "332": {
+      "name": "Security Sign For Sale",
+      "category": "furniture",
+      "internal": "SecuritySignForSale"
+    },
+    "333": {
+      "name": "Exit Sign For Sale",
+      "category": "furniture",
+      "internal": "ExitSignForSale"
+    },
+    "334": {
+      "name": "Decorative Shampoo For Sale",
+      "category": "furniture",
+      "internal": "DecorativeShampooForSale"
+    },
+    "335": {
+      "name": "Hanging Product Sign Square For Sale",
+      "category": "furniture",
+      "internal": "HangingProductSignSquareForSale"
+    },
+    "336": {
+      "name": "Hanging Product Sign Rectangular For Sale",
+      "category": "furniture",
+      "internal": "HangingProductSignRectangularForSale"
+    },
+    "337": {
+      "name": "Wall Product Sign For Sale",
+      "category": "furniture",
+      "internal": "WallProductSignForSale"
+    },
+    "338": {
+      "name": "Hairdresser Sign For Sale",
+      "category": "furniture",
+      "internal": "HairdresserSignForSale"
+    },
+    "339": {
+      "name": "Display Table",
+      "category": "furniture",
+      "internal": "DisplayTable"
+    },
+    "340": {
+      "name": "Job Board",
+      "category": "furniture",
+      "internal": "JobBoard"
+    },
+    "341": {
+      "name": "Stack Of Books",
+      "category": "furniture",
+      "internal": "StackOfBooks"
+    },
+    "342": {
+      "name": "Books With Bookends",
+      "category": "furniture",
+      "internal": "BooksWithBookends"
+    },
+    "343": {
+      "name": "Hand Truck Station",
+      "category": "furniture",
+      "internal": "HandTruckSpawner"
+    },
+    "344": {
+      "name": "Flatbed Station",
+      "category": "furniture",
+      "internal": "FlatbedSpawner"
+    },
+    "345": {
+      "name": "Decorative Pallet 1",
+      "category": "furniture",
+      "internal": "DecorativePallet01"
+    },
+    "346": {
+      "name": "Decorative Pallet 2",
+      "category": "furniture",
+      "internal": "DecorativePallet02"
+    },
+    "347": {
+      "name": "Decorative Pallet 3",
+      "category": "furniture",
+      "internal": "DecorativePallet03"
+    },
+    "348": {
+      "name": "Decorative Pallet With Boxes 1",
+      "category": "furniture",
+      "internal": "DecorativePalletWithBoxes01"
+    },
+    "349": {
+      "name": "Decorative Pallet With Boxes 2",
+      "category": "furniture",
+      "internal": "DecorativePalletWithBoxes02"
+    },
+    "350": {
+      "name": "Decorative Pallet With Boxes 3",
+      "category": "furniture",
+      "internal": "DecorativePalletWithBoxes03"
+    },
+    "351": {
+      "name": "Printer (Floor Standing)",
+      "category": "furniture",
+      "internal": "Printer"
+    },
+    "352": {
+      "name": "Wall Light (Dome)",
+      "category": "furniture",
+      "internal": "WallLight01"
+    },
+    "353": {
+      "name": "Wall Light (Elongated)",
+      "category": "furniture",
+      "internal": "WallLight02"
+    },
+    "354": {
+      "name": "Metal Shelf",
+      "category": "machine",
+      "internal": "MetalShelf"
+    },
+    "355": {
+      "name": "Decorative Car Wheels",
+      "category": "furniture",
+      "internal": "DecorativeCarWheels"
+    },
+    "356": {
+      "name": "Stack of Jerry Cans 1",
+      "category": "furniture",
+      "internal": "StackOfJerryCans01"
+    },
+    "357": {
+      "name": "Stack of Jerry Cans 2",
+      "category": "furniture",
+      "internal": "StackOfJerryCans02"
+    },
+    "358": {
+      "name": "Small Decorative Box",
+      "category": "furniture",
+      "internal": "SmallDecorativeBox"
+    },
+    "359": {
+      "name": "Medium Decorative Box",
+      "category": "furniture",
+      "internal": "MediumDecorativeBox"
+    },
+    "360": {
+      "name": "Large Decorative Box",
+      "category": "furniture",
+      "internal": "LargeDecorativeBox"
+    },
+    "361": {
+      "name": "Decorative Papers 1",
+      "category": "furniture",
+      "internal": "DecorativePapers01"
+    },
+    "362": {
+      "name": "Decorative Papers 2",
+      "category": "furniture",
+      "internal": "DecorativePapers02"
+    },
+    "363": {
+      "name": "IRS Sign",
+      "category": "furniture",
+      "internal": "IrsSign"
+    },
+    "364": {
+      "name": "Sunburst Carpet",
+      "category": "furniture",
+      "internal": "Rug01"
+    },
+    "365": {
+      "name": "Regal Carpet",
+      "category": "furniture",
+      "internal": "Rug02"
+    },
+    "366": {
+      "name": "Ember Carpet",
+      "category": "furniture",
+      "internal": "Rug03"
+    },
+    "367": {
+      "name": "Floral Carpet",
+      "category": "furniture",
+      "internal": "Rug04"
+    },
+    "368": {
+      "name": "Medallion Carpet",
+      "category": "furniture",
+      "internal": "Rug05"
+    },
+    "371": {
+      "name": "Industrial Blending Machine",
+      "category": "furniture",
+      "internal": "IndustrialBlendingMachine"
+    },
+    "372": {
+      "name": "Automated Baking Machine",
+      "category": "furniture",
+      "internal": "AutomatedBakingMachine"
+    },
+    "374": {
+      "name": "Small Sign with Text",
+      "category": "furniture",
+      "internal": "SmallSignWithText"
+    },
+    "376": {
+      "name": "Food Assembly Machine",
+      "category": "furniture",
+      "internal": "FoodAssemblyMachine"
+    },
+    "389": {
+      "name": "Sliced Onions",
+      "category": "material",
+      "wholesale": 1.66
+    },
+    "395": {
+      "name": "Baking Mix",
+      "category": "material",
+      "wholesale": 0.1
+    },
+    "396": {
+      "name": "Butter",
+      "category": "material",
+      "wholesale": 0.5
+    },
+    "397": {
+      "name": "Cheese",
+      "category": "material",
+      "wholesale": 0.32
+    },
+    "400": {
+      "name": "Dough",
+      "category": "material",
+      "wholesale": 0.55
+    },
+    "401": {
+      "name": "Ground Beef",
+      "category": "material",
+      "wholesale": 0.55
+    },
+    "402": {
+      "name": "Chicken Breast",
+      "category": "material",
+      "wholesale": 0.35,
+      "internal": "ChickenBreast"
+    },
+    "404": {
+      "name": "Milk",
+      "category": "material",
+      "wholesale": 0.05
+    },
+    "405": {
+      "name": "Onion",
+      "category": "material",
+      "wholesale": 0.14
+    },
+    "406": {
+      "name": "Pepper",
+      "category": "material",
+      "wholesale": 0.1
+    },
+    "407": {
+      "name": "Russet Potatoes",
+      "category": "material",
+      "wholesale": 0.4
+    },
+    "408": {
+      "name": "Sugar",
+      "category": "material",
+      "wholesale": 0.05
+    },
+    "409": {
+      "name": "Vinaigrette",
+      "category": "material",
+      "wholesale": 0.1
+    },
+    "410": {
+      "name": "Raw Sausage",
+      "category": "material",
+      "wholesale": 0.34
+    },
+    "417": {
+      "name": "Bench",
+      "category": "furniture",
+      "internal": "Bench01"
+    },
+    "419": {
+      "name": "Delivery Spot",
+      "category": "furniture",
+      "internal": "DeliverySpot"
+    },
+    "420": {
+      "name": "Bedside Table",
+      "category": "furniture",
+      "internal": "BedsideTable"
+    },
+    "421": {
+      "name": "Industrial Sewing Machine",
+      "category": "furniture",
+      "internal": "IndustrialSewingMachine"
+    },
+    "422": {
+      "name": "Pack of Cigarettes",
+      "category": "product",
+      "wholesale": 3.2,
+      "internal": "Cigarette"
+    },
+    "423": {
+      "name": "Ceiling Lamp Industrial",
+      "category": "furniture",
+      "internal": "CeilingLampWarehouse"
+    },
+    "424": {
+      "name": "Ceiling Lamp Warehouse For Sale",
+      "category": "furniture",
+      "internal": "CeilingLampWarehouseForSale"
+    },
+    "425": {
+      "name": "Consumer Goods Assembly Machine",
+      "category": "furniture",
+      "internal": "ConsumerGoodsAssemblyMachine"
+    },
+    "426": {
+      "name": "Fabric (Cheap)",
+      "category": "material",
+      "wholesale": 6.0,
+      "internal": "FabricCheap"
+    },
+    "427": {
+      "name": "Fabric (Expensive)",
+      "category": "material",
+      "wholesale": 12.0,
+      "internal": "FabricExpensive"
+    },
+    "430": {
+      "name": "Card Reader",
+      "category": "furniture",
+      "internal": "CardReader"
+    },
+    "431": {
+      "name": "Tobacco",
+      "category": "material",
+      "wholesale": 0.5
+    },
+    "432": {
+      "name": "Cigar Paper",
+      "category": "material",
+      "wholesale": 1.0,
+      "internal": "CigarPaper"
+    },
+    "433": {
+      "name": "Cigarette Paper",
+      "category": "material",
+      "wholesale": 0.5,
+      "internal": "CigarettePaper"
+    },
+    "435": {
+      "name": "Uncut Gems (Cheap)",
+      "category": "material",
+      "wholesale": 40.0,
+      "internal": "UncutGemsCheap"
+    },
+    "436": {
+      "name": "Uncut Gems (Expensive)",
+      "category": "material",
+      "wholesale": 450.0,
+      "internal": "UncutGemsExpensive"
+    },
+    "441": {
+      "name": "Laser Cutting Machine",
+      "category": "furniture",
+      "internal": "LaserCuttingMachine"
+    },
+    "442": {
+      "name": "Polishing Machine",
+      "category": "furniture",
+      "internal": "PolishingMachine"
+    },
+    "443": {
+      "name": "Metal Band",
+      "category": "material",
+      "wholesale": 0.6,
+      "internal": "MetalBand"
+    },
+    "444": {
+      "name": "Kiln Machine",
+      "category": "furniture",
+      "internal": "KilnMachine"
+    },
+    "445": {
+      "name": "Decorative Billboard (small)",
+      "category": "furniture",
+      "internal": "DecorativeSmallBillboard"
+    },
+    "446": {
+      "name": "Resistors",
+      "category": "material",
+      "wholesale": 4.0
+    },
+    "447": {
+      "name": "Capacitors",
+      "category": "material",
+      "wholesale": 6.0
+    },
+    "448": {
+      "name": "Transistors",
+      "category": "material",
+      "wholesale": 8.0
+    },
+    "449": {
+      "name": "Integrated Circuits",
+      "category": "material",
+      "wholesale": 10.0,
+      "internal": "IntegratedCircuits"
+    },
+    "450": {
+      "name": "Copper Clad Laminate",
+      "category": "material",
+      "wholesale": 8.0,
+      "internal": "CopperCladLaminate"
+    },
+    "453": {
+      "name": "Glass",
+      "category": "material",
+      "wholesale": 0.5
+    },
+    "456": {
+      "name": "Microphone",
+      "category": "material",
+      "wholesale": 8.0
+    },
+    "457": {
+      "name": "Speaker",
+      "category": "material",
+      "wholesale": 6.0
+    },
+    "460": {
+      "name": "Battery",
+      "category": "material",
+      "wholesale": 16.0
+    },
+    "461": {
+      "name": "Plastic",
+      "category": "material",
+      "wholesale": 0.6
+    },
+    "466": {
+      "name": "Display Stand (Tiered Product)",
+      "category": "machine",
+      "internal": "ProductDisplayStandTiered"
+    },
+    "467": {
+      "name": "Metal Detector",
+      "category": "furniture",
+      "internal": "MetalDetector"
+    },
+    "468": {
+      "name": "Bottling Machine",
+      "category": "furniture",
+      "internal": "BottlingMachine"
+    },
+    "469": {
+      "name": "Ground Coffee Beans",
+      "category": "material",
+      "wholesale": 0.12,
+      "internal": "GroundCoffeeBeans"
+    },
+    "471": {
+      "name": "Water",
+      "category": "material",
+      "wholesale": 0.01
+    },
+    "472": {
+      "name": "Cola Flavoring",
+      "category": "material",
+      "wholesale": 0.02,
+      "internal": "ColaFlavoring"
+    },
+    "473": {
+      "name": "Carbon Dioxide",
+      "category": "material",
+      "wholesale": 0.01,
+      "internal": "CarbonDioxide"
+    },
+    "475": {
+      "name": "Barley",
+      "category": "material",
+      "wholesale": 0.24
+    },
+    "476": {
+      "name": "Yeast",
+      "category": "material",
+      "wholesale": 0.01
+    },
+    "478": {
+      "name": "Grapes",
+      "category": "material",
+      "wholesale": 0.35
+    },
+    "480": {
+      "name": "Hops",
+      "category": "material",
+      "wholesale": 0.02
+    },
+    "483": {
+      "name": "Juniper Berries",
+      "category": "material",
+      "wholesale": 0.15,
+      "internal": "JuniperBerries"
+    },
+    "485": {
+      "name": "Vermouth",
+      "category": "material",
+      "wholesale": 0.1
+    },
+    "489": {
+      "name": "Blue Agave",
+      "category": "material",
+      "wholesale": 0.12,
+      "internal": "BlueAgave"
+    },
+    "491": {
+      "name": "Lime Juice",
+      "category": "material",
+      "wholesale": 0.02,
+      "internal": "LimeJuice"
+    },
+    "493": {
+      "name": "Clay",
+      "category": "material",
+      "wholesale": 2.5
+    },
+    "498": {
+      "name": "Security Scanner (Left)",
+      "category": "furniture",
+      "internal": "SecurityScannerLeft"
+    },
+    "499": {
+      "name": "School Door",
+      "category": "furniture",
+      "internal": "SchoolDoor"
+    },
+    "502": {
+      "name": "Anselmo AF90Showcase",
+      "category": "furniture",
+      "internal": "AnselmoAF90Showcase"
+    },
+    "503": {
+      "name": "Bima320Showcase",
+      "category": "furniture"
+    },
+    "504": {
+      "name": "Delivery Truck Showcase",
+      "category": "furniture",
+      "internal": "DeliveryTruckShowcase"
+    },
+    "505": {
+      "name": "Ferdinand112Showcase",
+      "category": "furniture"
+    },
+    "506": {
+      "name": "Freight Truck T1Showcase",
+      "category": "furniture",
+      "internal": "FreightTruckT1Showcase"
+    },
+    "507": {
+      "name": "Honza Mimic Showcase",
+      "category": "furniture",
+      "internal": "HonzaMimicShowcase"
+    },
+    "508": {
+      "name": "Mersaidi Mga Gt Showcase",
+      "category": "furniture",
+      "internal": "MersaidiMgaGtShowcase"
+    },
+    "509": {
+      "name": "Mersaidi S500Showcase",
+      "category": "furniture",
+      "internal": "MersaidiS500Showcase"
+    },
+    "510": {
+      "name": "Missam Villian Showcase",
+      "category": "furniture",
+      "internal": "MissamVillianShowcase"
+    },
+    "511": {
+      "name": "Petrolls Fanton Showcase",
+      "category": "furniture",
+      "internal": "PetrollsFantonShowcase"
+    },
+    "512": {
+      "name": "Umc Desert Showcase",
+      "category": "furniture",
+      "internal": "UmcDesertShowcase"
+    },
+    "513": {
+      "name": "Umc Nunavut Showcase",
+      "category": "furniture",
+      "internal": "UmcNunavutShowcase"
+    },
+    "514": {
+      "name": "Vord Pony Showcase",
+      "category": "furniture",
+      "internal": "VordPonyShowcase"
+    },
+    "515": {
+      "name": "Vord Tiara Vic Showcase",
+      "category": "furniture",
+      "internal": "VordTiaraVicShowcase"
+    },
+    "516": {
+      "name": "Vord V150Showcase",
+      "category": "furniture",
+      "internal": "VordV150Showcase"
+    },
+    "517": {
+      "name": "Car Podium",
+      "category": "furniture",
+      "internal": "CarPodium"
+    },
+    "518": {
+      "name": "Board 1",
+      "category": "furniture",
+      "internal": "Board01"
+    },
+    "519": {
+      "name": "Board 2",
+      "category": "furniture",
+      "internal": "Board02"
+    },
+    "520": {
+      "name": "Board 3",
+      "category": "furniture",
+      "internal": "Board03"
+    },
+    "521": {
+      "name": "Decorative Expensive Gift",
+      "category": "furniture",
+      "internal": "DecorativeExpensiveGift"
+    },
+    "522": {
+      "name": "Hospital Gurney",
+      "category": "furniture",
+      "internal": "HospitalGurney"
+    },
+    "523": {
+      "name": "Hospital Curtain",
+      "category": "furniture",
+      "internal": "HospitalCurtain"
+    },
+    "524": {
+      "name": "Keep Quiet Sign",
+      "category": "furniture",
+      "internal": "KeepQuietSign"
+    },
+    "525": {
+      "name": "Fruit Pallet",
+      "category": "machine",
+      "internal": "FruitPallet"
+    },
+    "526": {
+      "name": "Desk",
+      "category": "furniture",
+      "internal": "SpecialEmployeeDeskSmall"
+    },
+    "527": {
+      "name": "Ceiling Lamp Pinecone For Sale",
+      "category": "furniture",
+      "internal": "CeilingLampPineconeForSale"
+    },
+    "528": {
+      "name": "Security Scanner (Right)",
+      "category": "furniture",
+      "internal": "SecurityScannerRight"
+    },
+    "529": {
+      "name": "Gym Lockers",
+      "category": "furniture",
+      "internal": "GymLockers"
+    },
+    "530": {
+      "name": "Turnstile Arm",
+      "category": "furniture",
+      "internal": "TurnstileArm"
+    },
+    "531": {
+      "name": "Turnstile Pillar",
+      "category": "furniture",
+      "internal": "TurnstilePillar"
+    },
+    "532": {
+      "name": "Decorative Barbell",
+      "category": "furniture",
+      "internal": "DecorativeBarbell"
+    },
+    "533": {
+      "name": "Decorative Gym Bars 1",
+      "category": "furniture",
+      "internal": "DecorativeGymBars01"
+    },
+    "534": {
+      "name": "Decorative Gym Bars 2",
+      "category": "furniture",
+      "internal": "DecorativeGymBars02"
+    },
+    "535": {
+      "name": "Wall Mounted Barbells",
+      "category": "furniture",
+      "internal": "WallMountedBarbells"
+    },
+    "536": {
+      "name": "Public Shower",
+      "category": "furniture",
+      "internal": "PublicShower"
+    },
+    "537": {
+      "name": "Loaded Barbell",
+      "category": "furniture",
+      "internal": "LoadedBarbell"
+    },
+    "538": {
+      "name": "Big Cabinet",
+      "category": "furniture",
+      "internal": "BigCabinet"
+    },
+    "540": {
+      "name": "Gym Cover Charge",
+      "category": "service",
+      "internal": "GymCoverCharge"
+    },
+    "541": {
+      "name": "Decorative Weights Rack 1",
+      "category": "furniture",
+      "internal": "DecorativeWeightsRack01"
+    },
+    "542": {
+      "name": "Decorative Weights Rack 2",
+      "category": "furniture",
+      "internal": "DecorativeWeightsRack02"
+    },
+    "543": {
+      "name": "Fitness Planning Board",
+      "category": "furniture",
+      "internal": "FitnessPlanningBoard"
+    },
+    "544": {
+      "name": "Floor Arrow",
+      "category": "furniture",
+      "internal": "FloorArrow"
+    },
+    "545": {
+      "name": "Flatbed Spawner",
+      "category": "furniture",
+      "internal": "FlatbedSpawnerStacked"
+    },
+    "546": {
+      "name": "Seasonal Furniture For Sale01",
+      "category": "furniture",
+      "internal": "SeasonalFurnitureForSale01"
+    },
+    "547": {
+      "name": "Seasonal Furniture For Sale02",
+      "category": "furniture",
+      "internal": "SeasonalFurnitureForSale02"
+    },
+    "548": {
+      "name": "Seasonal Furniture For Sale03",
+      "category": "furniture",
+      "internal": "SeasonalFurnitureForSale03"
+    },
+    "549": {
+      "name": "Seasonal Furniture For Sale04",
+      "category": "furniture",
+      "internal": "SeasonalFurnitureForSale04"
+    },
+    "550": {
+      "name": "Seasonal Furniture For Sale05",
+      "category": "furniture",
+      "internal": "SeasonalFurnitureForSale05"
+    },
+    "551": {
+      "name": "Seasonal Furniture For Sale06",
+      "category": "furniture",
+      "internal": "SeasonalFurnitureForSale06"
+    },
+    "552": {
+      "name": "Seasonal Furniture For Sale07",
+      "category": "furniture",
+      "internal": "SeasonalFurnitureForSale07"
+    },
+    "553": {
+      "name": "Seasonal Furniture For Sale08",
+      "category": "furniture",
+      "internal": "SeasonalFurnitureForSale08"
+    },
+    "554": {
+      "name": "Ceiling Lamp Round For Sale",
+      "category": "furniture",
+      "internal": "CeilingLampRoundForSale"
+    },
+    "555": {
+      "name": "Ceiling Lamp Tube For Sale",
+      "category": "furniture",
+      "internal": "CeilingLampTubeForSale"
+    },
+    "556": {
+      "name": "Ceiling Lamp Square For Sale",
+      "category": "furniture",
+      "internal": "CeilingLampSquareForSale"
+    },
+    "557": {
+      "name": "Special Gift 2024",
+      "category": "furniture",
+      "internal": "SpecialGift2024"
+    },
+    "558": {
+      "name": "Small Wall Sign With Text",
+      "category": "furniture",
+      "internal": "SmallWallSignWithText"
+    },
+    "559": {
+      "name": "Halloween Neon",
+      "category": "furniture",
+      "internal": "HalloweenNeon"
+    },
+    "560": {
+      "name": "Christmas Neon",
+      "category": "furniture",
+      "internal": "ChristmasNeon"
+    },
+    "561": {
+      "name": "Seasonal Furniture For Sale09",
+      "category": "furniture",
+      "internal": "SeasonalFurnitureForSale09"
+    },
+    "562": {
+      "name": "Jewelry Box",
+      "category": "furniture",
+      "internal": "JewelryBox"
+    },
+    "563": {
+      "name": "Fruit Bowl",
+      "category": "furniture",
+      "internal": "FruitBowl"
+    },
+    "564": {
+      "name": "Umbrella Stand",
+      "category": "furniture",
+      "internal": "UmbrellaStand"
+    },
+    "565": {
+      "name": "Umbrella",
+      "category": "product",
+      "wholesale": 7.0
+    },
+    "566": {
+      "name": "Wardrobe Wall",
+      "category": "furniture",
+      "internal": "WardrobeWall"
+    },
+    "567": {
+      "name": "Uniform Locker",
+      "category": "furniture",
+      "internal": "UniformLocker"
+    },
+    "568": {
+      "name": "Headphones Stand",
+      "category": "furniture",
+      "internal": "HeadphonesStand"
+    },
+    "569": {
+      "name": "Earbuds Stand",
+      "category": "furniture",
+      "internal": "EarbudsStand"
+    },
+    "571": {
+      "name": "Job Board For Sale",
+      "category": "furniture",
+      "internal": "JobBoardForSale"
+    },
+    "572": {
+      "name": "Sink",
+      "category": "furniture"
+    },
+    "573": {
+      "name": "Modular Sink",
+      "category": "furniture",
+      "internal": "SinkModular"
+    },
+    "574": {
+      "name": "Shower",
+      "category": "furniture"
+    },
+    "575": {
+      "name": "Liquid Soap",
+      "category": "furniture",
+      "internal": "SinkSoap"
+    },
+    "576": {
+      "name": "Soap Dispenser",
+      "category": "furniture",
+      "internal": "SinkSoapWallMounted"
+    },
+    "577": {
+      "name": "Toilet",
+      "category": "furniture"
+    },
+    "578": {
+      "name": "Bathroom Stall",
+      "category": "furniture",
+      "internal": "ToiletStall"
+    },
+    "579": {
+      "name": "Bathroom Shelf",
+      "category": "furniture",
+      "internal": "TowelWall"
+    },
+    "580": {
+      "name": "Bathroom Mirror",
+      "category": "furniture",
+      "internal": "MirrorWallMounted"
+    },
+    "581": {
+      "name": "Toilet Roll Holder",
+      "category": "furniture",
+      "internal": "PaperHolder"
+    },
+    "582": {
+      "name": "Bathroom Sign",
+      "category": "furniture",
+      "internal": "BathroomSignWallMounted"
+    },
+    "583": {
+      "name": "Hand Dryer",
+      "category": "furniture",
+      "internal": "HandDryer"
+    },
+    "584": {
+      "name": "Water Fountain",
+      "category": "furniture",
+      "internal": "WaterFountain"
+    },
+    "585": {
+      "name": "Sealed Cardboard Box",
+      "category": "furniture",
+      "internal": "SealedCardboardBox"
+    },
+    "586": {
+      "name": "Curtain Rod",
+      "category": "furniture",
+      "internal": "CurtainRod"
+    },
+    "587": {
+      "name": "Venetian Blinds",
+      "category": "furniture",
+      "internal": "BlindVenetian"
+    },
+    "588": {
+      "name": "Roller Blinds",
+      "category": "furniture",
+      "internal": "BlindRoller"
+    },
+    "589": {
+      "name": "Long Curtain (Right)",
+      "category": "furniture",
+      "internal": "CurtainLongRight"
+    },
+    "590": {
+      "name": "Long Curtain (Left)",
+      "category": "furniture",
+      "internal": "CurtainLongLeft"
+    },
+    "591": {
+      "name": "Shelf Room Divider",
+      "category": "furniture",
+      "internal": "ShelfRoomDivider"
+    },
+    "592": {
+      "name": "Folding Room Divider",
+      "category": "furniture",
+      "internal": "FoldingRoomDivider"
+    },
+    "593": {
+      "name": "Wooden Room Divider",
+      "category": "furniture",
+      "internal": "WoodenRoomDivider"
+    },
+    "594": {
+      "name": "Printer",
+      "category": "furniture",
+      "internal": "PrinterTable"
+    },
+    "595": {
+      "name": "Wall Light Industrial",
+      "category": "furniture",
+      "internal": "WallLightWarehouse"
+    },
+    "596": {
+      "name": "Long Curtain",
+      "category": "furniture",
+      "internal": "CurtainLong"
+    },
+    "597": {
+      "name": "Air Conditioner",
+      "category": "furniture",
+      "internal": "WallAirConditionerInterior"
+    },
+    "598": {
+      "name": "Mersaidi Dash Showcase",
+      "category": "furniture",
+      "internal": "MersaidiDashShowcase"
+    },
+    "599": {
+      "name": "Wall Light Warehouse For Sale",
+      "category": "furniture",
+      "internal": "WallLightWarehouseForSale"
+    },
+    "600": {
+      "name": "Wall Mounted TV Stand",
+      "category": "furniture",
+      "internal": "WallMountedTvStand"
+    },
+    "601": {
+      "name": "Cinema Screen",
+      "category": "furniture",
+      "internal": "ScreenCinema"
+    },
+    "602": {
+      "name": "Cinema Chair",
+      "category": "furniture",
+      "internal": "ChairCinema"
+    },
+    "603": {
+      "name": "Cinema Chair Modular",
+      "category": "furniture",
+      "internal": "ChairCinemaModular"
+    },
+    "604": {
+      "name": "Cinema Chair 4 Modular",
+      "category": "furniture",
+      "internal": "ChairCinema4Modular"
+    },
+    "605": {
+      "name": "Cinema Poster (Horror)",
+      "category": "furniture",
+      "internal": "CinemaPosterHorror"
+    },
+    "606": {
+      "name": "Cinema Poster (Action)",
+      "category": "furniture",
+      "internal": "CinemaPosterAction"
+    },
+    "607": {
+      "name": "Cinema Poster (Cartoon)",
+      "category": "furniture",
+      "internal": "CinemaPosterCartoon"
+    },
+    "608": {
+      "name": "Cinema Poster (Teen)",
+      "category": "furniture",
+      "internal": "CinemaPosterTeen"
+    },
+    "609": {
+      "name": "Cinema Poster (Teen Horror)",
+      "category": "furniture",
+      "internal": "CinemaPosterTeenHorror"
+    },
+    "610": {
+      "name": "Cinema Poster (Zombies)",
+      "category": "furniture",
+      "internal": "CinemaPosterZombies"
+    },
+    "611": {
+      "name": "Cinema Poster (Science Fiction)",
+      "category": "furniture",
+      "internal": "CinemaPosterScienceFiction"
+    },
+    "612": {
+      "name": "Concessions Counter",
+      "category": "furniture",
+      "internal": "ConcessionsCounter"
+    },
+    "613": {
+      "name": "Concessions Display Case",
+      "category": "machine",
+      "internal": "ConcessionsDisplayCase"
+    },
+    "614": {
+      "name": "Concessions Stand Register",
+      "category": "machine",
+      "internal": "ConcessionsStandRegister"
+    },
+    "615": {
+      "name": "Cheese Platter",
+      "category": "product",
+      "wholesale": 0.1,
+      "internal": "CheesePlatter"
+    },
+    "616": {
+      "name": "Cotton Candy",
+      "category": "product",
+      "wholesale": 0.1,
+      "internal": "CottonCandy"
+    },
+    "617": {
+      "name": "Popcorn",
+      "category": "product",
+      "wholesale": 0.1
+    },
+    "618": {
+      "name": "Slushie Machine",
+      "category": "machine",
+      "internal": "SlushiMachine"
+    },
+    "619": {
+      "name": "Slushie",
+      "category": "product",
+      "wholesale": 0.9,
+      "internal": "Slushi"
+    },
+    "620": {
+      "name": "Cup of Tea",
+      "category": "product",
+      "wholesale": 0.9,
+      "internal": "CupOfTea"
+    },
+    "621": {
+      "name": "Energy Drink",
+      "category": "consumable",
+      "wholesale": 0.9,
+      "internal": "EnergyDrink"
+    },
+    "622": {
+      "name": "Cinema Ticket",
+      "category": "service",
+      "internal": "CinemaTicket"
+    },
+    "623": {
+      "name": "Theater Ticket",
+      "category": "service",
+      "internal": "TheaterTicket"
+    },
+    "624": {
+      "name": "Spotlight (Roof)",
+      "category": "furniture",
+      "internal": "RoofSpotlight"
+    },
+    "625": {
+      "name": "Costume Booth",
+      "category": "furniture",
+      "internal": "BoothCostume"
+    },
+    "626": {
+      "name": "Sound Booth",
+      "category": "furniture",
+      "internal": "BoothSound"
+    },
+    "627": {
+      "name": "Projection Booth",
+      "category": "furniture",
+      "internal": "BoothProjection"
+    },
+    "628": {
+      "name": "Lighting Booth",
+      "category": "furniture",
+      "internal": "BoothLighting"
+    },
+    "629": {
+      "name": "Theater Chair",
+      "category": "furniture",
+      "internal": "ChairTheater"
+    },
+    "630": {
+      "name": "Theater Chair Modular",
+      "category": "furniture",
+      "internal": "ChairTheaterModular"
+    },
+    "631": {
+      "name": "Theater Chair 4 Modular",
+      "category": "furniture",
+      "internal": "ChairTheater4Modular"
+    },
+    "632": {
+      "name": "Theater Ticket Booth",
+      "category": "furniture",
+      "internal": "BoothTicket"
+    },
+    "633": {
+      "name": "Roof Spotlight For Sale",
+      "category": "furniture",
+      "internal": "RoofSpotlightForSale"
+    },
+    "634": {
+      "name": "Dressing Room",
+      "category": "furniture",
+      "internal": "DressingRoom"
+    },
+    "635": {
+      "name": "Theater Curtain (Wide)",
+      "category": "furniture",
+      "internal": "TheaterCurtain"
+    },
+    "636": {
+      "name": "Theater Curtain (Left)",
+      "category": "furniture",
+      "internal": "TheaterCurtainLeft"
+    },
+    "637": {
+      "name": "Theater Curtain (Right)",
+      "category": "furniture",
+      "internal": "TheaterCurtainRight"
+    },
+    "638": {
+      "name": "Theater Valance Curtain",
+      "category": "furniture",
+      "internal": "TheaterCurtainRoof"
+    },
+    "639": {
+      "name": "Theater Curtain",
+      "category": "furniture",
+      "internal": "TheaterCurtainShort"
+    },
+    "640": {
+      "name": "Staff Only Sign",
+      "category": "furniture",
+      "internal": "SignStaffOnly"
+    },
+    "641": {
+      "name": "Wall Mounted TV (Modern)",
+      "category": "furniture",
+      "internal": "WallMountedTVModern"
+    },
+    "642": {
+      "name": "Wall Mounted TV (XL)",
+      "category": "furniture",
+      "internal": "WallMountedTVXL"
+    },
+    "643": {
+      "name": "Majestic Theater Chandelier",
+      "category": "furniture",
+      "internal": "Chandelier"
+    },
+    "644": {
+      "name": "Wall Light (Luxury)",
+      "category": "furniture",
+      "internal": "WallLightLuxury"
+    },
+    "645": {
+      "name": "Vanity Mirror",
+      "category": "furniture",
+      "internal": "MirrorVanity"
+    },
+    "646": {
+      "name": "Vanity Mirror (Wall Mounted)",
+      "category": "furniture",
+      "internal": "MirrorVanityWallMounted"
+    },
+    "647": {
+      "name": "Circle Mirror",
+      "category": "furniture",
+      "internal": "MirrorCircle"
+    },
+    "648": {
+      "name": "Bathtub",
+      "category": "furniture"
+    },
+    "649": {
+      "name": "Modern Sink (Wall Mounted)",
+      "category": "furniture",
+      "internal": "SinkWallModern"
+    },
+    "650": {
+      "name": "Decorative Popcorn",
+      "category": "furniture",
+      "internal": "DecorativePopcorn"
+    },
+    "651": {
+      "name": "Sign Staff Only For Sale",
+      "category": "furniture",
+      "internal": "SignStaffOnlyForSale"
+    },
+    "652": {
+      "name": "Chandelier For Sale",
+      "category": "furniture",
+      "internal": "ChandelierForSale"
+    },
+    "653": {
+      "name": "Wall Light Luxury For Sale",
+      "category": "furniture",
+      "internal": "WallLightLuxuryForSale"
+    },
+    "654": {
+      "name": "Chandelier",
+      "category": "furniture",
+      "internal": "ChandelierSmall"
+    },
+    "655": {
+      "name": "Chandelier Small For Sale",
+      "category": "furniture",
+      "internal": "ChandelierSmallForSale"
+    },
+    "656": {
+      "name": "Acoustic Panel 01",
+      "category": "furniture",
+      "internal": "AcousticPanel01"
+    },
+    "657": {
+      "name": "Acoustic Panel 02",
+      "category": "furniture",
+      "internal": "AcousticPanel02"
+    },
+    "658": {
+      "name": "Acoustic Panel 03",
+      "category": "furniture",
+      "internal": "AcousticPanel03"
+    },
+    "659": {
+      "name": "Recycling Bin Bottles",
+      "category": "furniture",
+      "internal": "RecyclingBinBottles"
+    },
+    "660": {
+      "name": "Recycling Bin Cans",
+      "category": "furniture",
+      "internal": "RecyclingBinCans"
+    },
+    "661": {
+      "name": "Recycling Bin Paper",
+      "category": "furniture",
+      "internal": "RecyclingBinPaper"
+    },
+    "662": {
+      "name": "Menu Board 01",
+      "category": "furniture",
+      "internal": "MenuBoard01"
+    },
+    "663": {
+      "name": "Menu Board 02",
+      "category": "furniture",
+      "internal": "MenuBoard02"
+    },
+    "664": {
+      "name": "Menu Board 03",
+      "category": "furniture",
+      "internal": "MenuBoard03"
+    },
+    "665": {
+      "name": "Menu Board 04",
+      "category": "furniture",
+      "internal": "MenuBoard04"
+    },
+    "666": {
+      "name": "Calculator",
+      "category": "furniture"
+    },
+    "667": {
+      "name": "Room Divider Sponsor 01",
+      "category": "furniture",
+      "internal": "RoomDividerSponsor01"
+    },
+    "668": {
+      "name": "Room Divider Sponsor 02",
+      "category": "furniture",
+      "internal": "RoomDividerSponsor02"
+    },
+    "669": {
+      "name": "Cardboard Cutout Display Cartoon",
+      "category": "furniture",
+      "internal": "CardboardCutoutDisplayCartoon"
+    },
+    "670": {
+      "name": "Cardboard Cutout Display Science Fiction",
+      "category": "furniture",
+      "internal": "CardboardCutoutDisplaySf"
+    },
+    "671": {
+      "name": "Cardboard Cutout Display Teen",
+      "category": "furniture",
+      "internal": "CardboardCutoutDisplayTeen"
+    },
+    "672": {
+      "name": "Cardboard Cutout Display Teen Horror",
+      "category": "furniture",
+      "internal": "CardboardCutoutDisplayTeenHorror"
+    },
+    "673": {
+      "name": "Backstage Sign",
+      "category": "furniture",
+      "internal": "BackstageSign"
+    },
+    "674": {
+      "name": "Fire Extinguisher",
+      "category": "furniture",
+      "internal": "FireExtinguisher"
+    },
+    "675": {
+      "name": "Carpet Big Crimson",
+      "category": "furniture",
+      "internal": "CarpetBigClassic01"
+    },
+    "676": {
+      "name": "Carpet Big Imperial",
+      "category": "furniture",
+      "internal": "CarpetBigClassic02"
+    },
+    "677": {
+      "name": "Carpet Big Ivory",
+      "category": "furniture",
+      "internal": "CarpetBigClassic03"
+    },
+    "678": {
+      "name": "Carpet Big Modern",
+      "category": "furniture",
+      "internal": "CarpetBigModern"
+    },
+    "679": {
+      "name": "Carpet Long Big Crimson",
+      "category": "furniture",
+      "internal": "CarpetLongBigClassic01"
+    },
+    "680": {
+      "name": "Carpet Long Big Imperial",
+      "category": "furniture",
+      "internal": "CarpetLongBigClassic02"
+    },
+    "681": {
+      "name": "Carpet Long Big Ivory",
+      "category": "furniture",
+      "internal": "CarpetLongBigClassic03"
+    },
+    "682": {
+      "name": "Carpet Long Big Modern",
+      "category": "furniture",
+      "internal": "CarpetLongBigModern"
+    },
+    "683": {
+      "name": "Carpet Round Big Crimson",
+      "category": "furniture",
+      "internal": "CarpetRoundBigClassic01"
+    },
+    "684": {
+      "name": "Carpet Round Big Imperial",
+      "category": "furniture",
+      "internal": "CarpetRoundBigClassic02"
+    },
+    "685": {
+      "name": "Carpet Round Big Ivory",
+      "category": "furniture",
+      "internal": "CarpetRoundBigClassic03"
+    },
+    "686": {
+      "name": "Carpet Round Big Modern",
+      "category": "furniture",
+      "internal": "CarpetRoundBigModern"
+    },
+    "687": {
+      "name": "Carpet Square Big Crimson",
+      "category": "furniture",
+      "internal": "CarpetSquareBigClassic01"
+    },
+    "688": {
+      "name": "Carpet Square Big Imperial",
+      "category": "furniture",
+      "internal": "CarpetSquareBigClassic02"
+    },
+    "689": {
+      "name": "Carpet Square Big Ivory",
+      "category": "furniture",
+      "internal": "CarpetSquareBigClassic03"
+    },
+    "690": {
+      "name": "Carpet Square Big Modern",
+      "category": "furniture",
+      "internal": "CarpetSquareBigModern"
+    },
+    "691": {
+      "name": "Carpet Big Basic",
+      "category": "furniture",
+      "internal": "CarpetBigBasic"
+    },
+    "692": {
+      "name": "Carpet Long Big Basic",
+      "category": "furniture",
+      "internal": "CarpetLongBigBasic"
+    },
+    "693": {
+      "name": "Carpet Round Big Basic",
+      "category": "furniture",
+      "internal": "CarpetRoundBigBasic"
+    },
+    "694": {
+      "name": "Carpet Square Big Basic",
+      "category": "furniture",
+      "internal": "CarpetSquareBigBasic"
+    },
+    "695": {
+      "name": "Cinema Ticket Kiosk",
+      "category": "furniture",
+      "internal": "TicketKiosk"
+    },
+    "696": {
+      "name": "Concessions Counter Corner",
+      "category": "furniture",
+      "internal": "ConcessionsCounterCorner"
+    },
+    "697": {
+      "name": "Cardboard Cutout Display Action",
+      "category": "furniture",
+      "internal": "CardboardCutoutDisplayAction"
+    },
+    "698": {
+      "name": "Hydroponic Planter",
+      "category": "furniture",
+      "internal": "HydroponicPlanter"
+    },
+    "699": {
+      "name": "Caffeine Extract",
+      "category": "material",
+      "wholesale": 0.1,
+      "internal": "CaffeineExtract"
+    },
+    "700": {
+      "name": "Flavor Syrup",
+      "category": "material",
+      "wholesale": 0.04,
+      "internal": "FlavorSyrup"
+    },
+    "701": {
+      "name": "Hair Care Formula",
+      "category": "material",
+      "wholesale": 2.5,
+      "internal": "HairCareFormula"
+    },
+    "702": {
+      "name": "Metal Wire",
+      "category": "material",
+      "wholesale": 3.5,
+      "internal": "MetalWire"
+    },
+    "703": {
+      "name": "Paper Ream",
+      "category": "material",
+      "wholesale": 6.25,
+      "internal": "Paper"
+    },
+    "704": {
+      "name": "Seeds (Apple)",
+      "category": "material",
+      "wholesale": 0.5,
+      "internal": "AppleSeeds"
+    },
+    "705": {
+      "name": "Seeds (Banana)",
+      "category": "material",
+      "wholesale": 0.5,
+      "internal": "BananaSeeds"
+    },
+    "706": {
+      "name": "Seeds (Carrot)",
+      "category": "material",
+      "wholesale": 0.5,
+      "internal": "CarrotSeeds"
+    },
+    "707": {
+      "name": "Seeds (Flower Cheap)",
+      "category": "material",
+      "wholesale": 1.5,
+      "internal": "FlowerCheapSeeds"
+    },
+    "708": {
+      "name": "Seeds (Flower Expensive)",
+      "category": "material",
+      "wholesale": 3.0,
+      "internal": "FlowerExpensiveSeeds"
+    },
+    "709": {
+      "name": "Seeds (Pear)",
+      "category": "material",
+      "wholesale": 0.5,
+      "internal": "PearSeeds"
+    },
+    "710": {
+      "name": "Seeds (Tomato)",
+      "category": "material",
+      "wholesale": 0.5,
+      "internal": "TomatoSeeds"
+    },
+    "711": {
+      "name": "Seeds (Lettuce)",
+      "category": "material",
+      "wholesale": 0.5,
+      "internal": "LettuceSeeds"
+    },
+    "712": {
+      "name": "Tea Leaves",
+      "category": "material",
+      "wholesale": 0.12,
+      "internal": "TeaLeaves"
+    },
+    "713": {
+      "name": "Popcorn Kernels",
+      "category": "material",
+      "wholesale": 0.01,
+      "internal": "CornKernels"
+    },
+    "731": {
+      "name": "Cardboard Cutout Display Horror",
+      "category": "furniture",
+      "internal": "CardboardCutoutDisplayHorror01"
+    },
+    "732": {
+      "name": "Cardboard Cutout Display Zombies",
+      "category": "furniture",
+      "internal": "CardboardCutoutDisplayHorror02"
+    },
+    "733": {
+      "name": "Delivery Sign",
+      "category": "furniture",
+      "internal": "DeliverySign"
+    },
+    "734": {
+      "name": "Hanging Delivery Sign",
+      "category": "furniture",
+      "internal": "HangingDeliverySign"
+    },
+    "735": {
+      "name": "Hanging Delivery Sign High",
+      "category": "furniture",
+      "internal": "HangingDeliverySignHigh"
+    },
+    "736": {
+      "name": "Special Gift 2025",
+      "category": "furniture",
+      "internal": "SpecialGift2025"
+    },
+    "737": {
+      "name": "Padded Wooden Chair",
+      "category": "furniture",
+      "internal": "PaddedWoodenChair"
+    },
+    "738": {
+      "name": "Basic Shelf (Wall Mounted)",
+      "category": "furniture",
+      "internal": "WallMountedBasicShelf"
+    },
+    "739": {
+      "name": "Full Size Bed",
+      "category": "furniture",
+      "internal": "FullSizeBedModern"
+    },
+    "740": {
+      "name": "Bedside Table Modern",
+      "category": "furniture",
+      "internal": "BedsideTableModern"
+    },
+    "741": {
+      "name": "Electric Stovetop",
+      "category": "furniture",
+      "internal": "ElectricStovetop"
+    },
+    "742": {
+      "name": "Cube Shelf Small (Wall Mounted)",
+      "category": "furniture",
+      "internal": "WallMountedCubeShelfSmall"
+    },
+    "743": {
+      "name": "Cube Shelf Medium (Wall Mounted)",
+      "category": "furniture",
+      "internal": "WallMountedCubeShelfMedium"
+    },
+    "744": {
+      "name": "Cube Shelf Big (Wall Mounted)",
+      "category": "furniture",
+      "internal": "WallMountedCubeShelfBig"
+    },
+    "745": {
+      "name": "Chandelier (Long)",
+      "category": "furniture",
+      "internal": "ChandelierSmallLong"
+    },
+    "746": {
+      "name": "Chandelier Small Long For Sale",
+      "category": "furniture",
+      "internal": "ChandelierSmallLongForSale"
+    }
+  }
+}

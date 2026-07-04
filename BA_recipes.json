@@ -1,0 +1,1786 @@
+{
+  "_source": "defaultlocalgroup_assets_factories/recipes_*.bundle + items_*.bundle",
+  "_extracted": "2026-06-17",
+  "_game_build": "2022.3.62f2 (Big Ambitions EA 0.10)",
+  "_note": "Static factory recipe data extracted from the game install. Item ids are the game's numeric item ids. 'prices' = static wholesalePrice per item (live cargoInstances price overrides at runtime). Regenerate with archive/probes_v0.99_factory/_extract_recipes.py after a game patch.",
+  "items": {
+    "2": "Hotdog",
+    "3": "SodaCan",
+    "6": "Pizza",
+    "13": "PaperBag",
+    "19": "Burger",
+    "20": "ExpensiveGift",
+    "22": "FrenchFries",
+    "26": "FreshFood",
+    "29": "FrozenFood",
+    "42": "CheapJewelry",
+    "43": "ExpensiveJewelry",
+    "44": "Croissant",
+    "45": "CupOfCoffee",
+    "47": "CheapGift",
+    "49": "ClassicCheapMaleClothing",
+    "54": "Salad",
+    "61": "ClassicCheapFemaleClothing",
+    "62": "Cigar",
+    "63": "ModernCheapMaleClothing",
+    "64": "BottleOfWine",
+    "65": "ModernCheapFemaleClothing",
+    "67": "ClassicExpensiveMaleClothing",
+    "69": "ClassicExpensiveFemaleClothing",
+    "71": "ModernExpensiveMaleClothing",
+    "73": "ModernExpensiveFemaleClothing",
+    "105": "CheapFlower",
+    "106": "ExpensiveFlower",
+    "120": "Donut",
+    "138": "Cupcake",
+    "177": "Apple",
+    "178": "Pear",
+    "179": "Banana",
+    "180": "Carrot",
+    "181": "Lettuce",
+    "182": "Tomato",
+    "221": "Margarita",
+    "222": "Whisky",
+    "223": "Martini",
+    "224": "Beer",
+    "246": "HairCareProduct",
+    "256": "IceCream",
+    "266": "Smartphone1",
+    "267": "Smartphone2",
+    "268": "Smartwatch1",
+    "269": "Smartwatch2",
+    "274": "Earbuds01",
+    "275": "Headphones01",
+    "276": "Kabob",
+    "315": "Novel",
+    "316": "YoungNovel",
+    "317": "MotivationalBook",
+    "318": "TechnicalManual",
+    "319": "PictureBook",
+    "320": "LimitedEditionBook",
+    "395": "Baking Mix",
+    "396": "Butter",
+    "397": "Cheese",
+    "400": "Dough",
+    "401": "Ground Beef",
+    "402": "ChickenBreast",
+    "404": "Milk",
+    "405": "Onion",
+    "406": "Pepper",
+    "407": "Russet Potatoes",
+    "408": "Sugar",
+    "409": "Vinaigrette",
+    "410": "Raw Sausage",
+    "422": "Cigarette",
+    "426": "FabricCheap",
+    "427": "FabricExpensive",
+    "431": "Tobacco",
+    "432": "CigarPaper",
+    "433": "CigarettePaper",
+    "435": "UncutGemsCheap",
+    "436": "UncutGemsExpensive",
+    "443": "MetalBand",
+    "446": "Resistors",
+    "447": "Capacitors",
+    "448": "Transistors",
+    "449": "IntegratedCircuits",
+    "450": "CopperCladLaminate",
+    "453": "Glass",
+    "456": "Microphone",
+    "457": "Speaker",
+    "460": "Battery",
+    "461": "Plastic",
+    "469": "GroundCoffeeBeans",
+    "471": "Water",
+    "472": "ColaFlavoring",
+    "473": "CarbonDioxide",
+    "475": "Barley",
+    "476": "Yeast",
+    "478": "Grapes",
+    "480": "Hops",
+    "483": "JuniperBerries",
+    "485": "Vermouth",
+    "489": "BlueAgave",
+    "491": "LimeJuice",
+    "493": "Clay",
+    "565": "Umbrella",
+    "615": "CheesePlatter",
+    "616": "CottonCandy",
+    "617": "Popcorn",
+    "619": "Slushi",
+    "620": "CupOfTea",
+    "621": "EnergyDrink",
+    "699": "CaffeineExtract",
+    "700": "FlavorSyrup",
+    "701": "HairCareFormula",
+    "702": "MetalWire",
+    "703": "Paper",
+    "704": "AppleSeeds",
+    "705": "BananaSeeds",
+    "706": "CarrotSeeds",
+    "707": "FlowerCheapSeeds",
+    "708": "FlowerExpensiveSeeds",
+    "709": "PearSeeds",
+    "710": "TomatoSeeds",
+    "711": "LettuceSeeds",
+    "712": "TeaLeaves",
+    "713": "CornKernels"
+  },
+  "prices": {
+    "2": 4.45,
+    "3": 0.5,
+    "6": 8.0,
+    "13": 0.16,
+    "19": 4.75,
+    "20": 7.0,
+    "22": 2.22,
+    "26": 2.5,
+    "29": 1.1,
+    "42": 91.0,
+    "43": 768.0,
+    "44": 2.91,
+    "45": 0.9,
+    "47": 5.0,
+    "49": 24.0,
+    "54": 4.9,
+    "61": 24.0,
+    "62": 3.6,
+    "63": 27.0,
+    "64": 5.8,
+    "65": 27.0,
+    "67": 41.0,
+    "69": 41.0,
+    "71": 45.0,
+    "73": 45.0,
+    "105": 6.0,
+    "106": 10.0,
+    "120": 1.52,
+    "138": 2.1,
+    "177": 0.32,
+    "178": 0.29,
+    "179": 0.26,
+    "180": 0.28,
+    "181": 0.28,
+    "182": 0.29,
+    "221": 4.0,
+    "222": 8.0,
+    "223": 5.0,
+    "224": 2.0,
+    "246": 9.0,
+    "256": 4.33,
+    "266": 350.0,
+    "267": 450.0,
+    "268": 250.0,
+    "269": 150.0,
+    "274": 79.0,
+    "275": 200.0,
+    "276": 5.2,
+    "315": 11.5,
+    "316": 5.5,
+    "317": 10.0,
+    "318": 18.0,
+    "319": 2.5,
+    "320": 45.0,
+    "395": 0.1,
+    "396": 0.5,
+    "397": 0.32,
+    "400": 0.55,
+    "401": 0.55,
+    "402": 0.35,
+    "404": 0.05,
+    "405": 0.14,
+    "406": 0.1,
+    "407": 0.4,
+    "408": 0.05,
+    "409": 0.1,
+    "410": 0.34,
+    "422": 3.2,
+    "426": 6.0,
+    "427": 12.0,
+    "431": 0.5,
+    "432": 1.0,
+    "433": 0.5,
+    "435": 40.0,
+    "436": 450.0,
+    "443": 0.6,
+    "446": 4.0,
+    "447": 6.0,
+    "448": 8.0,
+    "449": 10.0,
+    "450": 8.0,
+    "453": 0.5,
+    "456": 8.0,
+    "457": 6.0,
+    "460": 16.0,
+    "461": 0.6,
+    "469": 0.12,
+    "471": 0.01,
+    "472": 0.02,
+    "473": 0.01,
+    "475": 0.24,
+    "476": 0.01,
+    "478": 0.35,
+    "480": 0.02,
+    "483": 0.15,
+    "485": 0.1,
+    "489": 0.12,
+    "491": 0.02,
+    "493": 2.5,
+    "565": 7.0,
+    "615": 0.1,
+    "616": 0.1,
+    "617": 0.1,
+    "619": 0.9,
+    "620": 0.9,
+    "621": 0.9,
+    "699": 0.1,
+    "700": 0.04,
+    "701": 2.5,
+    "702": 3.5,
+    "703": 6.25,
+    "704": 0.5,
+    "705": 0.5,
+    "706": 0.5,
+    "707": 1.5,
+    "708": 3.0,
+    "709": 0.5,
+    "710": 0.5,
+    "711": 0.5,
+    "712": 0.12,
+    "713": 0.01
+  },
+  "machine_types": [
+    "Automated Baking Machine",
+    "Bottling Machine",
+    "Consumer Goods Assembly Machine",
+    "Food Assembly Machine",
+    "Hydroponic Planter",
+    "Industrial Blending Machine",
+    "Industrial Sewing Machine",
+    "Kiln Machine",
+    "Laser Cutting Machine",
+    "Polishing Machine"
+  ],
+  "recipes": {
+    "177": {
+      "name": "Apple",
+      "output_amount": 250,
+      "machines": [
+        "Hydroponic Planter",
+        "Food Assembly Machine"
+      ],
+      "machine": "Garden Workstation",
+      "rate_per_hour": 250,
+      "ingredients": [
+        {
+          "item": 704,
+          "amount": 50
+        },
+        {
+          "item": 471,
+          "amount": 50
+        }
+      ]
+    },
+    "179": {
+      "name": "Banana",
+      "output_amount": 250,
+      "machines": [
+        "Hydroponic Planter",
+        "Food Assembly Machine"
+      ],
+      "machine": "Garden Workstation",
+      "rate_per_hour": 250,
+      "ingredients": [
+        {
+          "item": 705,
+          "amount": 50
+        },
+        {
+          "item": 471,
+          "amount": 50
+        }
+      ]
+    },
+    "224": {
+      "name": "Beer",
+      "output_amount": 50,
+      "machines": [
+        "Industrial Blending Machine",
+        "Bottling Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": "Bottled Goods Workstation",
+      "rate_per_hour": 50,
+      "ingredients": [
+        {
+          "item": 471,
+          "amount": 50
+        },
+        {
+          "item": 475,
+          "amount": 50
+        },
+        {
+          "item": 476,
+          "amount": 50
+        },
+        {
+          "item": 473,
+          "amount": 50
+        },
+        {
+          "item": 480,
+          "amount": 50
+        }
+      ]
+    },
+    "64": {
+      "name": "BottleOfWine",
+      "output_amount": 50,
+      "machines": [
+        "Industrial Blending Machine",
+        "Bottling Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": null,
+      "rate_per_hour": null,
+      "ingredients": [
+        {
+          "item": 478,
+          "amount": 100
+        },
+        {
+          "item": 408,
+          "amount": 50
+        },
+        {
+          "item": 476,
+          "amount": 50
+        }
+      ]
+    },
+    "19": {
+      "name": "Burger",
+      "output_amount": 200,
+      "machines": [
+        "Industrial Blending Machine",
+        "Automated Baking Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": "Food Workstation",
+      "rate_per_hour": 200,
+      "ingredients": [
+        {
+          "item": 401,
+          "amount": 200
+        },
+        {
+          "item": 400,
+          "amount": 200
+        },
+        {
+          "item": 397,
+          "amount": 40
+        }
+      ]
+    },
+    "180": {
+      "name": "Carrot",
+      "output_amount": 250,
+      "machines": [
+        "Hydroponic Planter",
+        "Food Assembly Machine"
+      ],
+      "machine": "Garden Workstation",
+      "rate_per_hour": 250,
+      "ingredients": [
+        {
+          "item": 706,
+          "amount": 50
+        },
+        {
+          "item": 471,
+          "amount": 50
+        }
+      ]
+    },
+    "105": {
+      "name": "CheapFlower",
+      "output_amount": 100,
+      "machines": [
+        "Hydroponic Planter",
+        "Food Assembly Machine"
+      ],
+      "machine": "Garden Workstation",
+      "rate_per_hour": 100,
+      "ingredients": [
+        {
+          "item": 707,
+          "amount": 100
+        },
+        {
+          "item": 471,
+          "amount": 100
+        }
+      ]
+    },
+    "47": {
+      "name": "CheapGift",
+      "output_amount": 100,
+      "machines": [
+        "Laser Cutting Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Consumer Goods Workstation",
+      "rate_per_hour": 100,
+      "ingredients": [
+        {
+          "item": 493,
+          "amount": 50
+        }
+      ]
+    },
+    "42": {
+      "name": "CheapJewelry",
+      "output_amount": 60,
+      "machines": [
+        "Laser Cutting Machine",
+        "Polishing Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Jewelry Workstation",
+      "rate_per_hour": 60,
+      "ingredients": [
+        {
+          "item": 435,
+          "amount": 60
+        },
+        {
+          "item": 443,
+          "amount": 60
+        }
+      ]
+    },
+    "615": {
+      "name": "CheesePlatter",
+      "output_amount": 200,
+      "machines": [
+        "Industrial Blending Machine",
+        "Automated Baking Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": "Food Workstation",
+      "rate_per_hour": 200,
+      "ingredients": [
+        {
+          "item": 397,
+          "amount": 200
+        }
+      ]
+    },
+    "62": {
+      "name": "Cigar",
+      "output_amount": 100,
+      "machines": [
+        "Laser Cutting Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Consumer Goods Workstation",
+      "rate_per_hour": 100,
+      "ingredients": [
+        {
+          "item": 432,
+          "amount": 20
+        },
+        {
+          "item": 431,
+          "amount": 100
+        }
+      ]
+    },
+    "422": {
+      "name": "Cigarette",
+      "output_amount": 100,
+      "machines": [
+        "Laser Cutting Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Consumer Goods Workstation",
+      "rate_per_hour": 100,
+      "ingredients": [
+        {
+          "item": 433,
+          "amount": 20
+        },
+        {
+          "item": 431,
+          "amount": 100
+        }
+      ]
+    },
+    "61": {
+      "name": "ClassicCheapFemaleClothing",
+      "output_amount": 60,
+      "machines": [
+        "Laser Cutting Machine",
+        "Industrial Sewing Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Clothing Workstation",
+      "rate_per_hour": 60,
+      "ingredients": [
+        {
+          "item": 426,
+          "amount": 120
+        }
+      ]
+    },
+    "49": {
+      "name": "ClassicCheapMaleClothing",
+      "output_amount": 60,
+      "machines": [
+        "Laser Cutting Machine",
+        "Industrial Sewing Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Clothing Workstation",
+      "rate_per_hour": 60,
+      "ingredients": [
+        {
+          "item": 426,
+          "amount": 120
+        }
+      ]
+    },
+    "69": {
+      "name": "ClassicExpensiveFemaleClothing",
+      "output_amount": 30,
+      "machines": [
+        "Laser Cutting Machine",
+        "Industrial Sewing Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Clothing Workstation",
+      "rate_per_hour": 30,
+      "ingredients": [
+        {
+          "item": 427,
+          "amount": 60
+        }
+      ]
+    },
+    "67": {
+      "name": "ClassicExpensiveMaleClothing",
+      "output_amount": 30,
+      "machines": [
+        "Laser Cutting Machine",
+        "Industrial Sewing Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Clothing Workstation",
+      "rate_per_hour": 30,
+      "ingredients": [
+        {
+          "item": 427,
+          "amount": 60
+        }
+      ]
+    },
+    "616": {
+      "name": "CottonCandy",
+      "output_amount": 200,
+      "machines": [
+        "Industrial Blending Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": "Food Workstation",
+      "rate_per_hour": 200,
+      "ingredients": [
+        {
+          "item": 408,
+          "amount": 200
+        }
+      ]
+    },
+    "44": {
+      "name": "Croissant",
+      "output_amount": 200,
+      "machines": [
+        "Industrial Blending Machine",
+        "Automated Baking Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": "Food Workstation",
+      "rate_per_hour": 200,
+      "ingredients": [
+        {
+          "item": 400,
+          "amount": 200
+        },
+        {
+          "item": 396,
+          "amount": 100
+        }
+      ]
+    },
+    "138": {
+      "name": "Cupcake",
+      "output_amount": 200,
+      "machines": [
+        "Automated Baking Machine",
+        "Industrial Blending Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": "Food Workstation",
+      "rate_per_hour": 200,
+      "ingredients": [
+        {
+          "item": 395,
+          "amount": 200
+        },
+        {
+          "item": 404,
+          "amount": 100
+        },
+        {
+          "item": 408,
+          "amount": 100
+        }
+      ]
+    },
+    "45": {
+      "name": "CupOfCoffee",
+      "output_amount": 250,
+      "machines": [
+        "Industrial Blending Machine",
+        "Bottling Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": null,
+      "rate_per_hour": null,
+      "ingredients": [
+        {
+          "item": 471,
+          "amount": 250
+        },
+        {
+          "item": 469,
+          "amount": 250
+        }
+      ]
+    },
+    "620": {
+      "name": "CupOfTea",
+      "output_amount": 250,
+      "machines": [
+        "Industrial Blending Machine",
+        "Bottling Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": null,
+      "rate_per_hour": null,
+      "ingredients": [
+        {
+          "item": 471,
+          "amount": 250
+        },
+        {
+          "item": 712,
+          "amount": 250
+        }
+      ]
+    },
+    "120": {
+      "name": "Donut",
+      "output_amount": 200,
+      "machines": [
+        "Industrial Blending Machine",
+        "Automated Baking Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": "Food Workstation",
+      "rate_per_hour": 200,
+      "ingredients": [
+        {
+          "item": 404,
+          "amount": 100
+        },
+        {
+          "item": 408,
+          "amount": 100
+        },
+        {
+          "item": 400,
+          "amount": 200
+        }
+      ]
+    },
+    "274": {
+      "name": "Earbuds01",
+      "output_amount": 60,
+      "machines": [
+        "Kiln Machine",
+        "Laser Cutting Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Electronics Workstation",
+      "rate_per_hour": 60,
+      "ingredients": [
+        {
+          "item": 446,
+          "amount": 60
+        },
+        {
+          "item": 448,
+          "amount": 60
+        },
+        {
+          "item": 447,
+          "amount": 60
+        },
+        {
+          "item": 449,
+          "amount": 60
+        },
+        {
+          "item": 450,
+          "amount": 10
+        },
+        {
+          "item": 457,
+          "amount": 120
+        },
+        {
+          "item": 456,
+          "amount": 60
+        },
+        {
+          "item": 461,
+          "amount": 10
+        }
+      ]
+    },
+    "621": {
+      "name": "EnergyDrink",
+      "output_amount": 250,
+      "machines": [
+        "Industrial Blending Machine",
+        "Bottling Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": "Bottled Goods Workstation",
+      "rate_per_hour": 250,
+      "ingredients": [
+        {
+          "item": 471,
+          "amount": 250
+        },
+        {
+          "item": 408,
+          "amount": 250
+        },
+        {
+          "item": 473,
+          "amount": 250
+        },
+        {
+          "item": 699,
+          "amount": 250
+        }
+      ]
+    },
+    "106": {
+      "name": "ExpensiveFlower",
+      "output_amount": 100,
+      "machines": [
+        "Hydroponic Planter",
+        "Food Assembly Machine"
+      ],
+      "machine": "Garden Workstation",
+      "rate_per_hour": 100,
+      "ingredients": [
+        {
+          "item": 708,
+          "amount": 100
+        },
+        {
+          "item": 471,
+          "amount": 100
+        }
+      ]
+    },
+    "20": {
+      "name": "ExpensiveGift",
+      "output_amount": 100,
+      "machines": [
+        "Laser Cutting Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Consumer Goods Workstation",
+      "rate_per_hour": 100,
+      "ingredients": [
+        {
+          "item": 471,
+          "amount": 100
+        },
+        {
+          "item": 453,
+          "amount": 100
+        },
+        {
+          "item": 461,
+          "amount": 250
+        }
+      ]
+    },
+    "43": {
+      "name": "ExpensiveJewelry",
+      "output_amount": 30,
+      "machines": [
+        "Laser Cutting Machine",
+        "Polishing Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Jewelry Workstation",
+      "rate_per_hour": 30,
+      "ingredients": [
+        {
+          "item": 436,
+          "amount": 30
+        },
+        {
+          "item": 443,
+          "amount": 30
+        }
+      ]
+    },
+    "22": {
+      "name": "FrenchFries",
+      "output_amount": 200,
+      "machines": [
+        "Industrial Blending Machine",
+        "Automated Baking Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": "Food Workstation",
+      "rate_per_hour": 200,
+      "ingredients": [
+        {
+          "item": 407,
+          "amount": 200
+        },
+        {
+          "item": 182,
+          "amount": 50
+        }
+      ]
+    },
+    "26": {
+      "name": "FreshFood",
+      "output_amount": 200,
+      "machines": [
+        "Industrial Blending Machine",
+        "Automated Baking Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": "Food Workstation",
+      "rate_per_hour": 200,
+      "ingredients": [
+        {
+          "item": 401,
+          "amount": 200
+        },
+        {
+          "item": 407,
+          "amount": 200
+        },
+        {
+          "item": 182,
+          "amount": 100
+        }
+      ]
+    },
+    "29": {
+      "name": "FrozenFood",
+      "output_amount": 200,
+      "machines": [
+        "Industrial Blending Machine",
+        "Automated Baking Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": "Food Workstation",
+      "rate_per_hour": 200,
+      "ingredients": [
+        {
+          "item": 402,
+          "amount": 200
+        },
+        {
+          "item": 409,
+          "amount": 100
+        }
+      ]
+    },
+    "246": {
+      "name": "HairCareProduct",
+      "output_amount": 150,
+      "machines": [
+        "Industrial Blending Machine",
+        "Bottling Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": "Bottled Goods Workstation",
+      "rate_per_hour": 150,
+      "ingredients": [
+        {
+          "item": 471,
+          "amount": 150
+        },
+        {
+          "item": 701,
+          "amount": 150
+        }
+      ]
+    },
+    "275": {
+      "name": "Headphones01",
+      "output_amount": 60,
+      "machines": [
+        "Kiln Machine",
+        "Laser Cutting Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Electronics Workstation",
+      "rate_per_hour": 60,
+      "ingredients": [
+        {
+          "item": 446,
+          "amount": 120
+        },
+        {
+          "item": 448,
+          "amount": 120
+        },
+        {
+          "item": 447,
+          "amount": 120
+        },
+        {
+          "item": 449,
+          "amount": 60
+        },
+        {
+          "item": 450,
+          "amount": 20
+        },
+        {
+          "item": 457,
+          "amount": 120
+        },
+        {
+          "item": 456,
+          "amount": 60
+        },
+        {
+          "item": 461,
+          "amount": 20
+        }
+      ]
+    },
+    "2": {
+      "name": "Hotdog",
+      "output_amount": 200,
+      "machines": [
+        "Automated Baking Machine",
+        "Industrial Blending Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": "Food Workstation",
+      "rate_per_hour": 200,
+      "ingredients": [
+        {
+          "item": 410,
+          "amount": 200
+        },
+        {
+          "item": 400,
+          "amount": 200
+        },
+        {
+          "item": 182,
+          "amount": 50
+        }
+      ]
+    },
+    "256": {
+      "name": "IceCream",
+      "output_amount": 200,
+      "machines": [
+        "Industrial Blending Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": "Food Workstation",
+      "rate_per_hour": 200,
+      "ingredients": [
+        {
+          "item": 408,
+          "amount": 200
+        },
+        {
+          "item": 404,
+          "amount": 200
+        }
+      ]
+    },
+    "276": {
+      "name": "Kabob",
+      "output_amount": 200,
+      "machines": [
+        "Industrial Blending Machine",
+        "Automated Baking Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": "Food Workstation",
+      "rate_per_hour": 200,
+      "ingredients": [
+        {
+          "item": 402,
+          "amount": 200
+        },
+        {
+          "item": 409,
+          "amount": 100
+        },
+        {
+          "item": 405,
+          "amount": 100
+        },
+        {
+          "item": 406,
+          "amount": 100
+        }
+      ]
+    },
+    "181": {
+      "name": "Lettuce",
+      "output_amount": 250,
+      "machines": [
+        "Hydroponic Planter",
+        "Food Assembly Machine"
+      ],
+      "machine": "Garden Workstation",
+      "rate_per_hour": 250,
+      "ingredients": [
+        {
+          "item": 711,
+          "amount": 50
+        },
+        {
+          "item": 471,
+          "amount": 50
+        }
+      ]
+    },
+    "320": {
+      "name": "LimitedEditionBook",
+      "output_amount": 100,
+      "machines": [
+        "Laser Cutting Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Consumer Goods Workstation",
+      "rate_per_hour": 100,
+      "ingredients": [
+        {
+          "item": 703,
+          "amount": 2
+        },
+        {
+          "item": 427,
+          "amount": 100
+        }
+      ]
+    },
+    "221": {
+      "name": "Margarita",
+      "output_amount": 50,
+      "machines": [
+        "Industrial Blending Machine",
+        "Bottling Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": "Bottled Goods Workstation",
+      "rate_per_hour": 50,
+      "ingredients": [
+        {
+          "item": 471,
+          "amount": 50
+        },
+        {
+          "item": 475,
+          "amount": 50
+        },
+        {
+          "item": 476,
+          "amount": 50
+        },
+        {
+          "item": 489,
+          "amount": 100
+        },
+        {
+          "item": 491,
+          "amount": 50
+        }
+      ]
+    },
+    "223": {
+      "name": "Martini",
+      "output_amount": 50,
+      "machines": [
+        "Industrial Blending Machine",
+        "Bottling Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": "Bottled Goods Workstation",
+      "rate_per_hour": 50,
+      "ingredients": [
+        {
+          "item": 471,
+          "amount": 50
+        },
+        {
+          "item": 475,
+          "amount": 50
+        },
+        {
+          "item": 476,
+          "amount": 50
+        },
+        {
+          "item": 483,
+          "amount": 100
+        },
+        {
+          "item": 485,
+          "amount": 50
+        }
+      ]
+    },
+    "65": {
+      "name": "ModernCheapFemaleClothing",
+      "output_amount": 60,
+      "machines": [
+        "Laser Cutting Machine",
+        "Industrial Sewing Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Clothing Workstation",
+      "rate_per_hour": 60,
+      "ingredients": [
+        {
+          "item": 426,
+          "amount": 120
+        }
+      ]
+    },
+    "63": {
+      "name": "ModernCheapMaleClothing",
+      "output_amount": 60,
+      "machines": [
+        "Laser Cutting Machine",
+        "Industrial Sewing Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Clothing Workstation",
+      "rate_per_hour": 60,
+      "ingredients": [
+        {
+          "item": 426,
+          "amount": 120
+        }
+      ]
+    },
+    "73": {
+      "name": "ModernExpensiveFemaleClothing",
+      "output_amount": 30,
+      "machines": [
+        "Laser Cutting Machine",
+        "Industrial Sewing Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Clothing Workstation",
+      "rate_per_hour": 30,
+      "ingredients": [
+        {
+          "item": 427,
+          "amount": 60
+        }
+      ]
+    },
+    "71": {
+      "name": "ModernExpensiveMaleClothing",
+      "output_amount": 30,
+      "machines": [
+        "Laser Cutting Machine",
+        "Industrial Sewing Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Clothing Workstation",
+      "rate_per_hour": 30,
+      "ingredients": [
+        {
+          "item": 427,
+          "amount": 60
+        }
+      ]
+    },
+    "317": {
+      "name": "MotivationalBook",
+      "output_amount": 100,
+      "machines": [
+        "Laser Cutting Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Consumer Goods Workstation",
+      "rate_per_hour": 100,
+      "ingredients": [
+        {
+          "item": 703,
+          "amount": 3
+        },
+        {
+          "item": 426,
+          "amount": 50
+        }
+      ]
+    },
+    "315": {
+      "name": "Novel",
+      "output_amount": 100,
+      "machines": [
+        "Laser Cutting Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Consumer Goods Workstation",
+      "rate_per_hour": 100,
+      "ingredients": [
+        {
+          "item": 703,
+          "amount": 3
+        },
+        {
+          "item": 426,
+          "amount": 50
+        }
+      ]
+    },
+    "13": {
+      "name": "PaperBag",
+      "output_amount": 500,
+      "machines": [
+        "Laser Cutting Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Consumer Goods Workstation",
+      "rate_per_hour": 500,
+      "ingredients": [
+        {
+          "item": 703,
+          "amount": 2
+        }
+      ]
+    },
+    "178": {
+      "name": "Pear",
+      "output_amount": 250,
+      "machines": [
+        "Hydroponic Planter",
+        "Food Assembly Machine"
+      ],
+      "machine": "Garden Workstation",
+      "rate_per_hour": 250,
+      "ingredients": [
+        {
+          "item": 709,
+          "amount": 50
+        },
+        {
+          "item": 471,
+          "amount": 50
+        }
+      ]
+    },
+    "319": {
+      "name": "PictureBook",
+      "output_amount": 100,
+      "machines": [
+        "Laser Cutting Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Consumer Goods Workstation",
+      "rate_per_hour": 100,
+      "ingredients": [
+        {
+          "item": 703,
+          "amount": 1
+        },
+        {
+          "item": 426,
+          "amount": 20
+        }
+      ]
+    },
+    "6": {
+      "name": "Pizza",
+      "output_amount": 200,
+      "machines": [
+        "Industrial Blending Machine",
+        "Automated Baking Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": "Food Workstation",
+      "rate_per_hour": 200,
+      "ingredients": [
+        {
+          "item": 400,
+          "amount": 200
+        },
+        {
+          "item": 182,
+          "amount": 100
+        },
+        {
+          "item": 397,
+          "amount": 200
+        }
+      ]
+    },
+    "617": {
+      "name": "Popcorn",
+      "output_amount": 200,
+      "machines": [
+        "Industrial Blending Machine",
+        "Automated Baking Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": "Food Workstation",
+      "rate_per_hour": 200,
+      "ingredients": [
+        {
+          "item": 713,
+          "amount": 200
+        },
+        {
+          "item": 396,
+          "amount": 10
+        }
+      ]
+    },
+    "54": {
+      "name": "Salad",
+      "output_amount": 200,
+      "machines": [
+        "Industrial Blending Machine",
+        "Automated Baking Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": "Food Workstation",
+      "rate_per_hour": 200,
+      "ingredients": [
+        {
+          "item": 409,
+          "amount": 100
+        },
+        {
+          "item": 181,
+          "amount": 200
+        },
+        {
+          "item": 182,
+          "amount": 100
+        },
+        {
+          "item": 406,
+          "amount": 100
+        },
+        {
+          "item": 405,
+          "amount": 100
+        }
+      ]
+    },
+    "619": {
+      "name": "Slushie",
+      "output_amount": 250,
+      "machines": [
+        "Industrial Blending Machine",
+        "Bottling Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": "Bottled Goods Workstation",
+      "rate_per_hour": 250,
+      "ingredients": [
+        {
+          "item": 471,
+          "amount": 250
+        },
+        {
+          "item": 408,
+          "amount": 250
+        },
+        {
+          "item": 700,
+          "amount": 250
+        }
+      ]
+    },
+    "266": {
+      "name": "Smartphone1",
+      "output_amount": 30,
+      "machines": [
+        "Kiln Machine",
+        "Laser Cutting Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Electronics Workstation",
+      "rate_per_hour": 30,
+      "ingredients": [
+        {
+          "item": 446,
+          "amount": 300
+        },
+        {
+          "item": 448,
+          "amount": 300
+        },
+        {
+          "item": 447,
+          "amount": 300
+        },
+        {
+          "item": 449,
+          "amount": 60
+        },
+        {
+          "item": 450,
+          "amount": 30
+        },
+        {
+          "item": 457,
+          "amount": 30
+        },
+        {
+          "item": 456,
+          "amount": 30
+        },
+        {
+          "item": 461,
+          "amount": 30
+        },
+        {
+          "item": 453,
+          "amount": 30
+        },
+        {
+          "item": 460,
+          "amount": 30
+        }
+      ]
+    },
+    "267": {
+      "name": "Smartphone2",
+      "output_amount": 30,
+      "machines": [
+        "Kiln Machine",
+        "Laser Cutting Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Electronics Workstation",
+      "rate_per_hour": 30,
+      "ingredients": [
+        {
+          "item": 446,
+          "amount": 300
+        },
+        {
+          "item": 448,
+          "amount": 300
+        },
+        {
+          "item": 447,
+          "amount": 300
+        },
+        {
+          "item": 449,
+          "amount": 60
+        },
+        {
+          "item": 450,
+          "amount": 30
+        },
+        {
+          "item": 457,
+          "amount": 30
+        },
+        {
+          "item": 456,
+          "amount": 30
+        },
+        {
+          "item": 461,
+          "amount": 30
+        },
+        {
+          "item": 453,
+          "amount": 30
+        },
+        {
+          "item": 460,
+          "amount": 30
+        }
+      ]
+    },
+    "268": {
+      "name": "Smartwatch1",
+      "output_amount": 30,
+      "machines": [
+        "Kiln Machine",
+        "Laser Cutting Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Electronics Workstation",
+      "rate_per_hour": 30,
+      "ingredients": [
+        {
+          "item": 446,
+          "amount": 60
+        },
+        {
+          "item": 448,
+          "amount": 60
+        },
+        {
+          "item": 447,
+          "amount": 60
+        },
+        {
+          "item": 449,
+          "amount": 30
+        },
+        {
+          "item": 450,
+          "amount": 30
+        },
+        {
+          "item": 457,
+          "amount": 30
+        },
+        {
+          "item": 456,
+          "amount": 30
+        },
+        {
+          "item": 461,
+          "amount": 5
+        },
+        {
+          "item": 453,
+          "amount": 5
+        },
+        {
+          "item": 460,
+          "amount": 30
+        }
+      ]
+    },
+    "269": {
+      "name": "Smartwatch2",
+      "output_amount": 30,
+      "machines": [
+        "Kiln Machine",
+        "Laser Cutting Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Electronics Workstation",
+      "rate_per_hour": 30,
+      "ingredients": [
+        {
+          "item": 446,
+          "amount": 60
+        },
+        {
+          "item": 448,
+          "amount": 60
+        },
+        {
+          "item": 447,
+          "amount": 60
+        },
+        {
+          "item": 449,
+          "amount": 30
+        },
+        {
+          "item": 450,
+          "amount": 30
+        },
+        {
+          "item": 457,
+          "amount": 30
+        },
+        {
+          "item": 456,
+          "amount": 30
+        },
+        {
+          "item": 461,
+          "amount": 5
+        },
+        {
+          "item": 453,
+          "amount": 5
+        },
+        {
+          "item": 460,
+          "amount": 30
+        }
+      ]
+    },
+    "3": {
+      "name": "SodaCan",
+      "output_amount": 250,
+      "machines": [
+        "Industrial Blending Machine",
+        "Bottling Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": null,
+      "rate_per_hour": null,
+      "ingredients": [
+        {
+          "item": 471,
+          "amount": 250
+        },
+        {
+          "item": 408,
+          "amount": 250
+        },
+        {
+          "item": 473,
+          "amount": 250
+        },
+        {
+          "item": 472,
+          "amount": 250
+        }
+      ]
+    },
+    "318": {
+      "name": "TechnicalManual",
+      "output_amount": 100,
+      "machines": [
+        "Laser Cutting Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Consumer Goods Workstation",
+      "rate_per_hour": 100,
+      "ingredients": [
+        {
+          "item": 703,
+          "amount": 5
+        },
+        {
+          "item": 427,
+          "amount": 50
+        }
+      ]
+    },
+    "182": {
+      "name": "Tomato",
+      "output_amount": 250,
+      "machines": [
+        "Hydroponic Planter",
+        "Food Assembly Machine"
+      ],
+      "machine": "Garden Workstation",
+      "rate_per_hour": 250,
+      "ingredients": [
+        {
+          "item": 710,
+          "amount": 50
+        },
+        {
+          "item": 471,
+          "amount": 50
+        }
+      ]
+    },
+    "565": {
+      "name": "Umbrella",
+      "output_amount": 100,
+      "machines": [
+        "Laser Cutting Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Consumer Goods Workstation",
+      "rate_per_hour": 100,
+      "ingredients": [
+        {
+          "item": 461,
+          "amount": 50
+        },
+        {
+          "item": 702,
+          "amount": 100
+        }
+      ]
+    },
+    "222": {
+      "name": "Whisky",
+      "output_amount": 50,
+      "machines": [
+        "Industrial Blending Machine",
+        "Bottling Machine",
+        "Food Assembly Machine"
+      ],
+      "machine": "Bottled Goods Workstation",
+      "rate_per_hour": 50,
+      "ingredients": [
+        {
+          "item": 471,
+          "amount": 50
+        },
+        {
+          "item": 475,
+          "amount": 100
+        },
+        {
+          "item": 476,
+          "amount": 50
+        }
+      ]
+    },
+    "316": {
+      "name": "YoungNovel",
+      "output_amount": 100,
+      "machines": [
+        "Laser Cutting Machine",
+        "Consumer Goods Assembly Machine"
+      ],
+      "machine": "Consumer Goods Workstation",
+      "rate_per_hour": 100,
+      "ingredients": [
+        {
+          "item": 703,
+          "amount": 1
+        },
+        {
+          "item": 426,
+          "amount": 20
+        }
+      ]
+    }
+  }
+}
